@@ -1,0 +1,7 @@
+{
+  "verbal": ["Verbal classification", "Synonyms", "Logic", "Verbal analogies", "Antonyms"],
+  "quantitative": ["Number series", "Number manipulation", "Non-geometric comparison", "Geometric comparison"],
+  "reading": ["Ideas and details", "Craft and structure", "Integration of ideas", "Literary elements", "Literary techniques", "Vocabulary"],
+  "mathematics": ["Word problems", "Procedural operations", "Roots, exponents, place value", "Ratio and proportion", "Properties, factors, multiples", "Geometry", "Statistics and probability", "Measurement", "Algebra"],
+  "language": ["Composition", "Usage: find the error", "Punctuation", "Spelling", "Usage: choose the word", "Capitalization"]
+}

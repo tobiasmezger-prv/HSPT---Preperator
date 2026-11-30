@@ -9,7 +9,7 @@ Original draft files and pending browser templates are preserved. Their historic
 ```sh
 pnpm content:validate
 # Build a new immutable candidate from this accepted source if needed:
-pnpm content build --release NEW_RELEASE_ID --batch content/staging/additional-v3 --review content/review/additional-v3
+pnpm content build --release NEW_RELEASE_ID --batch content/staging/additional-v3 --review content/review/additional-v3 --classification path/to/classifications.json
 # Local rollback; redeploy the compatible app/bank together when reversing a deployment:
 pnpm content rollback --release quantitative-v0001
 ```
@@ -42,7 +42,8 @@ Run from `app/` using Node 24 and pnpm. No credentials are needed for local oper
 pnpm install --frozen-lockfile
 pnpm content build --release quantitative-v0002 \
   --batch content/staging/NEXT_ACCEPTED_BATCH \
-  --review content/review/NEXT_ACCEPTED_BATCH
+  --review content/review/NEXT_ACCEPTED_BATCH \
+  --classification path/to/classifications.json
 pnpm content validate --release quantitative-v0002
 ```
 
@@ -52,12 +53,15 @@ For a text-only future batch, still supply `visual-review.json` bound to the bat
 
 `build` combines the batch with the current release, reports added/revised/retired/total counts, writes the immutable complete bank and proposed manifest, and leaves the active manifest unchanged. Unchanged records retain their previous acceptance. Exact duplicate stems/choices/diagrams and ID collisions are rejected. Source-semantic overlap remains part of editorial review.
 
+Each build requires the [batch classification file](content/QUESTION_IMPORT_PROCESS.md#classify-every-question-before-building-a-release). The generated `content/releases/RELEASE_ID.classification.json` contains the complete cumulative classification index. Include it with the manifest and receipt. For the active categorized release, regenerate the editorial index with `python3 scripts/export-bank-index.py` and verify it with `python3 scripts/export-bank-index.py --check`.
+
 For corrections and retirements:
 
 ```sh
 pnpm content build --release quantitative-v0003 \
   --batch content/staging/ACCEPTED_CORRECTIONS \
   --review content/review/ACCEPTED_CORRECTIONS \
+  --classification path/to/classifications.json \
   --revise gb2-057 --retire gb2-058
 ```
 

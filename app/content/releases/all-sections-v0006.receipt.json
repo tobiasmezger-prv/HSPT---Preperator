@@ -1,0 +1,79 @@
+{
+  "releaseId": "all-sections-v0006",
+  "bankChecksum": "c8686c72de93556833e825a3dfde88fd9fb936be8836ee88ace8689e86780925",
+  "classificationChecksum": "463c9102329bf069bba7b47e5b7089a041b48a8e001ee5199def556cc2c61fdf",
+  "acceptedBatches": [
+    {
+      "batchDir": "content/staging/gables-v2",
+      "reviewDir": "content/review/gables-v2",
+      "bankSha256": "47b86200c6c70a9c0e77aea7f200d0ea09399e59e5fcf1633d5c00afcf7d12f1",
+      "decisionsSha256": "ad83db53cebe1ffe54e6c48b35d79be0b37823c0c50c1494a5eac14e90d90fc6"
+    },
+    {
+      "kind": "additional-v3",
+      "batchDir": "content/staging/additional-v3",
+      "reviewDir": "content/review/additional-v3",
+      "bankSha256": "d18d9ce23254906fdd55e94200b02c7109b91455b65b8e9687b1598c7acb6626",
+      "decisionsSha256": "333464064dd49bdb9059b2c2505fdd0d83392d802f8cf2da9d8f9369787f8496"
+    },
+    {
+      "batchDir": "content/staging/source-import-v1",
+      "reviewDir": "content/review/source-import-v1",
+      "bankSha256": "7691f3658f9c18120b552defa5ad0358e58a0f08117702685e5901cf41da8774",
+      "decisionsSha256": "c2002897f949476109cd2fced8c12bf5dedffc08166d424d28ac34b2f666b273"
+    },
+    {
+      "batchDir": "content/staging/barrons-tests-2-3-v1",
+      "reviewDir": "content/review/barrons-tests-2-3-v2",
+      "bankSha256": "5d354ed0ea034ad329d56a0ff31d2ea8cb996d89a71a9f141bf3f25f96894aa6",
+      "decisionsSha256": "e35a4fd32e8094911534c0eb478672479d9221133850da41649a19ed88e89828"
+    },
+    {
+      "batchDir": "content/staging/three-tests-v1",
+      "reviewDir": "content/review/three-tests-v1",
+      "bankSha256": "59f266eb9714f7ae05f531766b3fe57231abb3361fc0674c50952707de72ce96",
+      "decisionsSha256": "57516fb7307d68af23153331c7598bc065bab341c90c44a242ed420e0116aa9f"
+    }
+  ],
+  "changes": {
+    "added": 0,
+    "revised": 2,
+    "retired": 1,
+    "total": 2988
+  },
+  "editorialReview": {
+    "baseReleaseId": "all-sections-v0005",
+    "baseBankChecksum": "d126701f8c3abc1f2d5b7181a1daffd22f298f36c24f458aeac7db7851233dcd",
+    "authorization": "Project owner explicitly requested the two corrections with their intended answers retained, and retirement of the Mathematics item.",
+    "corrections": [
+      {
+        "id": "gables-3-265",
+        "choice": "C",
+        "from": "The U.S. Open was held at my grand father’s country club.",
+        "to": "The U.S. Open was held at my grandfather’s country club.",
+        "answer": "D",
+        "category": "Usage: find the error",
+        "fromRevision": 1,
+        "toRevision": 2
+      },
+      {
+        "id": "barrons-1-259",
+        "choice": "C",
+        "from": "Igo to school too often.",
+        "to": "I go to school too often.",
+        "answer": "A",
+        "category": "Punctuation",
+        "fromRevision": 1,
+        "toRevision": 2
+      }
+    ],
+    "retirements": [
+      {
+        "id": "barrons-1-225",
+        "revision": 1,
+        "section": "mathematics",
+        "reason": "Transitive verbal ordering falls outside the Mathematics taxonomy."
+      }
+    ]
+  }
+}

@@ -31,7 +31,7 @@ it('makes abort terminal across stale saves, timers and backup import and frees 
  expect(parseBackup(JSON.stringify({format:'hspt-progress',version:1,...progress})).sessions[0]).toEqual(ended);
  await mergeProgress([s],deriveExposures([s]));expect((await loadProgress()).sessions[0].status).toBe('aborted');
  const next=await beginPlannedPractice('mathematics','burst','timed',7,false,5000);expect(next.id).not.toBe(s.id);
- const html=renderToStaticMarkup(<ProgressSettings view="progress" sessions={[ended]} installed={null} status="" checking={false} onCheck={()=>{}} onRefresh={async()=>{}} onReview={()=>{}}/>);expect(html).toContain('No completed practice yet.');expect(html).not.toContain('By skill');
+ const html=renderToStaticMarkup(<ProgressSettings view="progress" sessions={[ended]} installed={null} status="" checking={false} onCheck={()=>{}} onRefresh={async()=>{}} onReview={()=>{}} onDiagnostics={()=>{}}/>);expect(html).toContain('No completed practice yet.');expect(html).not.toContain('By skill');
 });
 it('aborts every mode without scoring or completed-session cooldown credit',async()=>{
  for(const kind of ['burst','section','full'] as const){await deleteDB('hspt-practice');await installBank({bank:bank as unknown as Bank,manifest:manifest as Manifest});const s=await beginPlannedPractice('quantitative',kind,'timed',9,false,1000);const ended=await abortPractice(s.id,2000);expect(abort(ended,3000)).toEqual(ended);expect(complete(ended,3000)).toEqual(ended);expect(parseBackup(JSON.stringify({format:'hspt-progress',version:1,sessions:[ended],exposures:[]})).sessions[0]).toEqual(ended);}

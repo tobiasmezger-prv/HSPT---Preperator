@@ -48,3 +48,42 @@ it('upgrades the actual previous release without losing progress or altering sav
  const oldIds=new Set(old.questions.map(q=>q.id));expect(full.questions.some(q=>oldIds.has(q.id))).toBe(false);
  await abortPractice(full.id,4000);const next=await beginPlannedPractice('verbal','full','timed',298,false,5000);expect(next.questions.some(q=>full.questions.some(p=>p.id===q.id))).toBe(false);
 });
+
+it('applies only the approved milestone corrections and preserves retired and revised question history',async()=>{
+ const {default: beforeBank}=await import('../public/content/banks/all-sections-v0005.json');
+ const {default: afterBank}=await import('../public/content/banks/all-sections-v0006.json');
+ const {default: beforeManifest}=await import('../content/releases/all-sections-v0005.manifest.json');
+ const {default: afterManifest}=await import('../content/releases/all-sections-v0006.manifest.json');
+ const {default: classification}=await import('../content/releases/all-sections-v0006.classification.json');
+ const original=beforeBank as unknown as Bank;
+ const updated=afterBank as unknown as Bank;
+ const retireId='barrons-1-225';
+ const corrections=new Map([
+  ['gables-3-265',{choice:'The U.S. Open was held at my grandfather’s country club.',answer:'D'}],
+  ['barrons-1-259',{choice:'I go to school too often.',answer:'A'}],
+ ]);
+ expect(updated.questions).toEqual(original.questions.filter(q=>q.id!==retireId).map(q=>{
+  const correction=corrections.get(q.id);
+  if(!correction)return q;
+  expect(q.guide?.correctChoiceId).toBe(correction.answer);
+  const choices=[...q.choices];
+  choices[2]=correction.choice;
+  return {...q,revision:2,choices};
+ }));
+ expect(Object.values(classification.items).some(record=>'review' in record)).toBe(false);
+
+ await installBank({bank:original,manifest:beforeManifest as Manifest});
+ for(const id of [retireId,...corrections.keys()]){
+  const q=original.questions.find(question=>question.id===id)!;
+  const session=planSession([{section:q.section!,questions:[q]}],'burst','timed',1000);
+  session.bankRelease=original.releaseId;
+  session.responses[id].answer=q.guide!.correctChoiceId;
+  await saveSession(complete(session,2000));
+ }
+ const progress=await loadProgress();
+ expect(progress.sessions).toHaveLength(3);
+ expect(progress.exposures.map(record=>record.questionId).sort()).toEqual([retireId,...corrections.keys()].sort());
+
+ await installBank({bank:updated,manifest:afterManifest as Manifest});
+ expect(await loadProgress()).toEqual(progress);
+});

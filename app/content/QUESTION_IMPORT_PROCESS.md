@@ -100,3 +100,10 @@ For a future bank, supply its own JSON, mathematical receipt, and editorial audi
 ## Phase II publication boundary
 
 Use `scripts/content-release.mjs` after acceptance. A browser never imports an authoring directory automatically. The publisher requires checksum-bound mathematical, item-level editorial, visual and overlap evidence plus the approved sample manifest/decisions. It preserves separate batch acceptance and individual-review metadata, emits complete immutable releases, and refuses collisions without explicit revisions. See [CONTENT_PUBLISHING.md](../CONTENT_PUBLISHING.md) for exact v2 input files and build/validate/preview/publish/rollback commands. The old `bank_pipeline.py` receipts alone do not meet this release gate.
+
+
+## Classify every question before building a release
+
+At intake, assign one exact [skill category](../src/domain/skillCategories.json) from the question's section. Review the stem, answer choices, keyed explanation and any passage or diagram. Record the proposed label and the reason if the category needs editorial review.
+
+Provide a JSON object keyed by stable question ID to the release command with `--classification FILE`. Each value contains a required `category` and an optional nonempty `review` reason, for example `{"gb2-001":{"category":"Number series"}}`. The file covers every accepted batch ID, including revised questions. The release tool validates the section and total bank coverage and writes a classification index tied to the immutable release. When building from a historical release without an index, also supply classifications for its retained IDs.

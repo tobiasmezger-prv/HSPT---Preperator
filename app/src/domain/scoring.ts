@@ -8,13 +8,14 @@ export function withGuide(q:Question):Question {
  const original=legacyQuestions.find(item=>item.id===q.id && item.stem===q.stem && item.skill===q.skill && JSON.stringify(item.choices)===JSON.stringify(q.choices));
  return original?.guide?{...q,guide:original.guide}:q;
 }
+type QuestionOutcome = 'correct'|'incorrect'|'unanswered'|'ungraded';
 export function gradeSession(session:Session){
  if(session.status==='aborted')throw new Error('Aborted practice has no score.');
  if(session.status==='active')throw new Error('Finish practice before reviewing answers.');
  const items=session.questions.map((raw,index)=>{
   const question=withGuide(raw);
   const answer=session.responses[question.id]?.answer??null;
-  const outcome=answer===null?'unanswered':!question.guide?'ungraded':answer===question.guide.correctChoiceId?'correct':'incorrect';
+  const outcome:QuestionOutcome=answer===null?'unanswered':!question.guide?'ungraded':answer===question.guide.correctChoiceId?'correct':'incorrect';
   return {question,number:index+1,answer,outcome};
  });
  const correct=items.filter(i=>i.outcome==='correct').length;

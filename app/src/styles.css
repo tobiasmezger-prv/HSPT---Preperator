@@ -18,3 +18,28 @@
 .brand-preparator{display:block;flex:1;min-width:0;aspect-ratio:4.3;background:#253731;mask-size:165.289% auto;mask-position:right center;mask-repeat:no-repeat;-webkit-mask-size:165.289% auto;-webkit-mask-position:right center;-webkit-mask-repeat:no-repeat}
 .brand>a{max-width:100%;min-height:44px}
 @media(max-width:720px){.brand-wordmark{width:280px}.brand-hspt{font-size:32px}}
+
+.diagnostic-intro{max-width:36rem;margin-bottom:24px}
+.diagnostic-sections{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:30px}
+.diagnostic-sections button[aria-pressed=true]{background:#234d46;border-color:#234d46;color:#fff}
+.diagnostic-sections button[aria-pressed=true]:hover{background:#183c36}
+.diagnostic-heading{display:flex;align-items:baseline;justify-content:space-between;gap:8px 20px;flex-wrap:wrap;border-bottom:1px solid #d7dcd3;margin-bottom:16px;padding-bottom:10px}
+.diagnostic-heading h2,.diagnostic-heading p{margin:0}
+.diagnostic-heading p{font-size:.9rem}
+.diagnostic-grid{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.diagnostic-card{min-width:0;border:1px solid #d5d9cd;border-radius:10px;background:#fffef9;padding:20px}
+.diagnostic-card h3{font-weight:650;font-size:1.05rem;margin:0 0 12px}
+.diagnostic-empty{font-size:.9rem;margin:0}
+.diagnostic-score{display:flex;gap:9px 16px;align-items:baseline;flex-wrap:wrap}
+.diagnostic-score strong{font-family:Georgia,serif;font-size:2.1rem;font-weight:400;line-height:1.25;font-variant-numeric:tabular-nums}
+.diagnostic-score span,.diagnostic-metrics dt,.diagnostic-metrics small,.diagnostic-evidence,.diagnostic-review,.diagnostic-notes{font-size:.85rem;color:#52635a}
+.diagnostic-meter{height:6px;margin:8px 0;background:#e3e9df;border-radius:3px;overflow:hidden}
+.diagnostic-meter div{height:100%;background:#507c67}
+.diagnostic-evidence,.diagnostic-review{margin:8px 0 0}
+.diagnostic-review{color:#784e24}
+.diagnostic-metrics{display:grid;grid-template-columns:repeat(auto-fit,minmax(95px,1fr));gap:12px;margin:15px 0 0;padding-top:12px;border-top:1px solid #e1e5dc}
+.diagnostic-metrics dd{margin:3px 0 0;font-weight:600;font-variant-numeric:tabular-nums}
+.diagnostic-metrics small{display:block;font-weight:400}
+.diagnostic-notes{margin:22px 0;max-width:52rem}
+.diagnostic-notes p{margin-bottom:6px}
+@media(max-width:660px){.diagnostic-grid{grid-template-columns:minmax(0,1fr)}}

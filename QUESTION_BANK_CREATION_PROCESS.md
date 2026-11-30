@@ -273,3 +273,8 @@ Current staging: `app/content/staging/three-tests-v1/`; sample: `app/content/rev
 ### Three-test approval and integration
 
 Tobias approved all 713 additions and explicitly requested deployment. Approval is recorded in `app/content/review/three-tests-v1/decisions.json` (relative to the repository root). Release all-sections-v0005 contains 2,989 questions; all 2,276 prior records are unchanged. The 100 sampled questions are individually approved; the other 613 are accepted through sample approval. GitHub/Vercel deployment verification is recorded separately.
+
+
+## Skill classification for new and revised questions
+
+Assign exactly one section-appropriate category from the [30-category taxonomy](app/src/domain/skillCategories.json) to every item before building a release. Use the keyed task to determine the primary category and flag ambiguous assignments by stable ID with a proposed label and a review reason. Submit classifications through the [import process](app/content/QUESTION_IMPORT_PROCESS.md#classify-every-question-before-building-a-release).

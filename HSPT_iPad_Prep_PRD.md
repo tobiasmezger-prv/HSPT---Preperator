@@ -1,9 +1,9 @@
 # Product Requirements Document: HSPT Practice
-**Version:** 2.6 — Phase IV exam pacing and reviewed source-bank imports  
+**Version:** 2.7 — Skill Diagnostics and Adaptive Practice categorization milestone  
 **Platform:** iPad-first responsive web application (Safari; landscape optimized)  
 **Primary user:** One middle-school student preparing for the HSPT  
 **Initial build:** Phase I — Quantitative Skills prototype  
-**Status:** App 0.3.0 has 100 questions per section (500 total), ten-question/five-minute section previews, and a 50-question/25-minute full-test preview. Phase IV is the next planned implementation: correct exam pacing and full-length presets, plus reviewed imports from the Gables and Barron’s Markdown sources. Physical iPad and production checks remain required. See [implementation status](app/PHASE_III_PREVIEW.md).
+**Status:** App 0.4.0 implements exam-paced Burst and Practice Test modes. The active local bank contains 2,988 questions. The Skill Diagnostics and Adaptive Practice categorization gate in section 13 is complete.
 
 This is the working overall PRD. It consolidates the original Phase I requirements, the Phase III plan, and the Phase IV requirements in section 12. Phase IV supersedes earlier proposed ten-question bursts and carries forward the unimplemented full-length requirements from Phase III. The synced original under `sources/` remains a read-only historical reference. The content-review policy follows [QUESTION_BANK_CREATION_PROCESS.md](QUESTION_BANK_CREATION_PROCESS.md).
 
@@ -508,6 +508,34 @@ Phase IV acceptance requires:
 6. Selection displays the actual “N questions available” label; no new untimed/unlimited entry point remains. The H logo returns home from every screen and aborts any active attempt. Verify both the logo and visible Abort test button during bursts, full sections, full exams, and breaks: no submission is required, no Resume remains, a new test can start, and all performance statistics remain unchanged (including previously completed sections of an aborted exam). Test competing tabs, delayed saves, timer callbacks, reload, and backup restore so an aborted attempt cannot be revived or counted. Verify ordinary browser interruption still preserves resume state and deadlines, with expiry finalized only once. Verify legacy untimed backups still import and their sessions remain readable.
 7. GitHub/Vercel release checks record the app version, bank release/checksums, production URL, successful smoke test, and rollback path. Completion claims distinguish local automated tests, actual-device checks, content review, and production verification.
 
-## 13. Implementation handoff
+### 12.6 Phase IV implementation record
 
-Use this working PRD and the current app 0.3.0 as the baseline. **Implement Phase IV next when build work is requested**, following section 12; do not restart Phase III or assume its earlier full-length requirements are already implemented. First inspect the actual banks, runtime selection/timers, source Markdown/images, and review process. Preserve existing content and student history. Implement shared timing/count presets, correct bursts and full-length tests, then the reviewed Gables/Barron’s import workflow. Do not claim unchecked imports are accepted, deploy unresolved content, or add accounts/AI generation in this phase. Final Phase V retains student email-passcode accounts and cross-device history. Updating this PRD alone does not authorize an immediate deployment.
+See the [Phase IV status](app/PHASE_IV_STATUS.md) for the exam pacing and bank-import baseline. Final Phase V retains student email-passcode accounts and cross-device history.
+
+## 13. Phase II — Skill Diagnostics & Adaptive Practice
+
+This workstream uses the Phase II name from the diagnostics planning discussion. It starts from the current app 0.4.0 baseline and uses the current working PRD numbering.
+
+### 13.1 Milestone 1 — Question-bank categorization and index
+
+Assign every indexed question one primary category from the 30 section-specific labels in TestPrepCake Practice Test 2, printed page 71 (PDF page 17). The machine-readable [taxonomy](app/src/domain/skillCategories.json) defines the exact labels. Use source tally positions where they apply and the main skill tested by the stem, choices and keyed explanation elsewhere. Record both the proposed category and the review reason when the classification is ambiguous.
+
+Keep the classification index bound to the active bank release and keyed by existing question IDs. Preserve revisions, content checksums, prior releases and student session snapshots. The [coverage inventory](app/content/QUESTION_BANK_INDEX.md) tracks all 30 categories and links flagged IDs back to their questions. Require a valid section category for every future import and revision before building an accepted release.
+
+The milestone gate requires all active IDs to pass structural classification and index checks and all flagged assignments to receive editorial disposition. Preserve Burst and Practice Test throughout. The categorization work makes no deployment and adds no student-facing controls.
+
+Milestone 1 is complete in local release `all-sections-v0006`. All 2,988 active questions have a category across the 30 labels, and the editorial queue is empty. The [release receipt](app/content/releases/all-sections-v0006.receipt.json) records the two Language revisions and one Mathematics retirement.
+
+### 13.2 Milestone 2 — Skill-level performance analytics
+
+Summarize completed saved Burst and Practice Test sessions by section and category. Grade responses from the saved snapshot, using the existing exact-match key recovery for legacy items. Return separate counts for correct, incorrect, unanswered, and ungraded responses. Accuracy uses graded responses. Report distinct attempted and graded IDs and accuracy on each ID's first graded attempt so repeated practice does not inflate the evidence for diagnostics.
+
+Report average approximate active attention time from graded responses with a positive timing observation, along with the timing sample size. Emit all 30 categories, including categories with no observations, and use null for rates without a denominator. Exclude active and aborted sessions and demo questions. Use the session's release classification when available and recover earlier reviewed IDs and exact legacy Quantitative snapshots where possible. Surface unclassified items and items with a pending category review as excluded counts. All calculations run locally from existing saved history.
+
+### 13.3 Milestone 3 — Diagnostic dashboard
+
+Open Skill diagnostics from Progress. Provide a selector for all five sections and show every category within the selected section. Show first graded accuracy, all graded accuracy, unanswered questions, and approximate attention time with their sample sizes. Flag accuracy below 75% only after 10 distinct graded questions. Show flagged skills first and present section exam pace as context for the timing data. Explain empty and limited evidence states.
+
+### 13.4 Later milestones
+
+After Milestone 3, build Adaptive Practice across all five sections, then complete integration and iPad testing. Adaptive Practice is a separate section option with a 10-minute default and 14-minute maximum. Existing Burst and Practice Test continue to use their existing pacing and selection. All three modes will contribute diagnostic data when those milestones are implemented.

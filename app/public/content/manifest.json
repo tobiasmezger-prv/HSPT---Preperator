@@ -1,15 +1,15 @@
 {
   "schemaVersion": 1,
-  "releaseId": "all-sections-v0004",
-  "publishedAt": "2026-11-30T02:48:33.287Z",
-  "bankUrl": "/content/banks/all-sections-v0004.json",
-  "questionCount": 2276,
+  "releaseId": "all-sections-v0005",
+  "publishedAt": "2026-11-30T03:41:27.419Z",
+  "bankUrl": "/content/banks/all-sections-v0005.json",
+  "questionCount": 2989,
   "sectionCounts": {
-    "verbal": 458,
-    "quantitative": 411,
-    "reading": 464,
-    "mathematics": 483,
-    "language": 460
+    "verbal": 592,
+    "quantitative": 542,
+    "reading": 603,
+    "mathematics": 643,
+    "language": 609
   },
-  "checksum": "f05fd188f592673684da0d7a3bb024fb28815ff842b486cfbccc0dd8b3858b27"
+  "checksum": "d126701f8c3abc1f2d5b7181a1daffd22f298f36c24f458aeac7db7851233dcd"
 }

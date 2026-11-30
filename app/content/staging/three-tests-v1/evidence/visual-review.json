@@ -1,0 +1,180 @@
+{
+  "method": "All 35 recreated SVGs rendered by sharp and visually inspected in four contact sheets; source mathematical figures checked against the PDFs. Revisions to shading, triangle ticks/labels and graph intercepts re-rendered and inspected. No page scans embedded.",
+  "items": [
+    {
+      "id": "redwood-1-033",
+      "sha256": "a91d3d25e9af20f42d802cf6a3f8b9b8f4ffdf1a9ba815c1f74bbf901d964e39",
+      "status": "pass"
+    },
+    {
+      "id": "redwood-1-039",
+      "sha256": "83de42058cd82bcf96b13d184cc3cdfb5d052181854f38c7d3f3455dbc0c58b4",
+      "status": "pass"
+    },
+    {
+      "id": "redwood-1-046",
+      "sha256": "6955b0d8573eca08b636573f7432a9c52430cce2eba391291675506241f2cca8",
+      "status": "pass"
+    },
+    {
+      "id": "redwood-1-057",
+      "sha256": "ecfc3413ebc6db41c91dfc9740985933af7eb33358e74e89914877986e047abc",
+      "status": "pass"
+    },
+    {
+      "id": "redwood-1-097",
+      "sha256": "345f5dba78de8643059aee4ec1c923df0c57df72451d856c68c679805728a22c",
+      "status": "pass"
+    },
+    {
+      "id": "redwood-1-112",
+      "sha256": "9ef0b75865d84e6307beb1b70dfe6ad381c57f4c71bf8a715b8a69e51d99b441",
+      "status": "pass"
+    },
+    {
+      "id": "summit-1-080",
+      "sha256": "bbdab44c8d4eb908aaa1b3600821ab1809a3487e205933b64c21cb25d2d81281",
+      "status": "pass"
+    },
+    {
+      "id": "summit-1-104",
+      "sha256": "014dfe56ed947cb83a2586fe5c898d60d33fc2c9fcf59c43c77c3be3dba96e1e",
+      "status": "pass"
+    },
+    {
+      "id": "summit-1-092",
+      "sha256": "e61d921599e2298a1bdbfd6d7144e29bc5ba6ca12771a82a6696cf9b8c0f6d11",
+      "status": "pass"
+    },
+    {
+      "id": "summit-1-068",
+      "sha256": "113630d49b2ef39385fb691bca0069c071fb939b5ec58cd6dee0ce4dc859f512",
+      "status": "pass"
+    },
+    {
+      "id": "summit-1-180",
+      "sha256": "0a4659f9085cb4a5429f39aed2815f63074a465c9710ff4f398051d647517d7b",
+      "status": "pass"
+    },
+    {
+      "id": "summit-1-195",
+      "sha256": "1d6fff42a4bb414d21b697500fe1f3fb975b1dc4ef2f14dd68a4200de5e59610",
+      "status": "pass"
+    },
+    {
+      "id": "summit-1-212",
+      "sha256": "0fbd5b3055e263d86323a883c8a568b15972d3a44b9a4a32d54aa50284384d4a",
+      "status": "pass"
+    },
+    {
+      "id": "summit-1-228",
+      "sha256": "b8a4c417114c44672c38263ba18fbdd3e2437e43d226f72a6ab6f7cd22536381",
+      "status": "pass"
+    },
+    {
+      "id": "cake-2-quantitative-016",
+      "sha256": "b65dda87c730cff0e914c5b525965ef853796d080a9230b229565d6c00052bba",
+      "status": "pass"
+    },
+    {
+      "id": "cake-2-quantitative-017",
+      "sha256": "65c1afccbcc821d261596b8cda7bf6d96df2f62ceaa4fd9d2d6a394f5a358d89",
+      "status": "pass"
+    },
+    {
+      "id": "cake-2-quantitative-018",
+      "sha256": "80447a3bfa4d75c8ab0637abbfaed3710f621e82c163b5e841fe2a0a05f52b54",
+      "status": "pass"
+    },
+    {
+      "id": "cake-2-quantitative-019",
+      "sha256": "f169a20ebce4b5b93b13adaebb6c99016c5e4e6d97a232723a02ad018cefea81",
+      "status": "pass"
+    },
+    {
+      "id": "cake-2-quantitative-020",
+      "sha256": "4ceed311996d9a3f3ba76e5a1de282cf9f3a4766b77143f4874c17df9c1fddfc",
+      "status": "pass"
+    },
+    {
+      "id": "cake-2-quantitative-021",
+      "sha256": "aeaefcb7ed04221d69950d3035c28cdf41de38e85b7ca10a082e78ebc9791893",
+      "status": "pass"
+    },
+    {
+      "id": "cake-2-quantitative-022",
+      "sha256": "70dc3413d7ed8888babfb2e3d9840f1d656f18b2107d0f202b6f84e5948c0d4b",
+      "status": "pass"
+    },
+    {
+      "id": "cake-2-quantitative-023",
+      "sha256": "6ab78227b78b592c51ab294f1de715accdf8ab3b978889ac443167fce1fea5c1",
+      "status": "pass"
+    },
+    {
+      "id": "cake-2-quantitative-024",
+      "sha256": "077853720a32d53e93dcee7fe2e1e18b3d78479c5ef96df94a738d559fff0eec",
+      "status": "pass"
+    },
+    {
+      "id": "cake-2-quantitative-025",
+      "sha256": "33083021c9d9a75a493aad6a0ed5cbafd05d7a32a5d320c94da6e1535520042b",
+      "status": "pass"
+    },
+    {
+      "id": "cake-2-mathematics-012",
+      "sha256": "726e92a86bd419c81a2d1be94ae32d4cd2ae1998d666853b95c42bd35e760a7e",
+      "status": "pass"
+    },
+    {
+      "id": "cake-2-mathematics-018",
+      "sha256": "5a3f7da909d771363a890cab52d8d610626531f9beed1caf936161636c6e0f1c",
+      "status": "pass"
+    },
+    {
+      "id": "cake-2-mathematics-023",
+      "sha256": "c71845a433ffb8057da6ae45956ace5515bde58be1ca2723fb4c2c96f22459c9",
+      "status": "pass"
+    },
+    {
+      "id": "cake-2-mathematics-026",
+      "sha256": "f4e76a9f5e4ef4e02bb8243757d610e1d803dcc5f32f52aff48e760c3bb8d41d",
+      "status": "pass"
+    },
+    {
+      "id": "cake-2-mathematics-031",
+      "sha256": "ccc1b82bde83f845e104c8f77c177fc079ee1e16d03ac1e31e0151df38280810",
+      "status": "pass"
+    },
+    {
+      "id": "cake-2-mathematics-037",
+      "sha256": "f7acbdde505ff81d450a43815d095c6ff0fd26d915078a55d684c30ae5b7e142",
+      "status": "pass"
+    },
+    {
+      "id": "cake-2-mathematics-043",
+      "sha256": "f1d96935ef7995b0cf72bb372e5bd6740bb97d8f39c6e40dd1f7f9b1c6dfee43",
+      "status": "pass"
+    },
+    {
+      "id": "cake-2-mathematics-045",
+      "sha256": "6233f1d7ce87aed00be0200a357e193ce8689f15bfa66532213d83967c58c1e3",
+      "status": "pass"
+    },
+    {
+      "id": "cake-2-mathematics-055",
+      "sha256": "6092ab63db283f89cf02843b97750f0c730740fae3216552e92c399ed93a8615",
+      "status": "pass"
+    },
+    {
+      "id": "cake-2-mathematics-059",
+      "sha256": "726a893ecc03bf0d754e1352631d13ce488e8085698211ff503dbc70f02c1063",
+      "status": "pass"
+    },
+    {
+      "id": "cake-2-mathematics-063",
+      "sha256": "28478ea9b0fa01847075033cb09a9ba92be07f9b5d2f33bfd1985b6a7716570b",
+      "status": "pass"
+    }
+  ]
+}

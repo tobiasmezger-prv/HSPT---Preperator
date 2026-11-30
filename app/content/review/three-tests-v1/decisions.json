@@ -1,0 +1,509 @@
+{
+  "bankSha256": "59f266eb9714f7ae05f531766b3fe57231abb3361fc0674c50952707de72ce96",
+  "manifestSha256": "8ab848b7110ab65043f21b1c8a49a21f8dc416a2db3c0f8428becf27a7f20489",
+  "reviewer": "Tobias Mezger",
+  "date": "2026-11-30T03:41:26.938289+00:00",
+  "items": [
+    {
+      "id": "redwood-1-001",
+      "decision": "approve",
+      "notes": ""
+    },
+    {
+      "id": "redwood-1-008",
+      "decision": "approve",
+      "notes": ""
+    },
+    {
+      "id": "redwood-1-015",
+      "decision": "approve",
+      "notes": ""
+    },
+    {
+      "id": "redwood-1-014",
+      "decision": "approve",
+      "notes": ""
+    },
+    {
+      "id": "summit-1-010",
+      "decision": "approve",
+      "notes": ""
+    },
+    {
+      "id": "summit-1-036",
+      "decision": "approve",
+      "notes": ""
+    },
+    {
+      "id": "cake-2-verbal-027",
+      "decision": "approve",
+      "notes": ""
+    },
+    {
+      "id": "cake-2-verbal-041",
+      "decision": "approve",
+      "notes": ""
+    },
+    {
+      "id": "summit-1-012",
+      "decision": "approve",
+      "notes": ""
+    },
+    {
+      "id": "summit-1-035",
+      "decision": "approve",
+      "notes": ""
+    },
+    {
+      "id": "summit-1-042",
+      "decision": "approve",
+      "notes": ""
+    },
+    {
+      "id": "summit-1-030",
+      "decision": "approve",
+      "notes": ""
+    },
+    {
+      "id": "cake-2-verbal-048",
+      "decision": "approve",
+      "notes": ""
+    },
+    {
+      "id": "summit-1-057",
+      "decision": "approve",
+      "notes": ""
+    },
+    {
+      "id": "summit-1-005",
+      "decision": "approve",
+      "notes": ""
+    },
+    {
+      "id": "cake-2-verbal-014",
+      "decision": "approve",
+      "notes": ""
+    },
+    {
+      "id": "cake-2-verbal-031",
+      "decision": "approve",
+      "notes": ""
+    },
+    {
+      "id": "cake-2-verbal-011",
+      "decision": "approve",
+      "notes": ""
+    },
+    {
+      "id": "cake-2-verbal-025",
+      "decision": "approve",
+      "notes": ""
+    },
+    {
+      "id": "cake-2-verbal-038",
+      "decision": "approve",
+      "notes": ""
+    },
+    {
+      "id": "redwood-1-033",
+      "decision": "approve",
+      "notes": ""
+    },
+    {
+      "id": "redwood-1-039",
+      "decision": "approve",
+      "notes": ""
+    },
+    {
+      "id": "redwood-1-052",
+      "decision": "approve",
+      "notes": ""
+    },
+    {
+      "id": "redwood-1-057",
+      "decision": "approve",
+      "notes": ""
+    },
+    {
+      "id": "summit-1-068",
+      "decision": "approve",
+      "notes": ""
+    },
+    {
+      "id": "summit-1-101",
+      "decision": "approve",
+      "notes": ""
+    },
+    {
+      "id": "cake-2-quantitative-020",
+      "decision": "approve",
+      "notes": ""
+    },
+    {
+      "id": "cake-2-quantitative-022",
+      "decision": "approve",
+      "notes": ""
+    },
+    {
+      "id": "cake-2-quantitative-024",
+      "decision": "approve",
+      "notes": ""
+    },
+    {
+      "id": "cake-2-quantitative-025",
+      "decision": "approve",
+      "notes": ""
+    },
+    {
+      "id": "cake-2-quantitative-048",
+      "decision": "approve",
+      "notes": ""
+    },
+    {
+      "id": "summit-1-103",
+      "decision": "approve",
+      "notes": ""
+    },
+    {
+      "id": "cake-2-quantitative-010",
+      "decision": "approve",
+      "notes": ""
+    },
+    {
+      "id": "cake-2-quantitative-029",
+      "decision": "approve",
+      "notes": ""
+    },
+    {
+      "id": "cake-2-quantitative-019",
+      "decision": "approve",
+      "notes": ""
+    },
+    {
+      "id": "summit-1-110",
+      "decision": "approve",
+      "notes": ""
+    },
+    {
+      "id": "summit-1-100",
+      "decision": "approve",
+      "notes": ""
+    },
+    {
+      "id": "summit-1-066",
+      "decision": "approve",
+      "notes": ""
+    },
+    {
+      "id": "summit-1-111",
+      "decision": "approve",
+      "notes": ""
+    },
+    {
+      "id": "summit-1-061",
+      "decision": "approve",
+      "notes": ""
+    },
+    {
+      "id": "redwood-1-058",
+      "decision": "approve",
+      "notes": ""
+    },
+    {
+      "id": "redwood-1-073",
+      "decision": "approve",
+      "notes": ""
+    },
+    {
+      "id": "redwood-1-088",
+      "decision": "approve",
+      "notes": ""
+    },
+    {
+      "id": "redwood-1-070",
+      "decision": "approve",
+      "notes": ""
+    },
+    {
+      "id": "summit-1-115",
+      "decision": "approve",
+      "notes": ""
+    },
+    {
+      "id": "summit-1-128",
+      "decision": "approve",
+      "notes": ""
+    },
+    {
+      "id": "summit-1-136",
+      "decision": "approve",
+      "notes": ""
+    },
+    {
+      "id": "summit-1-142",
+      "decision": "approve",
+      "notes": ""
+    },
+    {
+      "id": "summit-1-143",
+      "decision": "approve",
+      "notes": ""
+    },
+    {
+      "id": "summit-1-144",
+      "decision": "approve",
+      "notes": ""
+    },
+    {
+      "id": "summit-1-148",
+      "decision": "approve",
+      "notes": ""
+    },
+    {
+      "id": "summit-1-149",
+      "decision": "approve",
+      "notes": ""
+    },
+    {
+      "id": "cake-2-reading-007",
+      "decision": "approve",
+      "notes": ""
+    },
+    {
+      "id": "cake-2-reading-012",
+      "decision": "approve",
+      "notes": ""
+    },
+    {
+      "id": "cake-2-reading-016",
+      "decision": "approve",
+      "notes": ""
+    },
+    {
+      "id": "cake-2-reading-028",
+      "decision": "approve",
+      "notes": ""
+    },
+    {
+      "id": "cake-2-reading-032",
+      "decision": "approve",
+      "notes": ""
+    },
+    {
+      "id": "cake-2-reading-038",
+      "decision": "approve",
+      "notes": ""
+    },
+    {
+      "id": "cake-2-reading-041",
+      "decision": "approve",
+      "notes": ""
+    },
+    {
+      "id": "cake-2-reading-042",
+      "decision": "approve",
+      "notes": ""
+    },
+    {
+      "id": "redwood-1-097",
+      "decision": "approve",
+      "notes": ""
+    },
+    {
+      "id": "redwood-1-105",
+      "decision": "approve",
+      "notes": ""
+    },
+    {
+      "id": "redwood-1-106",
+      "decision": "approve",
+      "notes": ""
+    },
+    {
+      "id": "redwood-1-110",
+      "decision": "approve",
+      "notes": ""
+    },
+    {
+      "id": "summit-1-195",
+      "decision": "approve",
+      "notes": ""
+    },
+    {
+      "id": "summit-1-212",
+      "decision": "approve",
+      "notes": ""
+    },
+    {
+      "id": "summit-1-228",
+      "decision": "approve",
+      "notes": ""
+    },
+    {
+      "id": "cake-2-mathematics-012",
+      "decision": "approve",
+      "notes": ""
+    },
+    {
+      "id": "cake-2-mathematics-043",
+      "decision": "approve",
+      "notes": ""
+    },
+    {
+      "id": "cake-2-mathematics-045",
+      "decision": "approve",
+      "notes": ""
+    },
+    {
+      "id": "cake-2-mathematics-059",
+      "decision": "approve",
+      "notes": ""
+    },
+    {
+      "id": "summit-1-207",
+      "decision": "approve",
+      "notes": ""
+    },
+    {
+      "id": "cake-2-mathematics-005",
+      "decision": "approve",
+      "notes": ""
+    },
+    {
+      "id": "cake-2-mathematics-015",
+      "decision": "approve",
+      "notes": ""
+    },
+    {
+      "id": "summit-1-236",
+      "decision": "approve",
+      "notes": ""
+    },
+    {
+      "id": "cake-2-mathematics-037",
+      "decision": "approve",
+      "notes": ""
+    },
+    {
+      "id": "summit-1-229",
+      "decision": "approve",
+      "notes": ""
+    },
+    {
+      "id": "summit-1-187",
+      "decision": "approve",
+      "notes": ""
+    },
+    {
+      "id": "summit-1-213",
+      "decision": "approve",
+      "notes": ""
+    },
+    {
+      "id": "cake-2-mathematics-030",
+      "decision": "approve",
+      "notes": ""
+    },
+    {
+      "id": "redwood-1-123",
+      "decision": "approve",
+      "notes": ""
+    },
+    {
+      "id": "redwood-1-126",
+      "decision": "approve",
+      "notes": ""
+    },
+    {
+      "id": "redwood-1-146",
+      "decision": "approve",
+      "notes": ""
+    },
+    {
+      "id": "redwood-1-149",
+      "decision": "approve",
+      "notes": ""
+    },
+    {
+      "id": "summit-1-264",
+      "decision": "approve",
+      "notes": ""
+    },
+    {
+      "id": "summit-1-272",
+      "decision": "approve",
+      "notes": ""
+    },
+    {
+      "id": "cake-2-language-030",
+      "decision": "approve",
+      "notes": ""
+    },
+    {
+      "id": "cake-2-language-043",
+      "decision": "approve",
+      "notes": ""
+    },
+    {
+      "id": "cake-2-language-052",
+      "decision": "approve",
+      "notes": ""
+    },
+    {
+      "id": "cake-2-language-054",
+      "decision": "approve",
+      "notes": ""
+    },
+    {
+      "id": "summit-1-283",
+      "decision": "approve",
+      "notes": ""
+    },
+    {
+      "id": "cake-2-language-044",
+      "decision": "approve",
+      "notes": ""
+    },
+    {
+      "id": "cake-2-language-057",
+      "decision": "approve",
+      "notes": ""
+    },
+    {
+      "id": "summit-1-256",
+      "decision": "approve",
+      "notes": ""
+    },
+    {
+      "id": "summit-1-266",
+      "decision": "approve",
+      "notes": ""
+    },
+    {
+      "id": "summit-1-252",
+      "decision": "approve",
+      "notes": ""
+    },
+    {
+      "id": "cake-2-language-016",
+      "decision": "approve",
+      "notes": ""
+    },
+    {
+      "id": "cake-2-language-008",
+      "decision": "approve",
+      "notes": ""
+    },
+    {
+      "id": "summit-1-246",
+      "decision": "approve",
+      "notes": ""
+    },
+    {
+      "id": "summit-1-267",
+      "decision": "approve",
+      "notes": ""
+    }
+  ],
+  "approvalBasis": "User explicitly approved the sample and requested adding all 713 questions and deploying: Approved, please add all 713 questions to the question bank and deploy."
+}

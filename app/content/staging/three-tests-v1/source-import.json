@@ -1,0 +1,33 @@
+{
+  "policy": "redwood-summit-cake-20-per-section-v1",
+  "inventorySha256": "b5d355d74c43454a34a7f0513ed1cdd969155e5e936ccfde13079f52aa01ae4a",
+  "distribution": {
+    "status": "permitted",
+    "basis": "Owner supplied these PDFs and explicitly requested adding these tests to the existing personal test bank on 2026-11-29. Records the requested personal-app use, not a general redistribution license."
+  },
+  "sources": [
+    {
+      "label": "redwoodprep-assessment",
+      "path": "/Users/tobiasmezger/Downloads/hspt-redwoodprep-assessment.pdf",
+      "sha256": "071347dbe7d12a042957a17b95671b6e29e2445473b872cd5aeb6ec1c6ec94a6",
+      "pages": 38,
+      "textCharacters": 65141
+    },
+    {
+      "label": "summit-test1",
+      "path": "/Users/tobiasmezger/Downloads/hspt-summit-test1.pdf",
+      "sha256": "bb44f271230477fc72ba1575a002a88f7ce762d276756c34f1bd1cafbe885939",
+      "pages": 46,
+      "textCharacters": 95839
+    },
+    {
+      "label": "testprepcake-full",
+      "path": "/Users/tobiasmezger/Downloads/hspt-testprepcake-full.pdf",
+      "sha256": "8cfbd4785bd9ba7f99296f0887e66a0b662bc94d93b3bdb256e5c5ffbd0cc6c6",
+      "pages": 22,
+      "textCharacters": 90936
+    }
+  ],
+  "baselineRelease": "all-sections-v0004",
+  "sampleRule": "20 per section: 4 Redwood, 8 Summit, 8 TestPrepCake; all 12 reading passages; fixed risk picks plus content-hash ranking; human approval pending."
+}

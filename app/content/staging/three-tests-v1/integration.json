@@ -1,0 +1,16 @@
+{
+  "status": "approved_and_integrated",
+  "release": "all-sections-v0005",
+  "added": 713,
+  "priorRecordsPreserved": 2276,
+  "total": 2989,
+  "sectionCounts": {
+    "verbal": 592,
+    "quantitative": 542,
+    "reading": 603,
+    "mathematics": 643,
+    "language": 609
+  },
+  "authorization": "User approved all 713 questions and explicitly requested deployment.",
+  "deployment": "Verify via GitHub commit status and production manifest; no physical iPad test performed."
+}

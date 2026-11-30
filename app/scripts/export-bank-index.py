@@ -17,8 +17,8 @@ body='<p>Release '+m['releaseId']+' · '+str(len(qs))+' questions available.</p>
 for sec,count in m['sectionCounts'].items():
  body+=f'<li><a href="{sec}.html">{sec.title()}: {count} questions available</a></li>'
  (out/(sec+'.html')).write_text(page(sec.title()+f' — {count} questions available',''.join(card(q) for q in qs if q['section']==sec)))
-(out/'index.html').write_text(page('HSPT question bank',body+'</ul><p>Barron’s Tests 2 and 3: 585 approved additions; 11 duplicates excluded. All previous questions preserved.</p>'))
+(out/'index.html').write_text(page('HSPT question bank',body+'</ul><p>Redwood, Summit and TestPrepCake: 713 approved additions; 33 duplicates excluded. All previous questions preserved.</p>'))
 text=f'# Phase IV question bank index\n\nActive local release: **{m["releaseId"]}** · **{len(qs):,} questions**.\n\n| Section | Available |\n|---|---:|\n'+''.join(f'| {s.title()} | {n} |\n' for s,n in m['sectionCounts'].items())
-text+='\n[Browse all section banks](bank-index/index.html).\n\n585 approved questions from Barron’s Tests 2 and 3 appended; 11 duplicates excluded. All 1,691 prior records remain unchanged. Source difficulty labels are editorial estimates. Student progress remains in the browser.\n\n[Active app manifest](../public/content/manifest.json) · [Cumulative bank](../public/content/banks/'+m['releaseId']+'.json) · [Publication receipt](releases/'+m['releaseId']+'.receipt.json).\n\nActivated locally. GitHub/Vercel deployment is separate.\n'
+text+='\n[Browse all section banks](bank-index/index.html).\n\n713 approved questions from Redwood, Summit and TestPrepCake appended; 33 duplicates excluded. All 2,276 prior records remain unchanged. Source difficulty labels are editorial estimates. Student progress remains in the browser.\n\n[Active app manifest](../public/content/manifest.json) · [Cumulative bank](../public/content/banks/'+m['releaseId']+'.json) · [Publication receipt](releases/'+m['releaseId']+'.receipt.json).\n\nActivated locally. GitHub/Vercel deployment is separate.\n'
 (A/'content/QUESTION_BANK_INDEX.md').write_text(text)
 print(m['sectionCounts'])

@@ -1,0 +1,142 @@
+{
+  "redwood-1-033": {
+    "path": "diagrams/redwood-1-033.svg",
+    "alt": "Three labeled figures for comparison."
+  },
+  "redwood-1-039": {
+    "path": "diagrams/redwood-1-039.svg",
+    "alt": "Triangle with labeled sides or angles."
+  },
+  "redwood-1-046": {
+    "path": "diagrams/redwood-1-046.svg",
+    "alt": "Triangle with labeled sides or angles."
+  },
+  "redwood-1-057": {
+    "path": "diagrams/redwood-1-057.svg",
+    "alt": "Rectangle ABCD with diagonal BD; AD is longer than AB."
+  },
+  "redwood-1-097": {
+    "path": "diagrams/redwood-1-097.svg",
+    "alt": "Triangle with labeled sides or angles."
+  },
+  "redwood-1-112": {
+    "path": "diagrams/redwood-1-112.svg",
+    "alt": "Circle with radius 3."
+  },
+  "summit-1-080": {
+    "path": "diagrams/summit-1-080.svg",
+    "alt": "Three labeled figures for comparison."
+  },
+  "summit-1-104": {
+    "path": "diagrams/summit-1-104.svg",
+    "alt": "Three labeled figures for comparison."
+  },
+  "summit-1-092": {
+    "path": "diagrams/summit-1-092.svg",
+    "alt": "Three labeled figures for comparison."
+  },
+  "summit-1-068": {
+    "path": "diagrams/summit-1-068.svg",
+    "alt": "Three labeled figures for comparison."
+  },
+  "summit-1-180": {
+    "path": "diagrams/summit-1-180.svg",
+    "alt": "Triangle with labeled sides or angles."
+  },
+  "summit-1-195": {
+    "path": "diagrams/summit-1-195.svg",
+    "alt": "Coordinate line through (0,4) and (2,0)."
+  },
+  "summit-1-212": {
+    "path": "diagrams/summit-1-212.svg",
+    "alt": "Bar chart with daily values 12,18,9,15,21."
+  },
+  "summit-1-228": {
+    "path": "diagrams/summit-1-228.svg",
+    "alt": "L-shaped polygon with six labeled side lengths."
+  },
+  "cake-2-quantitative-016": {
+    "path": "diagrams/cake-2-quantitative-016.svg",
+    "alt": "Three labeled figures for comparison."
+  },
+  "cake-2-quantitative-017": {
+    "path": "diagrams/cake-2-quantitative-017.svg",
+    "alt": "Rectangle with two diagonals I and II and bottom side III."
+  },
+  "cake-2-quantitative-018": {
+    "path": "diagrams/cake-2-quantitative-018.svg",
+    "alt": "Three labeled figures for comparison."
+  },
+  "cake-2-quantitative-019": {
+    "path": "diagrams/cake-2-quantitative-019.svg",
+    "alt": "Three labeled figures for comparison."
+  },
+  "cake-2-quantitative-020": {
+    "path": "diagrams/cake-2-quantitative-020.svg",
+    "alt": "Parallelogram with acute angle a, obtuse b, acute c."
+  },
+  "cake-2-quantitative-021": {
+    "path": "diagrams/cake-2-quantitative-021.svg",
+    "alt": "Regular hexagon: I bottom side, II long horizontal diagonal, III diagonal to upper right vertex."
+  },
+  "cake-2-quantitative-022": {
+    "path": "diagrams/cake-2-quantitative-022.svg",
+    "alt": "Three labeled figures for comparison."
+  },
+  "cake-2-quantitative-023": {
+    "path": "diagrams/cake-2-quantitative-023.svg",
+    "alt": "Three labeled figures for comparison."
+  },
+  "cake-2-quantitative-024": {
+    "path": "diagrams/cake-2-quantitative-024.svg",
+    "alt": "Three labeled figures for comparison."
+  },
+  "cake-2-quantitative-025": {
+    "path": "diagrams/cake-2-quantitative-025.svg",
+    "alt": "Three labeled figures for comparison."
+  },
+  "cake-2-mathematics-012": {
+    "path": "diagrams/cake-2-mathematics-012.svg",
+    "alt": "Triangle with labeled sides or angles."
+  },
+  "cake-2-mathematics-018": {
+    "path": "diagrams/cake-2-mathematics-018.svg",
+    "alt": "Triangle on a unit grid."
+  },
+  "cake-2-mathematics-023": {
+    "path": "diagrams/cake-2-mathematics-023.svg",
+    "alt": "Votes for four destinations."
+  },
+  "cake-2-mathematics-026": {
+    "path": "diagrams/cake-2-mathematics-026.svg",
+    "alt": "12 by 8 rectangle with a 4 by 4 square hole."
+  },
+  "cake-2-mathematics-031": {
+    "path": "diagrams/cake-2-mathematics-031.svg",
+    "alt": "Dot plot of books read; each dot represents one student."
+  },
+  "cake-2-mathematics-037": {
+    "path": "diagrams/cake-2-mathematics-037.svg",
+    "alt": "Rectangular prism with dimensions 6,4,2."
+  },
+  "cake-2-mathematics-043": {
+    "path": "diagrams/cake-2-mathematics-043.svg",
+    "alt": "Clock showing a quarter to nine."
+  },
+  "cake-2-mathematics-045": {
+    "path": "diagrams/cake-2-mathematics-045.svg",
+    "alt": "Square of side 6 with a quarter circle centered at its lower left corner; area outside the arc is shaded."
+  },
+  "cake-2-mathematics-055": {
+    "path": "diagrams/cake-2-mathematics-055.svg",
+    "alt": "House-shaped polygon with rectangle width 8, height 5, and triangular roof height 3."
+  },
+  "cake-2-mathematics-059": {
+    "path": "diagrams/cake-2-mathematics-059.svg",
+    "alt": "Shoe sizes and frequencies."
+  },
+  "cake-2-mathematics-063": {
+    "path": "diagrams/cake-2-mathematics-063.svg",
+    "alt": "Triangle with labeled sides or angles."
+  }
+}

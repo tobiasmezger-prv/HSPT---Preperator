@@ -5,9 +5,11 @@ import crypto from 'node:crypto';
 import {validateQuestion} from '../src/domain/contentSchema.mjs';
 export const sourcePolicy='source-import-20-per-section-v1';
 export const barrons23Policy='barrons-tests-2-3-20-per-section-v1';
+export const threeTestsPolicy='redwood-summit-cake-20-per-section-v1';
 export function sourceInventorySize(policy){
  if(policy===sourcePolicy)return 1192;
  if(policy===barrons23Policy)return 596;
+ if(policy===threeTestsPolicy)return 746;
  throw new Error('Unsupported source-import policy');
 }
 const read=p=>JSON.parse(fs.readFileSync(p,'utf8'));
@@ -31,6 +33,8 @@ export function acceptedSource(dir,reviewDir,root){
   const items=bank.filter(q=>q.section===section);insist(items.length>=20,'Source import requires at least 20 checked items per section');
   const sample=bank.filter(q=>q.section===section&&sampled.includes(q.id));insist(sample.length===20,'Source review requires 20 questions per section');
   for(const form of new Set(items.map(q=>q.provenance.sourceForm)))insist(sample.some(q=>q.provenance.sourceForm===form),'Source sample omits '+section+' / '+form);
+  if(policy.policy===threeTestsPolicy)for(const field of ['format','skill','difficulty'])insist(items.every(q=>sample.some(s=>s[field]===q[field])),'Three-test sample omits '+field+' coverage');
+  if(policy.policy===threeTestsPolicy)for(const [form,count] of Object.entries({'redwood-1':4,'summit-1':8,'cake-2':8}))insist(sample.filter(q=>q.provenance.sourceForm===form).length===count,'Three-test sample requires 4 Redwood, 8 Summit, 8 Cake per section');
   if(policy.policy===barrons23Policy)for(const form of ['barrons-2','barrons-3'])insist(sample.filter(q=>q.provenance.sourceForm===form).length===10,'Barrons sample requires 10 questions from each test per section');
  }
  insist(decisions.reviewer?.trim()&&Number.isFinite(Date.parse(decisions.date))&&decisions.items?.length===100&&new Set(decisions.items.map(x=>x.id)).size===100&&decisions.items.every(x=>sampled.includes(x.id)&&x.decision==='approve'),'Human source sample approval is incomplete');
@@ -39,6 +43,17 @@ export function acceptedSource(dir,reviewDir,root){
   const expected=new Set([2,3].flatMap(form=>Array.from({length:298},(_,i)=>`barrons-${form}-${String(i+1).padStart(3,'0')}`)));
   insist(inventory.items.every(x=>expected.has(x.id)),'Unexpected Barrons source position');
   insist(bank.every(q=>q.id===`${q.provenance.sourceForm}-${String(q.provenance.sourceQuestion).padStart(3,'0')}`),'Barrons question provenance does not match its ID');
+ }
+ if(policy.policy===threeTestsPolicy){
+  const expected=new Set([
+   ...Array.from({length:150},(_,i)=>`redwood-1-${String(i+1).padStart(3,'0')}`),
+   ...Array.from({length:298},(_,i)=>`summit-1-${String(i+1).padStart(3,'0')}`),
+   ...Object.entries({verbal:60,quantitative:52,reading:62,mathematics:64,language:60}).flatMap(([section,count])=>Array.from({length:count},(_,i)=>`cake-2-${section}-${String(i+1).padStart(3,'0')}`))
+  ]);
+  insist(inventory.items.every(x=>expected.has(x.id)),'Unexpected three-test source position');
+  insist(bank.every(q=>q.id===`${q.provenance.sourceForm}-${q.provenance.sourceForm==='cake-2'?q.section+'-':''}${String(q.provenance.sourceQuestion).padStart(3,'0')}`),'Three-test provenance does not match its ID');
+  const passages=new Set(bank.map(q=>q.passage?.id).filter(Boolean));
+  insist([...passages].every(id=>bank.some(q=>q.passage?.id===id&&sampled.includes(q.id))),'Three-test sample omits a reading passage');
  }
  const imported=new Set();for(const item of inventory.items){insist(['included','duplicate','blocked'].includes(item.disposition),'Unreconciled source item '+item.id);if(item.disposition==='included'){insist(ids.has(item.id),'Included source item missing from bank');imported.add(item.id);}else insist(item.reason?.trim()&&(item.disposition!=='duplicate'||item.canonicalId),'Missing source disposition reason');}
  insist(imported.size===bank.length&&[...ids].every(id=>imported.has(id)),'Bank and import inventory differ');

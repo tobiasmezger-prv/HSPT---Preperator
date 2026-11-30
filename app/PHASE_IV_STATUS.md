@@ -96,3 +96,12 @@ All 70 tests, TypeScript compilation, existing release validation, and productio
 ## Barron’s Tests 2 and 3 approved and added
 
 The owner approved the new samples. All 585 accepted additions are now in active local release `all-sections-v0004` (2,276 questions); 11 duplicate source positions remain excluded. Existing 1,691 records are unchanged. Section totals: verbal 458, quantitative 411, reading 464, mathematics 483, language 460. [Updated bank index](content/QUESTION_BANK_INDEX.md). No remote deployment in this step.
+
+## Pending intake — Redwood, Summit and TestPrepCake, 2026-11-29
+
+746 source positions reviewed and archived; 713 nonduplicate questions staged, 33 duplicate positions mapped to canonical IDs. All 35 required figures are recreated SVGs, and all 12 complete reading passages are included. The fresh 100-question review packet is `content/review/three-tests-v1/index.html` (20 per section, 4/8/8 source balance). User approval remains pending. See `content/staging/three-tests-v1/REPORT.md` for scope, evidence and limitations. The live all-sections-v0004 bank remains at 2,276 questions; this intake has not been integrated or deployed.
+
+
+### Three-test approval and integration
+
+Tobias approved all 713 additions and explicitly requested deployment. Approval is recorded in `app/content/review/three-tests-v1/decisions.json` (relative to the repository root). Release all-sections-v0005 contains 2,989 questions; all 2,276 prior records are unchanged. The 100 sampled questions are individually approved; the other 613 are accepted through sample approval. GitHub/Vercel deployment verification is recorded separately.

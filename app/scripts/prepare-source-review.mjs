@@ -3,7 +3,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import crypto from 'node:crypto';
 import {fileURLToPath} from 'node:url';
-import {barrons23Policy,sourceInventorySize} from './accepted-source.mjs';
+import {barrons23Policy,threeTestsPolicy,sourceInventorySize} from './accepted-source.mjs';
 import {validateQuestion} from '../src/domain/contentSchema.mjs';
 const root=path.resolve(path.dirname(fileURLToPath(import.meta.url)),'..');
 const dir=path.resolve(root,process.argv[2]??'content/staging/source-import-v1');
@@ -12,6 +12,7 @@ const read=p=>JSON.parse(fs.readFileSync(p,'utf8'));const hash=p=>crypto.createH
 try{
  const bank=read(path.join(dir,'bank.json')),checks=read(path.join(dir,'checks.json')),sha=hash(path.join(dir,'bank.json'));
  const policy=read(path.join(dir,'source-import.json')).policy;sourceInventorySize(policy);
+ if(policy===threeTestsPolicy)throw new Error("Use the three-tests intake package.py to preserve its 4/8/8 quotas, passage coverage and fixed risk picks.");
  if(checks.bankSha256!==sha||checks.items.length!==bank.length||new Set(checks.items.map(x=>x.id)).size!==bank.length||bank.some(q=>{validateQuestion(q);const c=checks.items.find(x=>x.id===q.id);return !c||['transcription','correctness','consistency','visual','duplicates'].some(k=>c[k]!=='pass');}))throw new Error('Complete all-item checks before generating the user review sample.');
  if(fs.existsSync(out))throw new Error('Review folder already exists. Preserve decisions and use a new revision folder.');
  const sections=['verbal','quantitative','reading','mathematics','language'],packets=[],sample=[];

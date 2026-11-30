@@ -1,0 +1,173 @@
+{
+  "baselineSha256": "f05fd188f592673684da0d7a3bb024fb28815ff842b486cfbccc0dd8b3858b27",
+  "method": "Full existing bank and incoming pool compared by token overlap, stem similarity, vocabulary target and semantic review. Shared templates, changed mathematical values and synonym-versus-antonym tasks are retained; equivalent same-sense vocabulary, classification sets, repeated passage facts and near-verbatim language errors are collapsed.",
+  "duplicates": [
+    {
+      "id": "redwood-1-019",
+      "canonicalId": "barrons-2-005",
+      "reason": "Same tested meaning, fact, classification set, or near-verbatim error; alternate distractors/context do not create a new item."
+    },
+    {
+      "id": "redwood-1-022",
+      "canonicalId": "barrons-2-165",
+      "reason": "Same tested meaning, fact, classification set, or near-verbatim error; alternate distractors/context do not create a new item."
+    },
+    {
+      "id": "redwood-1-084",
+      "canonicalId": "gables-1-057",
+      "reason": "Same tested meaning, fact, classification set, or near-verbatim error; alternate distractors/context do not create a new item."
+    },
+    {
+      "id": "summit-1-001",
+      "canonicalId": "barrons-2-165",
+      "reason": "Same tested meaning, fact, classification set, or near-verbatim error; alternate distractors/context do not create a new item."
+    },
+    {
+      "id": "summit-1-007",
+      "canonicalId": "barrons-2-154",
+      "reason": "Same tested meaning, fact, classification set, or near-verbatim error; alternate distractors/context do not create a new item."
+    },
+    {
+      "id": "summit-1-011",
+      "canonicalId": "gables-2-170",
+      "reason": "Same tested meaning, fact, classification set, or near-verbatim error; alternate distractors/context do not create a new item."
+    },
+    {
+      "id": "summit-1-017",
+      "canonicalId": "barrons-2-013",
+      "reason": "Same tested meaning, fact, classification set, or near-verbatim error; alternate distractors/context do not create a new item."
+    },
+    {
+      "id": "summit-1-020",
+      "canonicalId": "barrons-1-167",
+      "reason": "Same tested meaning, fact, classification set, or near-verbatim error; alternate distractors/context do not create a new item."
+    },
+    {
+      "id": "summit-1-037",
+      "canonicalId": "gables-2-158",
+      "reason": "Same tested meaning, fact, classification set, or near-verbatim error; alternate distractors/context do not create a new item."
+    },
+    {
+      "id": "summit-1-040",
+      "canonicalId": "ver-a1-038",
+      "reason": "Same tested meaning, fact, classification set, or near-verbatim error; alternate distractors/context do not create a new item."
+    },
+    {
+      "id": "summit-1-046",
+      "canonicalId": "barrons-3-053",
+      "reason": "Same tested meaning, fact, classification set, or near-verbatim error; alternate distractors/context do not create a new item."
+    },
+    {
+      "id": "summit-1-050",
+      "canonicalId": "barrons-2-159",
+      "reason": "Same tested meaning, fact, classification set, or near-verbatim error; alternate distractors/context do not create a new item."
+    },
+    {
+      "id": "summit-1-158",
+      "canonicalId": "rea-a1-067",
+      "reason": "Same tested meaning, fact, classification set, or near-verbatim error; alternate distractors/context do not create a new item."
+    },
+    {
+      "id": "summit-1-159",
+      "canonicalId": "rea-a1-096",
+      "reason": "Same tested meaning, fact, classification set, or near-verbatim error; alternate distractors/context do not create a new item."
+    },
+    {
+      "id": "summit-1-162",
+      "canonicalId": "barrons-2-059",
+      "reason": "Same tested meaning, fact, classification set, or near-verbatim error; alternate distractors/context do not create a new item."
+    },
+    {
+      "id": "summit-1-166",
+      "canonicalId": "ver-a1-025",
+      "reason": "Same tested meaning, fact, classification set, or near-verbatim error; alternate distractors/context do not create a new item."
+    },
+    {
+      "id": "summit-1-169",
+      "canonicalId": "ver-a1-019",
+      "reason": "Same tested meaning, fact, classification set, or near-verbatim error; alternate distractors/context do not create a new item."
+    },
+    {
+      "id": "cake-2-verbal-001",
+      "canonicalId": "summit-1-047",
+      "reason": "Same tested meaning, fact, classification set, or near-verbatim error; alternate distractors/context do not create a new item."
+    },
+    {
+      "id": "cake-2-verbal-017",
+      "canonicalId": "summit-1-030",
+      "reason": "Same tested meaning, fact, classification set, or near-verbatim error; alternate distractors/context do not create a new item."
+    },
+    {
+      "id": "cake-2-verbal-030",
+      "canonicalId": "ver-a1-010",
+      "reason": "Same tested meaning, fact, classification set, or near-verbatim error; alternate distractors/context do not create a new item."
+    },
+    {
+      "id": "cake-2-verbal-051",
+      "canonicalId": "summit-1-045",
+      "reason": "Same tested meaning, fact, classification set, or near-verbatim error; alternate distractors/context do not create a new item."
+    },
+    {
+      "id": "cake-2-verbal-060",
+      "canonicalId": "summit-1-163",
+      "reason": "Same tested meaning, fact, classification set, or near-verbatim error; alternate distractors/context do not create a new item."
+    },
+    {
+      "id": "cake-2-reading-014",
+      "canonicalId": "summit-1-134",
+      "reason": "Same tested meaning, fact, classification set, or near-verbatim error; alternate distractors/context do not create a new item."
+    },
+    {
+      "id": "cake-2-reading-015",
+      "canonicalId": "summit-1-133",
+      "reason": "Same tested meaning, fact, classification set, or near-verbatim error; alternate distractors/context do not create a new item."
+    },
+    {
+      "id": "cake-2-reading-017",
+      "canonicalId": "summit-1-137",
+      "reason": "Same tested meaning, fact, classification set, or near-verbatim error; alternate distractors/context do not create a new item."
+    },
+    {
+      "id": "cake-2-reading-019",
+      "canonicalId": "summit-1-136",
+      "reason": "Same tested meaning, fact, classification set, or near-verbatim error; alternate distractors/context do not create a new item."
+    },
+    {
+      "id": "cake-2-reading-048",
+      "canonicalId": "ver-a1-024",
+      "reason": "Same tested meaning, fact, classification set, or near-verbatim error; alternate distractors/context do not create a new item."
+    },
+    {
+      "id": "cake-2-reading-049",
+      "canonicalId": "rea-a1-068",
+      "reason": "Same tested meaning, fact, classification set, or near-verbatim error; alternate distractors/context do not create a new item."
+    },
+    {
+      "id": "cake-2-reading-052",
+      "canonicalId": "ver-a1-016",
+      "reason": "Same tested meaning, fact, classification set, or near-verbatim error; alternate distractors/context do not create a new item."
+    },
+    {
+      "id": "cake-2-reading-060",
+      "canonicalId": "ver-a1-006",
+      "reason": "Same tested meaning, fact, classification set, or near-verbatim error; alternate distractors/context do not create a new item."
+    },
+    {
+      "id": "cake-2-reading-061",
+      "canonicalId": "gables-2-058",
+      "reason": "Same tested meaning, fact, classification set, or near-verbatim error; alternate distractors/context do not create a new item."
+    },
+    {
+      "id": "cake-2-reading-062",
+      "canonicalId": "summit-1-161",
+      "reason": "Same tested meaning, fact, classification set, or near-verbatim error; alternate distractors/context do not create a new item."
+    },
+    {
+      "id": "cake-2-language-013",
+      "canonicalId": "summit-1-276",
+      "reason": "Same tested meaning, fact, classification set, or near-verbatim error; alternate distractors/context do not create a new item."
+    }
+  ],
+  "candidatePairsReviewed": 437,
+  "limitation": "Semantic similarity is judgment-based, not proof of exhaustive conceptual uniqueness."
+}

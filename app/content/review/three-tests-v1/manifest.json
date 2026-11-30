@@ -1,0 +1,627 @@
+{
+  "policy": "redwood-summit-cake-20-per-section-v1",
+  "bankSha256": "59f266eb9714f7ae05f531766b3fe57231abb3361fc0674c50952707de72ce96",
+  "checksSha256": "acd611646b9641122ff981bd230699ce441cd4e4a61f2518482592ea4e9242cd",
+  "policySha256": "acb33d9835475b26603853ebf40472c60c77bf8b5b3f1bc41b6b0b450018990a",
+  "sample": [
+    {
+      "id": "redwood-1-001",
+      "section": "verbal",
+      "sourceForm": "redwood-1"
+    },
+    {
+      "id": "redwood-1-008",
+      "section": "verbal",
+      "sourceForm": "redwood-1"
+    },
+    {
+      "id": "redwood-1-015",
+      "section": "verbal",
+      "sourceForm": "redwood-1"
+    },
+    {
+      "id": "redwood-1-014",
+      "section": "verbal",
+      "sourceForm": "redwood-1"
+    },
+    {
+      "id": "summit-1-010",
+      "section": "verbal",
+      "sourceForm": "summit-1"
+    },
+    {
+      "id": "summit-1-036",
+      "section": "verbal",
+      "sourceForm": "summit-1"
+    },
+    {
+      "id": "cake-2-verbal-027",
+      "section": "verbal",
+      "sourceForm": "cake-2"
+    },
+    {
+      "id": "cake-2-verbal-041",
+      "section": "verbal",
+      "sourceForm": "cake-2"
+    },
+    {
+      "id": "summit-1-012",
+      "section": "verbal",
+      "sourceForm": "summit-1"
+    },
+    {
+      "id": "summit-1-035",
+      "section": "verbal",
+      "sourceForm": "summit-1"
+    },
+    {
+      "id": "summit-1-042",
+      "section": "verbal",
+      "sourceForm": "summit-1"
+    },
+    {
+      "id": "summit-1-030",
+      "section": "verbal",
+      "sourceForm": "summit-1"
+    },
+    {
+      "id": "cake-2-verbal-048",
+      "section": "verbal",
+      "sourceForm": "cake-2"
+    },
+    {
+      "id": "summit-1-057",
+      "section": "verbal",
+      "sourceForm": "summit-1"
+    },
+    {
+      "id": "summit-1-005",
+      "section": "verbal",
+      "sourceForm": "summit-1"
+    },
+    {
+      "id": "cake-2-verbal-014",
+      "section": "verbal",
+      "sourceForm": "cake-2"
+    },
+    {
+      "id": "cake-2-verbal-031",
+      "section": "verbal",
+      "sourceForm": "cake-2"
+    },
+    {
+      "id": "cake-2-verbal-011",
+      "section": "verbal",
+      "sourceForm": "cake-2"
+    },
+    {
+      "id": "cake-2-verbal-025",
+      "section": "verbal",
+      "sourceForm": "cake-2"
+    },
+    {
+      "id": "cake-2-verbal-038",
+      "section": "verbal",
+      "sourceForm": "cake-2"
+    },
+    {
+      "id": "redwood-1-033",
+      "section": "quantitative",
+      "sourceForm": "redwood-1"
+    },
+    {
+      "id": "redwood-1-039",
+      "section": "quantitative",
+      "sourceForm": "redwood-1"
+    },
+    {
+      "id": "redwood-1-052",
+      "section": "quantitative",
+      "sourceForm": "redwood-1"
+    },
+    {
+      "id": "redwood-1-057",
+      "section": "quantitative",
+      "sourceForm": "redwood-1"
+    },
+    {
+      "id": "summit-1-068",
+      "section": "quantitative",
+      "sourceForm": "summit-1"
+    },
+    {
+      "id": "summit-1-101",
+      "section": "quantitative",
+      "sourceForm": "summit-1"
+    },
+    {
+      "id": "cake-2-quantitative-020",
+      "section": "quantitative",
+      "sourceForm": "cake-2"
+    },
+    {
+      "id": "cake-2-quantitative-022",
+      "section": "quantitative",
+      "sourceForm": "cake-2"
+    },
+    {
+      "id": "cake-2-quantitative-024",
+      "section": "quantitative",
+      "sourceForm": "cake-2"
+    },
+    {
+      "id": "cake-2-quantitative-025",
+      "section": "quantitative",
+      "sourceForm": "cake-2"
+    },
+    {
+      "id": "cake-2-quantitative-048",
+      "section": "quantitative",
+      "sourceForm": "cake-2"
+    },
+    {
+      "id": "summit-1-103",
+      "section": "quantitative",
+      "sourceForm": "summit-1"
+    },
+    {
+      "id": "cake-2-quantitative-010",
+      "section": "quantitative",
+      "sourceForm": "cake-2"
+    },
+    {
+      "id": "cake-2-quantitative-029",
+      "section": "quantitative",
+      "sourceForm": "cake-2"
+    },
+    {
+      "id": "cake-2-quantitative-019",
+      "section": "quantitative",
+      "sourceForm": "cake-2"
+    },
+    {
+      "id": "summit-1-110",
+      "section": "quantitative",
+      "sourceForm": "summit-1"
+    },
+    {
+      "id": "summit-1-100",
+      "section": "quantitative",
+      "sourceForm": "summit-1"
+    },
+    {
+      "id": "summit-1-066",
+      "section": "quantitative",
+      "sourceForm": "summit-1"
+    },
+    {
+      "id": "summit-1-111",
+      "section": "quantitative",
+      "sourceForm": "summit-1"
+    },
+    {
+      "id": "summit-1-061",
+      "section": "quantitative",
+      "sourceForm": "summit-1"
+    },
+    {
+      "id": "redwood-1-058",
+      "section": "reading",
+      "sourceForm": "redwood-1"
+    },
+    {
+      "id": "redwood-1-073",
+      "section": "reading",
+      "sourceForm": "redwood-1"
+    },
+    {
+      "id": "redwood-1-088",
+      "section": "reading",
+      "sourceForm": "redwood-1"
+    },
+    {
+      "id": "redwood-1-070",
+      "section": "reading",
+      "sourceForm": "redwood-1"
+    },
+    {
+      "id": "summit-1-115",
+      "section": "reading",
+      "sourceForm": "summit-1"
+    },
+    {
+      "id": "summit-1-128",
+      "section": "reading",
+      "sourceForm": "summit-1"
+    },
+    {
+      "id": "summit-1-136",
+      "section": "reading",
+      "sourceForm": "summit-1"
+    },
+    {
+      "id": "summit-1-142",
+      "section": "reading",
+      "sourceForm": "summit-1"
+    },
+    {
+      "id": "summit-1-143",
+      "section": "reading",
+      "sourceForm": "summit-1"
+    },
+    {
+      "id": "summit-1-144",
+      "section": "reading",
+      "sourceForm": "summit-1"
+    },
+    {
+      "id": "summit-1-148",
+      "section": "reading",
+      "sourceForm": "summit-1"
+    },
+    {
+      "id": "summit-1-149",
+      "section": "reading",
+      "sourceForm": "summit-1"
+    },
+    {
+      "id": "cake-2-reading-007",
+      "section": "reading",
+      "sourceForm": "cake-2"
+    },
+    {
+      "id": "cake-2-reading-012",
+      "section": "reading",
+      "sourceForm": "cake-2"
+    },
+    {
+      "id": "cake-2-reading-016",
+      "section": "reading",
+      "sourceForm": "cake-2"
+    },
+    {
+      "id": "cake-2-reading-028",
+      "section": "reading",
+      "sourceForm": "cake-2"
+    },
+    {
+      "id": "cake-2-reading-032",
+      "section": "reading",
+      "sourceForm": "cake-2"
+    },
+    {
+      "id": "cake-2-reading-038",
+      "section": "reading",
+      "sourceForm": "cake-2"
+    },
+    {
+      "id": "cake-2-reading-041",
+      "section": "reading",
+      "sourceForm": "cake-2"
+    },
+    {
+      "id": "cake-2-reading-042",
+      "section": "reading",
+      "sourceForm": "cake-2"
+    },
+    {
+      "id": "redwood-1-097",
+      "section": "mathematics",
+      "sourceForm": "redwood-1"
+    },
+    {
+      "id": "redwood-1-105",
+      "section": "mathematics",
+      "sourceForm": "redwood-1"
+    },
+    {
+      "id": "redwood-1-106",
+      "section": "mathematics",
+      "sourceForm": "redwood-1"
+    },
+    {
+      "id": "redwood-1-110",
+      "section": "mathematics",
+      "sourceForm": "redwood-1"
+    },
+    {
+      "id": "summit-1-195",
+      "section": "mathematics",
+      "sourceForm": "summit-1"
+    },
+    {
+      "id": "summit-1-212",
+      "section": "mathematics",
+      "sourceForm": "summit-1"
+    },
+    {
+      "id": "summit-1-228",
+      "section": "mathematics",
+      "sourceForm": "summit-1"
+    },
+    {
+      "id": "cake-2-mathematics-012",
+      "section": "mathematics",
+      "sourceForm": "cake-2"
+    },
+    {
+      "id": "cake-2-mathematics-043",
+      "section": "mathematics",
+      "sourceForm": "cake-2"
+    },
+    {
+      "id": "cake-2-mathematics-045",
+      "section": "mathematics",
+      "sourceForm": "cake-2"
+    },
+    {
+      "id": "cake-2-mathematics-059",
+      "section": "mathematics",
+      "sourceForm": "cake-2"
+    },
+    {
+      "id": "summit-1-207",
+      "section": "mathematics",
+      "sourceForm": "summit-1"
+    },
+    {
+      "id": "cake-2-mathematics-005",
+      "section": "mathematics",
+      "sourceForm": "cake-2"
+    },
+    {
+      "id": "cake-2-mathematics-015",
+      "section": "mathematics",
+      "sourceForm": "cake-2"
+    },
+    {
+      "id": "summit-1-236",
+      "section": "mathematics",
+      "sourceForm": "summit-1"
+    },
+    {
+      "id": "cake-2-mathematics-037",
+      "section": "mathematics",
+      "sourceForm": "cake-2"
+    },
+    {
+      "id": "summit-1-229",
+      "section": "mathematics",
+      "sourceForm": "summit-1"
+    },
+    {
+      "id": "summit-1-187",
+      "section": "mathematics",
+      "sourceForm": "summit-1"
+    },
+    {
+      "id": "summit-1-213",
+      "section": "mathematics",
+      "sourceForm": "summit-1"
+    },
+    {
+      "id": "cake-2-mathematics-030",
+      "section": "mathematics",
+      "sourceForm": "cake-2"
+    },
+    {
+      "id": "redwood-1-123",
+      "section": "language",
+      "sourceForm": "redwood-1"
+    },
+    {
+      "id": "redwood-1-126",
+      "section": "language",
+      "sourceForm": "redwood-1"
+    },
+    {
+      "id": "redwood-1-146",
+      "section": "language",
+      "sourceForm": "redwood-1"
+    },
+    {
+      "id": "redwood-1-149",
+      "section": "language",
+      "sourceForm": "redwood-1"
+    },
+    {
+      "id": "summit-1-264",
+      "section": "language",
+      "sourceForm": "summit-1"
+    },
+    {
+      "id": "summit-1-272",
+      "section": "language",
+      "sourceForm": "summit-1"
+    },
+    {
+      "id": "cake-2-language-030",
+      "section": "language",
+      "sourceForm": "cake-2"
+    },
+    {
+      "id": "cake-2-language-043",
+      "section": "language",
+      "sourceForm": "cake-2"
+    },
+    {
+      "id": "cake-2-language-052",
+      "section": "language",
+      "sourceForm": "cake-2"
+    },
+    {
+      "id": "cake-2-language-054",
+      "section": "language",
+      "sourceForm": "cake-2"
+    },
+    {
+      "id": "summit-1-283",
+      "section": "language",
+      "sourceForm": "summit-1"
+    },
+    {
+      "id": "cake-2-language-044",
+      "section": "language",
+      "sourceForm": "cake-2"
+    },
+    {
+      "id": "cake-2-language-057",
+      "section": "language",
+      "sourceForm": "cake-2"
+    },
+    {
+      "id": "summit-1-256",
+      "section": "language",
+      "sourceForm": "summit-1"
+    },
+    {
+      "id": "summit-1-266",
+      "section": "language",
+      "sourceForm": "summit-1"
+    },
+    {
+      "id": "summit-1-252",
+      "section": "language",
+      "sourceForm": "summit-1"
+    },
+    {
+      "id": "cake-2-language-016",
+      "section": "language",
+      "sourceForm": "cake-2"
+    },
+    {
+      "id": "cake-2-language-008",
+      "section": "language",
+      "sourceForm": "cake-2"
+    },
+    {
+      "id": "summit-1-246",
+      "section": "language",
+      "sourceForm": "summit-1"
+    },
+    {
+      "id": "summit-1-267",
+      "section": "language",
+      "sourceForm": "summit-1"
+    }
+  ],
+  "coverage": {
+    "verbal": {
+      "format": [
+        "analogies",
+        "antonyms",
+        "classification",
+        "logical_reasoning",
+        "synonyms"
+      ],
+      "skill": [
+        "analogies",
+        "antonyms",
+        "classification",
+        "logical_reasoning",
+        "synonyms"
+      ],
+      "difficulty": [
+        "1",
+        "2"
+      ]
+    },
+    "quantitative": {
+      "format": [
+        "geometric_comparison",
+        "nongeometric_comparison",
+        "number_manipulation",
+        "number_series"
+      ],
+      "skill": [
+        "geometric_comparison",
+        "number_manipulation",
+        "numeric_comparison",
+        "sequence_additive",
+        "sequence_multiplicative",
+        "symbolic_pattern"
+      ],
+      "difficulty": [
+        "1",
+        "2",
+        "3"
+      ]
+    },
+    "reading": {
+      "format": [
+        "passage_author_purpose",
+        "passage_detail",
+        "passage_evidence",
+        "passage_inference",
+        "passage_literary_interpretation",
+        "passage_main_idea",
+        "passage_structure",
+        "passage_tone",
+        "passage_vocabulary_context",
+        "standalone_vocabulary"
+      ],
+      "skill": [
+        "author_purpose",
+        "detail",
+        "evidence",
+        "inference",
+        "literary_interpretation",
+        "main_idea",
+        "standalone_vocabulary",
+        "structure",
+        "tone",
+        "vocabulary_context"
+      ],
+      "difficulty": [
+        "1",
+        "2"
+      ]
+    },
+    "mathematics": {
+      "format": [
+        "algebra",
+        "figure_numeric",
+        "geometry",
+        "measurement",
+        "number_computation",
+        "ratios_percent",
+        "statistics_probability"
+      ],
+      "skill": [
+        "algebra",
+        "geometry",
+        "measurement",
+        "number_computation",
+        "ratios_percent",
+        "statistics_probability"
+      ],
+      "difficulty": [
+        "1",
+        "2",
+        "3"
+      ]
+    },
+    "language": {
+      "format": [
+        "error_detection",
+        "irrelevant_sentence",
+        "paragraph_insertion",
+        "paragraph_revision",
+        "sentence_combining",
+        "spelling",
+        "supporting_detail",
+        "topic_sentence",
+        "transition"
+      ],
+      "skill": [
+        "composition",
+        "grammar",
+        "spelling"
+      ],
+      "difficulty": [
+        "1",
+        "2"
+      ]
+    }
+  }
+}

@@ -260,3 +260,16 @@ Implementation: `app/scripts/stage-source-import.py` creates the inventory once;
 The owner's request to add these two photographed tests uses the same Phase IV source-import workflow: inventory all **596 numbered positions**, normalize text and recreate individual figures, independently review every answer and explanation, reconcile the printed keys and duplicates, then request approval of **20 sampled questions per section**. For this delivery, select ten from each test in every section and cover all reading passages, available formats, skills, difficulty levels, and identified risks. Source-against-itself calibration remains `not_applicable_source_import`.
 
 The separately named policy `barrons-tests-2-3-20-per-section-v1` requires exactly Tests 2 and 3, questions 1–298 each. It does not change the earlier 1,192-position policy or reuse its approval. Record duplicate positions with their canonical existing/new IDs. After the new sample is approved, append all checked, nonduplicate additions through the existing immutable release publisher and regenerate the overall and per-section indexes. Preserve existing question IDs/content, session history, and progress. Pending staging files are not a published bank.
+
+### Subsequent source intake: Redwood, Summit and TestPrepCake (2026-11-29)
+
+This separately named intake follows the same Phase IV append-only source-import track. Inventory all **746 positions** (Redwood assessment 150, Summit Test 1 298, TestPrepCake/Aim Prep Test 2 298), retain original keys and source locators, independently review every item, recreate required diagrams, and reconcile duplicates against the entire live bank and within the intake. Source-against-itself calibration is `not_applicable_source_import`.
+
+Policy `redwood-summit-cake-20-per-section-v1` requires a fresh **20-question sample per section**, comprising 4 Redwood, 8 Summit and 8 TestPrepCake questions. Cover all 12 reading passages, available question formats and difficulty levels, with fixed risk selections plus content-hash-ranked coverage/fill. The intake-specific `output/imports/three-tests-2026-11-29/tools/package.py` creates this packet and never approves decisions. The existing acceptance gate enforces source identities, 746-position coverage, sample proportions, passage coverage, evidence hashes and human approval. Earlier policies and approvals remain unchanged.
+
+Current staging: `app/content/staging/three-tests-v1/`; sample: `app/content/review/three-tests-v1/index.html`. There are **713 proposed additions and 33 duplicate positions**, pending approval. Approving the sample authorizes appending all 713 checked additions, not only the sampled 100. Publication must create a new cumulative release and update the overall/per-section index while preserving existing IDs and progress.
+
+
+### Three-test approval and integration
+
+Tobias approved all 713 additions and explicitly requested deployment. Approval is recorded in `app/content/review/three-tests-v1/decisions.json` (relative to the repository root). Release all-sections-v0005 contains 2,989 questions; all 2,276 prior records are unchanged. The 100 sampled questions are individually approved; the other 613 are accepted through sample approval. GitHub/Vercel deployment verification is recorded separately.

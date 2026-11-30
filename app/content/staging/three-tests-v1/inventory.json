@@ -1,0 +1,6038 @@
+{
+  "items": [
+    {
+      "id": "redwood-1-001",
+      "sourceForm": "redwood-1",
+      "sourceQuestion": 1,
+      "section": "verbal",
+      "sourcePage": 5,
+      "disposition": "included"
+    },
+    {
+      "id": "redwood-1-002",
+      "sourceForm": "redwood-1",
+      "sourceQuestion": 2,
+      "section": "verbal",
+      "sourcePage": 5,
+      "disposition": "included"
+    },
+    {
+      "id": "redwood-1-003",
+      "sourceForm": "redwood-1",
+      "sourceQuestion": 3,
+      "section": "verbal",
+      "sourcePage": 5,
+      "disposition": "included"
+    },
+    {
+      "id": "redwood-1-004",
+      "sourceForm": "redwood-1",
+      "sourceQuestion": 4,
+      "section": "verbal",
+      "sourcePage": 5,
+      "disposition": "included"
+    },
+    {
+      "id": "redwood-1-005",
+      "sourceForm": "redwood-1",
+      "sourceQuestion": 5,
+      "section": "verbal",
+      "sourcePage": 5,
+      "disposition": "included"
+    },
+    {
+      "id": "redwood-1-006",
+      "sourceForm": "redwood-1",
+      "sourceQuestion": 6,
+      "section": "verbal",
+      "sourcePage": 5,
+      "disposition": "included"
+    },
+    {
+      "id": "redwood-1-007",
+      "sourceForm": "redwood-1",
+      "sourceQuestion": 7,
+      "section": "verbal",
+      "sourcePage": 5,
+      "disposition": "included"
+    },
+    {
+      "id": "redwood-1-008",
+      "sourceForm": "redwood-1",
+      "sourceQuestion": 8,
+      "section": "verbal",
+      "sourcePage": 5,
+      "disposition": "included"
+    },
+    {
+      "id": "redwood-1-009",
+      "sourceForm": "redwood-1",
+      "sourceQuestion": 9,
+      "section": "verbal",
+      "sourcePage": 5,
+      "disposition": "included"
+    },
+    {
+      "id": "redwood-1-010",
+      "sourceForm": "redwood-1",
+      "sourceQuestion": 10,
+      "section": "verbal",
+      "sourcePage": 5,
+      "disposition": "included"
+    },
+    {
+      "id": "redwood-1-011",
+      "sourceForm": "redwood-1",
+      "sourceQuestion": 11,
+      "section": "verbal",
+      "sourcePage": 6,
+      "disposition": "included"
+    },
+    {
+      "id": "redwood-1-012",
+      "sourceForm": "redwood-1",
+      "sourceQuestion": 12,
+      "section": "verbal",
+      "sourcePage": 6,
+      "disposition": "included"
+    },
+    {
+      "id": "redwood-1-013",
+      "sourceForm": "redwood-1",
+      "sourceQuestion": 13,
+      "section": "verbal",
+      "sourcePage": 6,
+      "disposition": "included"
+    },
+    {
+      "id": "redwood-1-014",
+      "sourceForm": "redwood-1",
+      "sourceQuestion": 14,
+      "section": "verbal",
+      "sourcePage": 6,
+      "disposition": "included"
+    },
+    {
+      "id": "redwood-1-015",
+      "sourceForm": "redwood-1",
+      "sourceQuestion": 15,
+      "section": "verbal",
+      "sourcePage": 6,
+      "disposition": "included"
+    },
+    {
+      "id": "redwood-1-016",
+      "sourceForm": "redwood-1",
+      "sourceQuestion": 16,
+      "section": "verbal",
+      "sourcePage": 6,
+      "disposition": "included"
+    },
+    {
+      "id": "redwood-1-017",
+      "sourceForm": "redwood-1",
+      "sourceQuestion": 17,
+      "section": "verbal",
+      "sourcePage": 6,
+      "disposition": "included"
+    },
+    {
+      "id": "redwood-1-018",
+      "sourceForm": "redwood-1",
+      "sourceQuestion": 18,
+      "section": "verbal",
+      "sourcePage": 6,
+      "disposition": "included"
+    },
+    {
+      "id": "redwood-1-019",
+      "sourceForm": "redwood-1",
+      "sourceQuestion": 19,
+      "section": "verbal",
+      "sourcePage": 6,
+      "disposition": "duplicate",
+      "canonicalId": "barrons-2-005",
+      "reason": "Equivalent tested content; see duplicate-decisions.json."
+    },
+    {
+      "id": "redwood-1-020",
+      "sourceForm": "redwood-1",
+      "sourceQuestion": 20,
+      "section": "verbal",
+      "sourcePage": 6,
+      "disposition": "included"
+    },
+    {
+      "id": "redwood-1-021",
+      "sourceForm": "redwood-1",
+      "sourceQuestion": 21,
+      "section": "verbal",
+      "sourcePage": 6,
+      "disposition": "included"
+    },
+    {
+      "id": "redwood-1-022",
+      "sourceForm": "redwood-1",
+      "sourceQuestion": 22,
+      "section": "verbal",
+      "sourcePage": 6,
+      "disposition": "duplicate",
+      "canonicalId": "barrons-2-165",
+      "reason": "Equivalent tested content; see duplicate-decisions.json."
+    },
+    {
+      "id": "redwood-1-023",
+      "sourceForm": "redwood-1",
+      "sourceQuestion": 23,
+      "section": "verbal",
+      "sourcePage": 6,
+      "disposition": "included"
+    },
+    {
+      "id": "redwood-1-024",
+      "sourceForm": "redwood-1",
+      "sourceQuestion": 24,
+      "section": "verbal",
+      "sourcePage": 6,
+      "disposition": "included"
+    },
+    {
+      "id": "redwood-1-025",
+      "sourceForm": "redwood-1",
+      "sourceQuestion": 25,
+      "section": "verbal",
+      "sourcePage": 6,
+      "disposition": "included"
+    },
+    {
+      "id": "redwood-1-026",
+      "sourceForm": "redwood-1",
+      "sourceQuestion": 26,
+      "section": "verbal",
+      "sourcePage": 7,
+      "disposition": "included"
+    },
+    {
+      "id": "redwood-1-027",
+      "sourceForm": "redwood-1",
+      "sourceQuestion": 27,
+      "section": "verbal",
+      "sourcePage": 7,
+      "disposition": "included"
+    },
+    {
+      "id": "redwood-1-028",
+      "sourceForm": "redwood-1",
+      "sourceQuestion": 28,
+      "section": "verbal",
+      "sourcePage": 7,
+      "disposition": "included"
+    },
+    {
+      "id": "redwood-1-029",
+      "sourceForm": "redwood-1",
+      "sourceQuestion": 29,
+      "section": "verbal",
+      "sourcePage": 7,
+      "disposition": "included"
+    },
+    {
+      "id": "redwood-1-030",
+      "sourceForm": "redwood-1",
+      "sourceQuestion": 30,
+      "section": "verbal",
+      "sourcePage": 7,
+      "disposition": "included"
+    },
+    {
+      "id": "redwood-1-031",
+      "sourceForm": "redwood-1",
+      "sourceQuestion": 31,
+      "section": "quantitative",
+      "sourcePage": 9,
+      "disposition": "included"
+    },
+    {
+      "id": "redwood-1-032",
+      "sourceForm": "redwood-1",
+      "sourceQuestion": 32,
+      "section": "quantitative",
+      "sourcePage": 9,
+      "disposition": "included"
+    },
+    {
+      "id": "redwood-1-033",
+      "sourceForm": "redwood-1",
+      "sourceQuestion": 33,
+      "section": "quantitative",
+      "sourcePage": 9,
+      "disposition": "included"
+    },
+    {
+      "id": "redwood-1-034",
+      "sourceForm": "redwood-1",
+      "sourceQuestion": 34,
+      "section": "quantitative",
+      "sourcePage": 9,
+      "disposition": "included"
+    },
+    {
+      "id": "redwood-1-035",
+      "sourceForm": "redwood-1",
+      "sourceQuestion": 35,
+      "section": "quantitative",
+      "sourcePage": 9,
+      "disposition": "included"
+    },
+    {
+      "id": "redwood-1-036",
+      "sourceForm": "redwood-1",
+      "sourceQuestion": 36,
+      "section": "quantitative",
+      "sourcePage": 9,
+      "disposition": "included"
+    },
+    {
+      "id": "redwood-1-037",
+      "sourceForm": "redwood-1",
+      "sourceQuestion": 37,
+      "section": "quantitative",
+      "sourcePage": 9,
+      "disposition": "included"
+    },
+    {
+      "id": "redwood-1-038",
+      "sourceForm": "redwood-1",
+      "sourceQuestion": 38,
+      "section": "quantitative",
+      "sourcePage": 10,
+      "disposition": "included"
+    },
+    {
+      "id": "redwood-1-039",
+      "sourceForm": "redwood-1",
+      "sourceQuestion": 39,
+      "section": "quantitative",
+      "sourcePage": 10,
+      "disposition": "included"
+    },
+    {
+      "id": "redwood-1-040",
+      "sourceForm": "redwood-1",
+      "sourceQuestion": 40,
+      "section": "quantitative",
+      "sourcePage": 10,
+      "disposition": "included"
+    },
+    {
+      "id": "redwood-1-041",
+      "sourceForm": "redwood-1",
+      "sourceQuestion": 41,
+      "section": "quantitative",
+      "sourcePage": 10,
+      "disposition": "included"
+    },
+    {
+      "id": "redwood-1-042",
+      "sourceForm": "redwood-1",
+      "sourceQuestion": 42,
+      "section": "quantitative",
+      "sourcePage": 10,
+      "disposition": "included"
+    },
+    {
+      "id": "redwood-1-043",
+      "sourceForm": "redwood-1",
+      "sourceQuestion": 43,
+      "section": "quantitative",
+      "sourcePage": 10,
+      "disposition": "included"
+    },
+    {
+      "id": "redwood-1-044",
+      "sourceForm": "redwood-1",
+      "sourceQuestion": 44,
+      "section": "quantitative",
+      "sourcePage": 10,
+      "disposition": "included"
+    },
+    {
+      "id": "redwood-1-045",
+      "sourceForm": "redwood-1",
+      "sourceQuestion": 45,
+      "section": "quantitative",
+      "sourcePage": 10,
+      "disposition": "included"
+    },
+    {
+      "id": "redwood-1-046",
+      "sourceForm": "redwood-1",
+      "sourceQuestion": 46,
+      "section": "quantitative",
+      "sourcePage": 11,
+      "disposition": "included"
+    },
+    {
+      "id": "redwood-1-047",
+      "sourceForm": "redwood-1",
+      "sourceQuestion": 47,
+      "section": "quantitative",
+      "sourcePage": 11,
+      "disposition": "included"
+    },
+    {
+      "id": "redwood-1-048",
+      "sourceForm": "redwood-1",
+      "sourceQuestion": 48,
+      "section": "quantitative",
+      "sourcePage": 11,
+      "disposition": "included"
+    },
+    {
+      "id": "redwood-1-049",
+      "sourceForm": "redwood-1",
+      "sourceQuestion": 49,
+      "section": "quantitative",
+      "sourcePage": 11,
+      "disposition": "included"
+    },
+    {
+      "id": "redwood-1-050",
+      "sourceForm": "redwood-1",
+      "sourceQuestion": 50,
+      "section": "quantitative",
+      "sourcePage": 11,
+      "disposition": "included"
+    },
+    {
+      "id": "redwood-1-051",
+      "sourceForm": "redwood-1",
+      "sourceQuestion": 51,
+      "section": "quantitative",
+      "sourcePage": 11,
+      "disposition": "included"
+    },
+    {
+      "id": "redwood-1-052",
+      "sourceForm": "redwood-1",
+      "sourceQuestion": 52,
+      "section": "quantitative",
+      "sourcePage": 11,
+      "disposition": "included"
+    },
+    {
+      "id": "redwood-1-053",
+      "sourceForm": "redwood-1",
+      "sourceQuestion": 53,
+      "section": "quantitative",
+      "sourcePage": 11,
+      "disposition": "included"
+    },
+    {
+      "id": "redwood-1-054",
+      "sourceForm": "redwood-1",
+      "sourceQuestion": 54,
+      "section": "quantitative",
+      "sourcePage": 11,
+      "disposition": "included"
+    },
+    {
+      "id": "redwood-1-055",
+      "sourceForm": "redwood-1",
+      "sourceQuestion": 55,
+      "section": "quantitative",
+      "sourcePage": 11,
+      "disposition": "included"
+    },
+    {
+      "id": "redwood-1-056",
+      "sourceForm": "redwood-1",
+      "sourceQuestion": 56,
+      "section": "quantitative",
+      "sourcePage": 12,
+      "disposition": "included"
+    },
+    {
+      "id": "redwood-1-057",
+      "sourceForm": "redwood-1",
+      "sourceQuestion": 57,
+      "section": "quantitative",
+      "sourcePage": 12,
+      "disposition": "included"
+    },
+    {
+      "id": "redwood-1-058",
+      "sourceForm": "redwood-1",
+      "sourceQuestion": 58,
+      "section": "reading",
+      "sourcePage": 14,
+      "disposition": "included"
+    },
+    {
+      "id": "redwood-1-059",
+      "sourceForm": "redwood-1",
+      "sourceQuestion": 59,
+      "section": "reading",
+      "sourcePage": 14,
+      "disposition": "included"
+    },
+    {
+      "id": "redwood-1-060",
+      "sourceForm": "redwood-1",
+      "sourceQuestion": 60,
+      "section": "reading",
+      "sourcePage": 14,
+      "disposition": "included"
+    },
+    {
+      "id": "redwood-1-061",
+      "sourceForm": "redwood-1",
+      "sourceQuestion": 61,
+      "section": "reading",
+      "sourcePage": 15,
+      "disposition": "included"
+    },
+    {
+      "id": "redwood-1-062",
+      "sourceForm": "redwood-1",
+      "sourceQuestion": 62,
+      "section": "reading",
+      "sourcePage": 15,
+      "disposition": "included"
+    },
+    {
+      "id": "redwood-1-063",
+      "sourceForm": "redwood-1",
+      "sourceQuestion": 63,
+      "section": "reading",
+      "sourcePage": 15,
+      "disposition": "included"
+    },
+    {
+      "id": "redwood-1-064",
+      "sourceForm": "redwood-1",
+      "sourceQuestion": 64,
+      "section": "reading",
+      "sourcePage": 15,
+      "disposition": "included"
+    },
+    {
+      "id": "redwood-1-065",
+      "sourceForm": "redwood-1",
+      "sourceQuestion": 65,
+      "section": "reading",
+      "sourcePage": 15,
+      "disposition": "included"
+    },
+    {
+      "id": "redwood-1-066",
+      "sourceForm": "redwood-1",
+      "sourceQuestion": 66,
+      "section": "reading",
+      "sourcePage": 15,
+      "disposition": "included"
+    },
+    {
+      "id": "redwood-1-067",
+      "sourceForm": "redwood-1",
+      "sourceQuestion": 67,
+      "section": "reading",
+      "sourcePage": 15,
+      "disposition": "included"
+    },
+    {
+      "id": "redwood-1-068",
+      "sourceForm": "redwood-1",
+      "sourceQuestion": 68,
+      "section": "reading",
+      "sourcePage": 16,
+      "disposition": "included"
+    },
+    {
+      "id": "redwood-1-069",
+      "sourceForm": "redwood-1",
+      "sourceQuestion": 69,
+      "section": "reading",
+      "sourcePage": 16,
+      "disposition": "included"
+    },
+    {
+      "id": "redwood-1-070",
+      "sourceForm": "redwood-1",
+      "sourceQuestion": 70,
+      "section": "reading",
+      "sourcePage": 16,
+      "disposition": "included"
+    },
+    {
+      "id": "redwood-1-071",
+      "sourceForm": "redwood-1",
+      "sourceQuestion": 71,
+      "section": "reading",
+      "sourcePage": 16,
+      "disposition": "included"
+    },
+    {
+      "id": "redwood-1-072",
+      "sourceForm": "redwood-1",
+      "sourceQuestion": 72,
+      "section": "reading",
+      "sourcePage": 16,
+      "disposition": "included"
+    },
+    {
+      "id": "redwood-1-073",
+      "sourceForm": "redwood-1",
+      "sourceQuestion": 73,
+      "section": "reading",
+      "sourcePage": 16,
+      "disposition": "included"
+    },
+    {
+      "id": "redwood-1-074",
+      "sourceForm": "redwood-1",
+      "sourceQuestion": 74,
+      "section": "reading",
+      "sourcePage": 16,
+      "disposition": "included"
+    },
+    {
+      "id": "redwood-1-075",
+      "sourceForm": "redwood-1",
+      "sourceQuestion": 75,
+      "section": "reading",
+      "sourcePage": 16,
+      "disposition": "included"
+    },
+    {
+      "id": "redwood-1-076",
+      "sourceForm": "redwood-1",
+      "sourceQuestion": 76,
+      "section": "reading",
+      "sourcePage": 16,
+      "disposition": "included"
+    },
+    {
+      "id": "redwood-1-077",
+      "sourceForm": "redwood-1",
+      "sourceQuestion": 77,
+      "section": "reading",
+      "sourcePage": 17,
+      "disposition": "included"
+    },
+    {
+      "id": "redwood-1-078",
+      "sourceForm": "redwood-1",
+      "sourceQuestion": 78,
+      "section": "reading",
+      "sourcePage": 17,
+      "disposition": "included"
+    },
+    {
+      "id": "redwood-1-079",
+      "sourceForm": "redwood-1",
+      "sourceQuestion": 79,
+      "section": "reading",
+      "sourcePage": 17,
+      "disposition": "included"
+    },
+    {
+      "id": "redwood-1-080",
+      "sourceForm": "redwood-1",
+      "sourceQuestion": 80,
+      "section": "reading",
+      "sourcePage": 17,
+      "disposition": "included"
+    },
+    {
+      "id": "redwood-1-081",
+      "sourceForm": "redwood-1",
+      "sourceQuestion": 81,
+      "section": "reading",
+      "sourcePage": 17,
+      "disposition": "included"
+    },
+    {
+      "id": "redwood-1-082",
+      "sourceForm": "redwood-1",
+      "sourceQuestion": 82,
+      "section": "reading",
+      "sourcePage": 17,
+      "disposition": "included"
+    },
+    {
+      "id": "redwood-1-083",
+      "sourceForm": "redwood-1",
+      "sourceQuestion": 83,
+      "section": "reading",
+      "sourcePage": 17,
+      "disposition": "included"
+    },
+    {
+      "id": "redwood-1-084",
+      "sourceForm": "redwood-1",
+      "sourceQuestion": 84,
+      "section": "reading",
+      "sourcePage": 17,
+      "disposition": "duplicate",
+      "canonicalId": "gables-1-057",
+      "reason": "Equivalent tested content; see duplicate-decisions.json."
+    },
+    {
+      "id": "redwood-1-085",
+      "sourceForm": "redwood-1",
+      "sourceQuestion": 85,
+      "section": "reading",
+      "sourcePage": 17,
+      "disposition": "included"
+    },
+    {
+      "id": "redwood-1-086",
+      "sourceForm": "redwood-1",
+      "sourceQuestion": 86,
+      "section": "reading",
+      "sourcePage": 17,
+      "disposition": "included"
+    },
+    {
+      "id": "redwood-1-087",
+      "sourceForm": "redwood-1",
+      "sourceQuestion": 87,
+      "section": "reading",
+      "sourcePage": 17,
+      "disposition": "included"
+    },
+    {
+      "id": "redwood-1-088",
+      "sourceForm": "redwood-1",
+      "sourceQuestion": 88,
+      "section": "reading",
+      "sourcePage": 17,
+      "disposition": "included"
+    },
+    {
+      "id": "redwood-1-089",
+      "sourceForm": "redwood-1",
+      "sourceQuestion": 89,
+      "section": "mathematics",
+      "sourcePage": 19,
+      "disposition": "included"
+    },
+    {
+      "id": "redwood-1-090",
+      "sourceForm": "redwood-1",
+      "sourceQuestion": 90,
+      "section": "mathematics",
+      "sourcePage": 19,
+      "disposition": "included"
+    },
+    {
+      "id": "redwood-1-091",
+      "sourceForm": "redwood-1",
+      "sourceQuestion": 91,
+      "section": "mathematics",
+      "sourcePage": 19,
+      "disposition": "included"
+    },
+    {
+      "id": "redwood-1-092",
+      "sourceForm": "redwood-1",
+      "sourceQuestion": 92,
+      "section": "mathematics",
+      "sourcePage": 19,
+      "disposition": "included"
+    },
+    {
+      "id": "redwood-1-093",
+      "sourceForm": "redwood-1",
+      "sourceQuestion": 93,
+      "section": "mathematics",
+      "sourcePage": 19,
+      "disposition": "included"
+    },
+    {
+      "id": "redwood-1-094",
+      "sourceForm": "redwood-1",
+      "sourceQuestion": 94,
+      "section": "mathematics",
+      "sourcePage": 19,
+      "disposition": "included"
+    },
+    {
+      "id": "redwood-1-095",
+      "sourceForm": "redwood-1",
+      "sourceQuestion": 95,
+      "section": "mathematics",
+      "sourcePage": 19,
+      "disposition": "included"
+    },
+    {
+      "id": "redwood-1-096",
+      "sourceForm": "redwood-1",
+      "sourceQuestion": 96,
+      "section": "mathematics",
+      "sourcePage": 19,
+      "disposition": "included"
+    },
+    {
+      "id": "redwood-1-097",
+      "sourceForm": "redwood-1",
+      "sourceQuestion": 97,
+      "section": "mathematics",
+      "sourcePage": 20,
+      "disposition": "included"
+    },
+    {
+      "id": "redwood-1-098",
+      "sourceForm": "redwood-1",
+      "sourceQuestion": 98,
+      "section": "mathematics",
+      "sourcePage": 20,
+      "disposition": "included"
+    },
+    {
+      "id": "redwood-1-099",
+      "sourceForm": "redwood-1",
+      "sourceQuestion": 99,
+      "section": "mathematics",
+      "sourcePage": 20,
+      "disposition": "included"
+    },
+    {
+      "id": "redwood-1-100",
+      "sourceForm": "redwood-1",
+      "sourceQuestion": 100,
+      "section": "mathematics",
+      "sourcePage": 20,
+      "disposition": "included"
+    },
+    {
+      "id": "redwood-1-101",
+      "sourceForm": "redwood-1",
+      "sourceQuestion": 101,
+      "section": "mathematics",
+      "sourcePage": 20,
+      "disposition": "included"
+    },
+    {
+      "id": "redwood-1-102",
+      "sourceForm": "redwood-1",
+      "sourceQuestion": 102,
+      "section": "mathematics",
+      "sourcePage": 20,
+      "disposition": "included"
+    },
+    {
+      "id": "redwood-1-103",
+      "sourceForm": "redwood-1",
+      "sourceQuestion": 103,
+      "section": "mathematics",
+      "sourcePage": 20,
+      "disposition": "included"
+    },
+    {
+      "id": "redwood-1-104",
+      "sourceForm": "redwood-1",
+      "sourceQuestion": 104,
+      "section": "mathematics",
+      "sourcePage": 20,
+      "disposition": "included"
+    },
+    {
+      "id": "redwood-1-105",
+      "sourceForm": "redwood-1",
+      "sourceQuestion": 105,
+      "section": "mathematics",
+      "sourcePage": 20,
+      "disposition": "included"
+    },
+    {
+      "id": "redwood-1-106",
+      "sourceForm": "redwood-1",
+      "sourceQuestion": 106,
+      "section": "mathematics",
+      "sourcePage": 21,
+      "disposition": "included"
+    },
+    {
+      "id": "redwood-1-107",
+      "sourceForm": "redwood-1",
+      "sourceQuestion": 107,
+      "section": "mathematics",
+      "sourcePage": 21,
+      "disposition": "included"
+    },
+    {
+      "id": "redwood-1-108",
+      "sourceForm": "redwood-1",
+      "sourceQuestion": 108,
+      "section": "mathematics",
+      "sourcePage": 21,
+      "disposition": "included"
+    },
+    {
+      "id": "redwood-1-109",
+      "sourceForm": "redwood-1",
+      "sourceQuestion": 109,
+      "section": "mathematics",
+      "sourcePage": 21,
+      "disposition": "included"
+    },
+    {
+      "id": "redwood-1-110",
+      "sourceForm": "redwood-1",
+      "sourceQuestion": 110,
+      "section": "mathematics",
+      "sourcePage": 21,
+      "disposition": "included"
+    },
+    {
+      "id": "redwood-1-111",
+      "sourceForm": "redwood-1",
+      "sourceQuestion": 111,
+      "section": "mathematics",
+      "sourcePage": 21,
+      "disposition": "included"
+    },
+    {
+      "id": "redwood-1-112",
+      "sourceForm": "redwood-1",
+      "sourceQuestion": 112,
+      "section": "mathematics",
+      "sourcePage": 21,
+      "disposition": "included"
+    },
+    {
+      "id": "redwood-1-113",
+      "sourceForm": "redwood-1",
+      "sourceQuestion": 113,
+      "section": "mathematics",
+      "sourcePage": 21,
+      "disposition": "included"
+    },
+    {
+      "id": "redwood-1-114",
+      "sourceForm": "redwood-1",
+      "sourceQuestion": 114,
+      "section": "mathematics",
+      "sourcePage": 21,
+      "disposition": "included"
+    },
+    {
+      "id": "redwood-1-115",
+      "sourceForm": "redwood-1",
+      "sourceQuestion": 115,
+      "section": "mathematics",
+      "sourcePage": 21,
+      "disposition": "included"
+    },
+    {
+      "id": "redwood-1-116",
+      "sourceForm": "redwood-1",
+      "sourceQuestion": 116,
+      "section": "mathematics",
+      "sourcePage": 22,
+      "disposition": "included"
+    },
+    {
+      "id": "redwood-1-117",
+      "sourceForm": "redwood-1",
+      "sourceQuestion": 117,
+      "section": "mathematics",
+      "sourcePage": 22,
+      "disposition": "included"
+    },
+    {
+      "id": "redwood-1-118",
+      "sourceForm": "redwood-1",
+      "sourceQuestion": 118,
+      "section": "mathematics",
+      "sourcePage": 22,
+      "disposition": "included"
+    },
+    {
+      "id": "redwood-1-119",
+      "sourceForm": "redwood-1",
+      "sourceQuestion": 119,
+      "section": "mathematics",
+      "sourcePage": 22,
+      "disposition": "included"
+    },
+    {
+      "id": "redwood-1-120",
+      "sourceForm": "redwood-1",
+      "sourceQuestion": 120,
+      "section": "mathematics",
+      "sourcePage": 22,
+      "disposition": "included"
+    },
+    {
+      "id": "redwood-1-121",
+      "sourceForm": "redwood-1",
+      "sourceQuestion": 121,
+      "section": "language",
+      "sourcePage": 24,
+      "disposition": "included"
+    },
+    {
+      "id": "redwood-1-122",
+      "sourceForm": "redwood-1",
+      "sourceQuestion": 122,
+      "section": "language",
+      "sourcePage": 24,
+      "disposition": "included"
+    },
+    {
+      "id": "redwood-1-123",
+      "sourceForm": "redwood-1",
+      "sourceQuestion": 123,
+      "section": "language",
+      "sourcePage": 24,
+      "disposition": "included"
+    },
+    {
+      "id": "redwood-1-124",
+      "sourceForm": "redwood-1",
+      "sourceQuestion": 124,
+      "section": "language",
+      "sourcePage": 24,
+      "disposition": "included"
+    },
+    {
+      "id": "redwood-1-125",
+      "sourceForm": "redwood-1",
+      "sourceQuestion": 125,
+      "section": "language",
+      "sourcePage": 24,
+      "disposition": "included"
+    },
+    {
+      "id": "redwood-1-126",
+      "sourceForm": "redwood-1",
+      "sourceQuestion": 126,
+      "section": "language",
+      "sourcePage": 24,
+      "disposition": "included"
+    },
+    {
+      "id": "redwood-1-127",
+      "sourceForm": "redwood-1",
+      "sourceQuestion": 127,
+      "section": "language",
+      "sourcePage": 24,
+      "disposition": "included"
+    },
+    {
+      "id": "redwood-1-128",
+      "sourceForm": "redwood-1",
+      "sourceQuestion": 128,
+      "section": "language",
+      "sourcePage": 24,
+      "disposition": "included"
+    },
+    {
+      "id": "redwood-1-129",
+      "sourceForm": "redwood-1",
+      "sourceQuestion": 129,
+      "section": "language",
+      "sourcePage": 24,
+      "disposition": "included"
+    },
+    {
+      "id": "redwood-1-130",
+      "sourceForm": "redwood-1",
+      "sourceQuestion": 130,
+      "section": "language",
+      "sourcePage": 25,
+      "disposition": "included"
+    },
+    {
+      "id": "redwood-1-131",
+      "sourceForm": "redwood-1",
+      "sourceQuestion": 131,
+      "section": "language",
+      "sourcePage": 25,
+      "disposition": "included"
+    },
+    {
+      "id": "redwood-1-132",
+      "sourceForm": "redwood-1",
+      "sourceQuestion": 132,
+      "section": "language",
+      "sourcePage": 25,
+      "disposition": "included"
+    },
+    {
+      "id": "redwood-1-133",
+      "sourceForm": "redwood-1",
+      "sourceQuestion": 133,
+      "section": "language",
+      "sourcePage": 25,
+      "disposition": "included"
+    },
+    {
+      "id": "redwood-1-134",
+      "sourceForm": "redwood-1",
+      "sourceQuestion": 134,
+      "section": "language",
+      "sourcePage": 25,
+      "disposition": "included"
+    },
+    {
+      "id": "redwood-1-135",
+      "sourceForm": "redwood-1",
+      "sourceQuestion": 135,
+      "section": "language",
+      "sourcePage": 25,
+      "disposition": "included"
+    },
+    {
+      "id": "redwood-1-136",
+      "sourceForm": "redwood-1",
+      "sourceQuestion": 136,
+      "section": "language",
+      "sourcePage": 25,
+      "disposition": "included"
+    },
+    {
+      "id": "redwood-1-137",
+      "sourceForm": "redwood-1",
+      "sourceQuestion": 137,
+      "section": "language",
+      "sourcePage": 25,
+      "disposition": "included"
+    },
+    {
+      "id": "redwood-1-138",
+      "sourceForm": "redwood-1",
+      "sourceQuestion": 138,
+      "section": "language",
+      "sourcePage": 25,
+      "disposition": "included"
+    },
+    {
+      "id": "redwood-1-139",
+      "sourceForm": "redwood-1",
+      "sourceQuestion": 139,
+      "section": "language",
+      "sourcePage": 25,
+      "disposition": "included"
+    },
+    {
+      "id": "redwood-1-140",
+      "sourceForm": "redwood-1",
+      "sourceQuestion": 140,
+      "section": "language",
+      "sourcePage": 26,
+      "disposition": "included"
+    },
+    {
+      "id": "redwood-1-141",
+      "sourceForm": "redwood-1",
+      "sourceQuestion": 141,
+      "section": "language",
+      "sourcePage": 26,
+      "disposition": "included"
+    },
+    {
+      "id": "redwood-1-142",
+      "sourceForm": "redwood-1",
+      "sourceQuestion": 142,
+      "section": "language",
+      "sourcePage": 26,
+      "disposition": "included"
+    },
+    {
+      "id": "redwood-1-143",
+      "sourceForm": "redwood-1",
+      "sourceQuestion": 143,
+      "section": "language",
+      "sourcePage": 26,
+      "disposition": "included"
+    },
+    {
+      "id": "redwood-1-144",
+      "sourceForm": "redwood-1",
+      "sourceQuestion": 144,
+      "section": "language",
+      "sourcePage": 26,
+      "disposition": "included"
+    },
+    {
+      "id": "redwood-1-145",
+      "sourceForm": "redwood-1",
+      "sourceQuestion": 145,
+      "section": "language",
+      "sourcePage": 26,
+      "disposition": "included"
+    },
+    {
+      "id": "redwood-1-146",
+      "sourceForm": "redwood-1",
+      "sourceQuestion": 146,
+      "section": "language",
+      "sourcePage": 26,
+      "disposition": "included"
+    },
+    {
+      "id": "redwood-1-147",
+      "sourceForm": "redwood-1",
+      "sourceQuestion": 147,
+      "section": "language",
+      "sourcePage": 27,
+      "disposition": "included"
+    },
+    {
+      "id": "redwood-1-148",
+      "sourceForm": "redwood-1",
+      "sourceQuestion": 148,
+      "section": "language",
+      "sourcePage": 27,
+      "disposition": "included"
+    },
+    {
+      "id": "redwood-1-149",
+      "sourceForm": "redwood-1",
+      "sourceQuestion": 149,
+      "section": "language",
+      "sourcePage": 27,
+      "disposition": "included"
+    },
+    {
+      "id": "redwood-1-150",
+      "sourceForm": "redwood-1",
+      "sourceQuestion": 150,
+      "section": "language",
+      "sourcePage": 27,
+      "disposition": "included"
+    },
+    {
+      "id": "summit-1-001",
+      "sourceForm": "summit-1",
+      "sourceQuestion": 1,
+      "section": "verbal",
+      "sourcePage": 3,
+      "disposition": "duplicate",
+      "canonicalId": "barrons-2-165",
+      "reason": "Equivalent tested content; see duplicate-decisions.json."
+    },
+    {
+      "id": "summit-1-002",
+      "sourceForm": "summit-1",
+      "sourceQuestion": 2,
+      "section": "verbal",
+      "sourcePage": 3,
+      "disposition": "included"
+    },
+    {
+      "id": "summit-1-003",
+      "sourceForm": "summit-1",
+      "sourceQuestion": 3,
+      "section": "verbal",
+      "sourcePage": 3,
+      "disposition": "included"
+    },
+    {
+      "id": "summit-1-004",
+      "sourceForm": "summit-1",
+      "sourceQuestion": 4,
+      "section": "verbal",
+      "sourcePage": 3,
+      "disposition": "included"
+    },
+    {
+      "id": "summit-1-005",
+      "sourceForm": "summit-1",
+      "sourceQuestion": 5,
+      "section": "verbal",
+      "sourcePage": 3,
+      "disposition": "included"
+    },
+    {
+      "id": "summit-1-006",
+      "sourceForm": "summit-1",
+      "sourceQuestion": 6,
+      "section": "verbal",
+      "sourcePage": 3,
+      "disposition": "included"
+    },
+    {
+      "id": "summit-1-007",
+      "sourceForm": "summit-1",
+      "sourceQuestion": 7,
+      "section": "verbal",
+      "sourcePage": 3,
+      "disposition": "duplicate",
+      "canonicalId": "barrons-2-154",
+      "reason": "Equivalent tested content; see duplicate-decisions.json."
+    },
+    {
+      "id": "summit-1-008",
+      "sourceForm": "summit-1",
+      "sourceQuestion": 8,
+      "section": "verbal",
+      "sourcePage": 3,
+      "disposition": "included"
+    },
+    {
+      "id": "summit-1-009",
+      "sourceForm": "summit-1",
+      "sourceQuestion": 9,
+      "section": "verbal",
+      "sourcePage": 3,
+      "disposition": "included"
+    },
+    {
+      "id": "summit-1-010",
+      "sourceForm": "summit-1",
+      "sourceQuestion": 10,
+      "section": "verbal",
+      "sourcePage": 3,
+      "disposition": "included"
+    },
+    {
+      "id": "summit-1-011",
+      "sourceForm": "summit-1",
+      "sourceQuestion": 11,
+      "section": "verbal",
+      "sourcePage": 3,
+      "disposition": "duplicate",
+      "canonicalId": "gables-2-170",
+      "reason": "Equivalent tested content; see duplicate-decisions.json."
+    },
+    {
+      "id": "summit-1-012",
+      "sourceForm": "summit-1",
+      "sourceQuestion": 12,
+      "section": "verbal",
+      "sourcePage": 3,
+      "disposition": "included"
+    },
+    {
+      "id": "summit-1-013",
+      "sourceForm": "summit-1",
+      "sourceQuestion": 13,
+      "section": "verbal",
+      "sourcePage": 4,
+      "disposition": "included"
+    },
+    {
+      "id": "summit-1-014",
+      "sourceForm": "summit-1",
+      "sourceQuestion": 14,
+      "section": "verbal",
+      "sourcePage": 4,
+      "disposition": "included"
+    },
+    {
+      "id": "summit-1-015",
+      "sourceForm": "summit-1",
+      "sourceQuestion": 15,
+      "section": "verbal",
+      "sourcePage": 4,
+      "disposition": "included"
+    },
+    {
+      "id": "summit-1-016",
+      "sourceForm": "summit-1",
+      "sourceQuestion": 16,
+      "section": "verbal",
+      "sourcePage": 4,
+      "disposition": "included"
+    },
+    {
+      "id": "summit-1-017",
+      "sourceForm": "summit-1",
+      "sourceQuestion": 17,
+      "section": "verbal",
+      "sourcePage": 4,
+      "disposition": "duplicate",
+      "canonicalId": "barrons-2-013",
+      "reason": "Equivalent tested content; see duplicate-decisions.json."
+    },
+    {
+      "id": "summit-1-018",
+      "sourceForm": "summit-1",
+      "sourceQuestion": 18,
+      "section": "verbal",
+      "sourcePage": 4,
+      "disposition": "included"
+    },
+    {
+      "id": "summit-1-019",
+      "sourceForm": "summit-1",
+      "sourceQuestion": 19,
+      "section": "verbal",
+      "sourcePage": 4,
+      "disposition": "included"
+    },
+    {
+      "id": "summit-1-020",
+      "sourceForm": "summit-1",
+      "sourceQuestion": 20,
+      "section": "verbal",
+      "sourcePage": 4,
+      "disposition": "duplicate",
+      "canonicalId": "barrons-1-167",
+      "reason": "Equivalent tested content; see duplicate-decisions.json."
+    },
+    {
+      "id": "summit-1-021",
+      "sourceForm": "summit-1",
+      "sourceQuestion": 21,
+      "section": "verbal",
+      "sourcePage": 4,
+      "disposition": "included"
+    },
+    {
+      "id": "summit-1-022",
+      "sourceForm": "summit-1",
+      "sourceQuestion": 22,
+      "section": "verbal",
+      "sourcePage": 4,
+      "disposition": "included"
+    },
+    {
+      "id": "summit-1-023",
+      "sourceForm": "summit-1",
+      "sourceQuestion": 23,
+      "section": "verbal",
+      "sourcePage": 4,
+      "disposition": "included"
+    },
+    {
+      "id": "summit-1-024",
+      "sourceForm": "summit-1",
+      "sourceQuestion": 24,
+      "section": "verbal",
+      "sourcePage": 4,
+      "disposition": "included"
+    },
+    {
+      "id": "summit-1-025",
+      "sourceForm": "summit-1",
+      "sourceQuestion": 25,
+      "section": "verbal",
+      "sourcePage": 4,
+      "disposition": "included"
+    },
+    {
+      "id": "summit-1-026",
+      "sourceForm": "summit-1",
+      "sourceQuestion": 26,
+      "section": "verbal",
+      "sourcePage": 4,
+      "disposition": "included"
+    },
+    {
+      "id": "summit-1-027",
+      "sourceForm": "summit-1",
+      "sourceQuestion": 27,
+      "section": "verbal",
+      "sourcePage": 5,
+      "disposition": "included"
+    },
+    {
+      "id": "summit-1-028",
+      "sourceForm": "summit-1",
+      "sourceQuestion": 28,
+      "section": "verbal",
+      "sourcePage": 5,
+      "disposition": "included"
+    },
+    {
+      "id": "summit-1-029",
+      "sourceForm": "summit-1",
+      "sourceQuestion": 29,
+      "section": "verbal",
+      "sourcePage": 5,
+      "disposition": "included"
+    },
+    {
+      "id": "summit-1-030",
+      "sourceForm": "summit-1",
+      "sourceQuestion": 30,
+      "section": "verbal",
+      "sourcePage": 5,
+      "disposition": "included"
+    },
+    {
+      "id": "summit-1-031",
+      "sourceForm": "summit-1",
+      "sourceQuestion": 31,
+      "section": "verbal",
+      "sourcePage": 5,
+      "disposition": "included"
+    },
+    {
+      "id": "summit-1-032",
+      "sourceForm": "summit-1",
+      "sourceQuestion": 32,
+      "section": "verbal",
+      "sourcePage": 5,
+      "disposition": "included"
+    },
+    {
+      "id": "summit-1-033",
+      "sourceForm": "summit-1",
+      "sourceQuestion": 33,
+      "section": "verbal",
+      "sourcePage": 5,
+      "disposition": "included"
+    },
+    {
+      "id": "summit-1-034",
+      "sourceForm": "summit-1",
+      "sourceQuestion": 34,
+      "section": "verbal",
+      "sourcePage": 5,
+      "disposition": "included"
+    },
+    {
+      "id": "summit-1-035",
+      "sourceForm": "summit-1",
+      "sourceQuestion": 35,
+      "section": "verbal",
+      "sourcePage": 5,
+      "disposition": "included"
+    },
+    {
+      "id": "summit-1-036",
+      "sourceForm": "summit-1",
+      "sourceQuestion": 36,
+      "section": "verbal",
+      "sourcePage": 5,
+      "disposition": "included"
+    },
+    {
+      "id": "summit-1-037",
+      "sourceForm": "summit-1",
+      "sourceQuestion": 37,
+      "section": "verbal",
+      "sourcePage": 5,
+      "disposition": "duplicate",
+      "canonicalId": "gables-2-158",
+      "reason": "Equivalent tested content; see duplicate-decisions.json."
+    },
+    {
+      "id": "summit-1-038",
+      "sourceForm": "summit-1",
+      "sourceQuestion": 38,
+      "section": "verbal",
+      "sourcePage": 5,
+      "disposition": "included"
+    },
+    {
+      "id": "summit-1-039",
+      "sourceForm": "summit-1",
+      "sourceQuestion": 39,
+      "section": "verbal",
+      "sourcePage": 5,
+      "disposition": "included"
+    },
+    {
+      "id": "summit-1-040",
+      "sourceForm": "summit-1",
+      "sourceQuestion": 40,
+      "section": "verbal",
+      "sourcePage": 5,
+      "disposition": "duplicate",
+      "canonicalId": "ver-a1-038",
+      "reason": "Equivalent tested content; see duplicate-decisions.json."
+    },
+    {
+      "id": "summit-1-041",
+      "sourceForm": "summit-1",
+      "sourceQuestion": 41,
+      "section": "verbal",
+      "sourcePage": 6,
+      "disposition": "included"
+    },
+    {
+      "id": "summit-1-042",
+      "sourceForm": "summit-1",
+      "sourceQuestion": 42,
+      "section": "verbal",
+      "sourcePage": 6,
+      "disposition": "included"
+    },
+    {
+      "id": "summit-1-043",
+      "sourceForm": "summit-1",
+      "sourceQuestion": 43,
+      "section": "verbal",
+      "sourcePage": 6,
+      "disposition": "included"
+    },
+    {
+      "id": "summit-1-044",
+      "sourceForm": "summit-1",
+      "sourceQuestion": 44,
+      "section": "verbal",
+      "sourcePage": 6,
+      "disposition": "included"
+    },
+    {
+      "id": "summit-1-045",
+      "sourceForm": "summit-1",
+      "sourceQuestion": 45,
+      "section": "verbal",
+      "sourcePage": 6,
+      "disposition": "included"
+    },
+    {
+      "id": "summit-1-046",
+      "sourceForm": "summit-1",
+      "sourceQuestion": 46,
+      "section": "verbal",
+      "sourcePage": 6,
+      "disposition": "duplicate",
+      "canonicalId": "barrons-3-053",
+      "reason": "Equivalent tested content; see duplicate-decisions.json."
+    },
+    {
+      "id": "summit-1-047",
+      "sourceForm": "summit-1",
+      "sourceQuestion": 47,
+      "section": "verbal",
+      "sourcePage": 6,
+      "disposition": "included"
+    },
+    {
+      "id": "summit-1-048",
+      "sourceForm": "summit-1",
+      "sourceQuestion": 48,
+      "section": "verbal",
+      "sourcePage": 6,
+      "disposition": "included"
+    },
+    {
+      "id": "summit-1-049",
+      "sourceForm": "summit-1",
+      "sourceQuestion": 49,
+      "section": "verbal",
+      "sourcePage": 6,
+      "disposition": "included"
+    },
+    {
+      "id": "summit-1-050",
+      "sourceForm": "summit-1",
+      "sourceQuestion": 50,
+      "section": "verbal",
+      "sourcePage": 6,
+      "disposition": "duplicate",
+      "canonicalId": "barrons-2-159",
+      "reason": "Equivalent tested content; see duplicate-decisions.json."
+    },
+    {
+      "id": "summit-1-051",
+      "sourceForm": "summit-1",
+      "sourceQuestion": 51,
+      "section": "verbal",
+      "sourcePage": 6,
+      "disposition": "included"
+    },
+    {
+      "id": "summit-1-052",
+      "sourceForm": "summit-1",
+      "sourceQuestion": 52,
+      "section": "verbal",
+      "sourcePage": 6,
+      "disposition": "included"
+    },
+    {
+      "id": "summit-1-053",
+      "sourceForm": "summit-1",
+      "sourceQuestion": 53,
+      "section": "verbal",
+      "sourcePage": 6,
+      "disposition": "included"
+    },
+    {
+      "id": "summit-1-054",
+      "sourceForm": "summit-1",
+      "sourceQuestion": 54,
+      "section": "verbal",
+      "sourcePage": 6,
+      "disposition": "included"
+    },
+    {
+      "id": "summit-1-055",
+      "sourceForm": "summit-1",
+      "sourceQuestion": 55,
+      "section": "verbal",
+      "sourcePage": 7,
+      "disposition": "included"
+    },
+    {
+      "id": "summit-1-056",
+      "sourceForm": "summit-1",
+      "sourceQuestion": 56,
+      "section": "verbal",
+      "sourcePage": 7,
+      "disposition": "included"
+    },
+    {
+      "id": "summit-1-057",
+      "sourceForm": "summit-1",
+      "sourceQuestion": 57,
+      "section": "verbal",
+      "sourcePage": 7,
+      "disposition": "included"
+    },
+    {
+      "id": "summit-1-058",
+      "sourceForm": "summit-1",
+      "sourceQuestion": 58,
+      "section": "verbal",
+      "sourcePage": 7,
+      "disposition": "included"
+    },
+    {
+      "id": "summit-1-059",
+      "sourceForm": "summit-1",
+      "sourceQuestion": 59,
+      "section": "verbal",
+      "sourcePage": 7,
+      "disposition": "included"
+    },
+    {
+      "id": "summit-1-060",
+      "sourceForm": "summit-1",
+      "sourceQuestion": 60,
+      "section": "verbal",
+      "sourcePage": 7,
+      "disposition": "included"
+    },
+    {
+      "id": "summit-1-061",
+      "sourceForm": "summit-1",
+      "sourceQuestion": 61,
+      "section": "quantitative",
+      "sourcePage": 11,
+      "disposition": "included"
+    },
+    {
+      "id": "summit-1-062",
+      "sourceForm": "summit-1",
+      "sourceQuestion": 62,
+      "section": "quantitative",
+      "sourcePage": 11,
+      "disposition": "included"
+    },
+    {
+      "id": "summit-1-063",
+      "sourceForm": "summit-1",
+      "sourceQuestion": 63,
+      "section": "quantitative",
+      "sourcePage": 11,
+      "disposition": "included"
+    },
+    {
+      "id": "summit-1-064",
+      "sourceForm": "summit-1",
+      "sourceQuestion": 64,
+      "section": "quantitative",
+      "sourcePage": 11,
+      "disposition": "included"
+    },
+    {
+      "id": "summit-1-065",
+      "sourceForm": "summit-1",
+      "sourceQuestion": 65,
+      "section": "quantitative",
+      "sourcePage": 11,
+      "disposition": "included"
+    },
+    {
+      "id": "summit-1-066",
+      "sourceForm": "summit-1",
+      "sourceQuestion": 66,
+      "section": "quantitative",
+      "sourcePage": 11,
+      "disposition": "included"
+    },
+    {
+      "id": "summit-1-067",
+      "sourceForm": "summit-1",
+      "sourceQuestion": 67,
+      "section": "quantitative",
+      "sourcePage": 11,
+      "disposition": "included"
+    },
+    {
+      "id": "summit-1-068",
+      "sourceForm": "summit-1",
+      "sourceQuestion": 68,
+      "section": "quantitative",
+      "sourcePage": 11,
+      "disposition": "included"
+    },
+    {
+      "id": "summit-1-069",
+      "sourceForm": "summit-1",
+      "sourceQuestion": 69,
+      "section": "quantitative",
+      "sourcePage": 11,
+      "disposition": "included"
+    },
+    {
+      "id": "summit-1-070",
+      "sourceForm": "summit-1",
+      "sourceQuestion": 70,
+      "section": "quantitative",
+      "sourcePage": 11,
+      "disposition": "included"
+    },
+    {
+      "id": "summit-1-071",
+      "sourceForm": "summit-1",
+      "sourceQuestion": 71,
+      "section": "quantitative",
+      "sourcePage": 12,
+      "disposition": "included"
+    },
+    {
+      "id": "summit-1-072",
+      "sourceForm": "summit-1",
+      "sourceQuestion": 72,
+      "section": "quantitative",
+      "sourcePage": 12,
+      "disposition": "included"
+    },
+    {
+      "id": "summit-1-073",
+      "sourceForm": "summit-1",
+      "sourceQuestion": 73,
+      "section": "quantitative",
+      "sourcePage": 12,
+      "disposition": "included"
+    },
+    {
+      "id": "summit-1-074",
+      "sourceForm": "summit-1",
+      "sourceQuestion": 74,
+      "section": "quantitative",
+      "sourcePage": 12,
+      "disposition": "included"
+    },
+    {
+      "id": "summit-1-075",
+      "sourceForm": "summit-1",
+      "sourceQuestion": 75,
+      "section": "quantitative",
+      "sourcePage": 12,
+      "disposition": "included"
+    },
+    {
+      "id": "summit-1-076",
+      "sourceForm": "summit-1",
+      "sourceQuestion": 76,
+      "section": "quantitative",
+      "sourcePage": 12,
+      "disposition": "included"
+    },
+    {
+      "id": "summit-1-077",
+      "sourceForm": "summit-1",
+      "sourceQuestion": 77,
+      "section": "quantitative",
+      "sourcePage": 12,
+      "disposition": "included"
+    },
+    {
+      "id": "summit-1-078",
+      "sourceForm": "summit-1",
+      "sourceQuestion": 78,
+      "section": "quantitative",
+      "sourcePage": 12,
+      "disposition": "included"
+    },
+    {
+      "id": "summit-1-079",
+      "sourceForm": "summit-1",
+      "sourceQuestion": 79,
+      "section": "quantitative",
+      "sourcePage": 12,
+      "disposition": "included"
+    },
+    {
+      "id": "summit-1-080",
+      "sourceForm": "summit-1",
+      "sourceQuestion": 80,
+      "section": "quantitative",
+      "sourcePage": 12,
+      "disposition": "included"
+    },
+    {
+      "id": "summit-1-081",
+      "sourceForm": "summit-1",
+      "sourceQuestion": 81,
+      "section": "quantitative",
+      "sourcePage": 12,
+      "disposition": "included"
+    },
+    {
+      "id": "summit-1-082",
+      "sourceForm": "summit-1",
+      "sourceQuestion": 82,
+      "section": "quantitative",
+      "sourcePage": 12,
+      "disposition": "included"
+    },
+    {
+      "id": "summit-1-083",
+      "sourceForm": "summit-1",
+      "sourceQuestion": 83,
+      "section": "quantitative",
+      "sourcePage": 13,
+      "disposition": "included"
+    },
+    {
+      "id": "summit-1-084",
+      "sourceForm": "summit-1",
+      "sourceQuestion": 84,
+      "section": "quantitative",
+      "sourcePage": 13,
+      "disposition": "included"
+    },
+    {
+      "id": "summit-1-085",
+      "sourceForm": "summit-1",
+      "sourceQuestion": 85,
+      "section": "quantitative",
+      "sourcePage": 13,
+      "disposition": "included"
+    },
+    {
+      "id": "summit-1-086",
+      "sourceForm": "summit-1",
+      "sourceQuestion": 86,
+      "section": "quantitative",
+      "sourcePage": 13,
+      "disposition": "included"
+    },
+    {
+      "id": "summit-1-087",
+      "sourceForm": "summit-1",
+      "sourceQuestion": 87,
+      "section": "quantitative",
+      "sourcePage": 13,
+      "disposition": "included"
+    },
+    {
+      "id": "summit-1-088",
+      "sourceForm": "summit-1",
+      "sourceQuestion": 88,
+      "section": "quantitative",
+      "sourcePage": 13,
+      "disposition": "included"
+    },
+    {
+      "id": "summit-1-089",
+      "sourceForm": "summit-1",
+      "sourceQuestion": 89,
+      "section": "quantitative",
+      "sourcePage": 13,
+      "disposition": "included"
+    },
+    {
+      "id": "summit-1-090",
+      "sourceForm": "summit-1",
+      "sourceQuestion": 90,
+      "section": "quantitative",
+      "sourcePage": 13,
+      "disposition": "included"
+    },
+    {
+      "id": "summit-1-091",
+      "sourceForm": "summit-1",
+      "sourceQuestion": 91,
+      "section": "quantitative",
+      "sourcePage": 13,
+      "disposition": "included"
+    },
+    {
+      "id": "summit-1-092",
+      "sourceForm": "summit-1",
+      "sourceQuestion": 92,
+      "section": "quantitative",
+      "sourcePage": 13,
+      "disposition": "included"
+    },
+    {
+      "id": "summit-1-093",
+      "sourceForm": "summit-1",
+      "sourceQuestion": 93,
+      "section": "quantitative",
+      "sourcePage": 13,
+      "disposition": "included"
+    },
+    {
+      "id": "summit-1-094",
+      "sourceForm": "summit-1",
+      "sourceQuestion": 94,
+      "section": "quantitative",
+      "sourcePage": 14,
+      "disposition": "included"
+    },
+    {
+      "id": "summit-1-095",
+      "sourceForm": "summit-1",
+      "sourceQuestion": 95,
+      "section": "quantitative",
+      "sourcePage": 14,
+      "disposition": "included"
+    },
+    {
+      "id": "summit-1-096",
+      "sourceForm": "summit-1",
+      "sourceQuestion": 96,
+      "section": "quantitative",
+      "sourcePage": 14,
+      "disposition": "included"
+    },
+    {
+      "id": "summit-1-097",
+      "sourceForm": "summit-1",
+      "sourceQuestion": 97,
+      "section": "quantitative",
+      "sourcePage": 14,
+      "disposition": "included"
+    },
+    {
+      "id": "summit-1-098",
+      "sourceForm": "summit-1",
+      "sourceQuestion": 98,
+      "section": "quantitative",
+      "sourcePage": 14,
+      "disposition": "included"
+    },
+    {
+      "id": "summit-1-099",
+      "sourceForm": "summit-1",
+      "sourceQuestion": 99,
+      "section": "quantitative",
+      "sourcePage": 14,
+      "disposition": "included"
+    },
+    {
+      "id": "summit-1-100",
+      "sourceForm": "summit-1",
+      "sourceQuestion": 100,
+      "section": "quantitative",
+      "sourcePage": 14,
+      "disposition": "included"
+    },
+    {
+      "id": "summit-1-101",
+      "sourceForm": "summit-1",
+      "sourceQuestion": 101,
+      "section": "quantitative",
+      "sourcePage": 14,
+      "disposition": "included"
+    },
+    {
+      "id": "summit-1-102",
+      "sourceForm": "summit-1",
+      "sourceQuestion": 102,
+      "section": "quantitative",
+      "sourcePage": 14,
+      "disposition": "included"
+    },
+    {
+      "id": "summit-1-103",
+      "sourceForm": "summit-1",
+      "sourceQuestion": 103,
+      "section": "quantitative",
+      "sourcePage": 14,
+      "disposition": "included"
+    },
+    {
+      "id": "summit-1-104",
+      "sourceForm": "summit-1",
+      "sourceQuestion": 104,
+      "section": "quantitative",
+      "sourcePage": 14,
+      "disposition": "included"
+    },
+    {
+      "id": "summit-1-105",
+      "sourceForm": "summit-1",
+      "sourceQuestion": 105,
+      "section": "quantitative",
+      "sourcePage": 15,
+      "disposition": "included"
+    },
+    {
+      "id": "summit-1-106",
+      "sourceForm": "summit-1",
+      "sourceQuestion": 106,
+      "section": "quantitative",
+      "sourcePage": 15,
+      "disposition": "included"
+    },
+    {
+      "id": "summit-1-107",
+      "sourceForm": "summit-1",
+      "sourceQuestion": 107,
+      "section": "quantitative",
+      "sourcePage": 15,
+      "disposition": "included"
+    },
+    {
+      "id": "summit-1-108",
+      "sourceForm": "summit-1",
+      "sourceQuestion": 108,
+      "section": "quantitative",
+      "sourcePage": 15,
+      "disposition": "included"
+    },
+    {
+      "id": "summit-1-109",
+      "sourceForm": "summit-1",
+      "sourceQuestion": 109,
+      "section": "quantitative",
+      "sourcePage": 15,
+      "disposition": "included"
+    },
+    {
+      "id": "summit-1-110",
+      "sourceForm": "summit-1",
+      "sourceQuestion": 110,
+      "section": "quantitative",
+      "sourcePage": 15,
+      "disposition": "included"
+    },
+    {
+      "id": "summit-1-111",
+      "sourceForm": "summit-1",
+      "sourceQuestion": 111,
+      "section": "quantitative",
+      "sourcePage": 15,
+      "disposition": "included"
+    },
+    {
+      "id": "summit-1-112",
+      "sourceForm": "summit-1",
+      "sourceQuestion": 112,
+      "section": "quantitative",
+      "sourcePage": 15,
+      "disposition": "included"
+    },
+    {
+      "id": "summit-1-113",
+      "sourceForm": "summit-1",
+      "sourceQuestion": 113,
+      "section": "reading",
+      "sourcePage": 18,
+      "disposition": "included"
+    },
+    {
+      "id": "summit-1-114",
+      "sourceForm": "summit-1",
+      "sourceQuestion": 114,
+      "section": "reading",
+      "sourcePage": 18,
+      "disposition": "included"
+    },
+    {
+      "id": "summit-1-115",
+      "sourceForm": "summit-1",
+      "sourceQuestion": 115,
+      "section": "reading",
+      "sourcePage": 18,
+      "disposition": "included"
+    },
+    {
+      "id": "summit-1-116",
+      "sourceForm": "summit-1",
+      "sourceQuestion": 116,
+      "section": "reading",
+      "sourcePage": 18,
+      "disposition": "included"
+    },
+    {
+      "id": "summit-1-117",
+      "sourceForm": "summit-1",
+      "sourceQuestion": 117,
+      "section": "reading",
+      "sourcePage": 18,
+      "disposition": "included"
+    },
+    {
+      "id": "summit-1-118",
+      "sourceForm": "summit-1",
+      "sourceQuestion": 118,
+      "section": "reading",
+      "sourcePage": 19,
+      "disposition": "included"
+    },
+    {
+      "id": "summit-1-119",
+      "sourceForm": "summit-1",
+      "sourceQuestion": 119,
+      "section": "reading",
+      "sourcePage": 19,
+      "disposition": "included"
+    },
+    {
+      "id": "summit-1-120",
+      "sourceForm": "summit-1",
+      "sourceQuestion": 120,
+      "section": "reading",
+      "sourcePage": 19,
+      "disposition": "included"
+    },
+    {
+      "id": "summit-1-121",
+      "sourceForm": "summit-1",
+      "sourceQuestion": 121,
+      "section": "reading",
+      "sourcePage": 19,
+      "disposition": "included"
+    },
+    {
+      "id": "summit-1-122",
+      "sourceForm": "summit-1",
+      "sourceQuestion": 122,
+      "section": "reading",
+      "sourcePage": 19,
+      "disposition": "included"
+    },
+    {
+      "id": "summit-1-123",
+      "sourceForm": "summit-1",
+      "sourceQuestion": 123,
+      "section": "reading",
+      "sourcePage": 20,
+      "disposition": "included"
+    },
+    {
+      "id": "summit-1-124",
+      "sourceForm": "summit-1",
+      "sourceQuestion": 124,
+      "section": "reading",
+      "sourcePage": 20,
+      "disposition": "included"
+    },
+    {
+      "id": "summit-1-125",
+      "sourceForm": "summit-1",
+      "sourceQuestion": 125,
+      "section": "reading",
+      "sourcePage": 20,
+      "disposition": "included"
+    },
+    {
+      "id": "summit-1-126",
+      "sourceForm": "summit-1",
+      "sourceQuestion": 126,
+      "section": "reading",
+      "sourcePage": 20,
+      "disposition": "included"
+    },
+    {
+      "id": "summit-1-127",
+      "sourceForm": "summit-1",
+      "sourceQuestion": 127,
+      "section": "reading",
+      "sourcePage": 20,
+      "disposition": "included"
+    },
+    {
+      "id": "summit-1-128",
+      "sourceForm": "summit-1",
+      "sourceQuestion": 128,
+      "section": "reading",
+      "sourcePage": 20,
+      "disposition": "included"
+    },
+    {
+      "id": "summit-1-129",
+      "sourceForm": "summit-1",
+      "sourceQuestion": 129,
+      "section": "reading",
+      "sourcePage": 20,
+      "disposition": "included"
+    },
+    {
+      "id": "summit-1-130",
+      "sourceForm": "summit-1",
+      "sourceQuestion": 130,
+      "section": "reading",
+      "sourcePage": 20,
+      "disposition": "included"
+    },
+    {
+      "id": "summit-1-131",
+      "sourceForm": "summit-1",
+      "sourceQuestion": 131,
+      "section": "reading",
+      "sourcePage": 21,
+      "disposition": "included"
+    },
+    {
+      "id": "summit-1-132",
+      "sourceForm": "summit-1",
+      "sourceQuestion": 132,
+      "section": "reading",
+      "sourcePage": 21,
+      "disposition": "included"
+    },
+    {
+      "id": "summit-1-133",
+      "sourceForm": "summit-1",
+      "sourceQuestion": 133,
+      "section": "reading",
+      "sourcePage": 22,
+      "disposition": "included"
+    },
+    {
+      "id": "summit-1-134",
+      "sourceForm": "summit-1",
+      "sourceQuestion": 134,
+      "section": "reading",
+      "sourcePage": 22,
+      "disposition": "included"
+    },
+    {
+      "id": "summit-1-135",
+      "sourceForm": "summit-1",
+      "sourceQuestion": 135,
+      "section": "reading",
+      "sourcePage": 22,
+      "disposition": "included"
+    },
+    {
+      "id": "summit-1-136",
+      "sourceForm": "summit-1",
+      "sourceQuestion": 136,
+      "section": "reading",
+      "sourcePage": 22,
+      "disposition": "included"
+    },
+    {
+      "id": "summit-1-137",
+      "sourceForm": "summit-1",
+      "sourceQuestion": 137,
+      "section": "reading",
+      "sourcePage": 22,
+      "disposition": "included"
+    },
+    {
+      "id": "summit-1-138",
+      "sourceForm": "summit-1",
+      "sourceQuestion": 138,
+      "section": "reading",
+      "sourcePage": 22,
+      "disposition": "included"
+    },
+    {
+      "id": "summit-1-139",
+      "sourceForm": "summit-1",
+      "sourceQuestion": 139,
+      "section": "reading",
+      "sourcePage": 23,
+      "disposition": "included"
+    },
+    {
+      "id": "summit-1-140",
+      "sourceForm": "summit-1",
+      "sourceQuestion": 140,
+      "section": "reading",
+      "sourcePage": 23,
+      "disposition": "included"
+    },
+    {
+      "id": "summit-1-141",
+      "sourceForm": "summit-1",
+      "sourceQuestion": 141,
+      "section": "reading",
+      "sourcePage": 23,
+      "disposition": "included"
+    },
+    {
+      "id": "summit-1-142",
+      "sourceForm": "summit-1",
+      "sourceQuestion": 142,
+      "section": "reading",
+      "sourcePage": 23,
+      "disposition": "included"
+    },
+    {
+      "id": "summit-1-143",
+      "sourceForm": "summit-1",
+      "sourceQuestion": 143,
+      "section": "reading",
+      "sourcePage": 24,
+      "disposition": "included"
+    },
+    {
+      "id": "summit-1-144",
+      "sourceForm": "summit-1",
+      "sourceQuestion": 144,
+      "section": "reading",
+      "sourcePage": 24,
+      "disposition": "included"
+    },
+    {
+      "id": "summit-1-145",
+      "sourceForm": "summit-1",
+      "sourceQuestion": 145,
+      "section": "reading",
+      "sourcePage": 24,
+      "disposition": "included"
+    },
+    {
+      "id": "summit-1-146",
+      "sourceForm": "summit-1",
+      "sourceQuestion": 146,
+      "section": "reading",
+      "sourcePage": 24,
+      "disposition": "included"
+    },
+    {
+      "id": "summit-1-147",
+      "sourceForm": "summit-1",
+      "sourceQuestion": 147,
+      "section": "reading",
+      "sourcePage": 24,
+      "disposition": "included"
+    },
+    {
+      "id": "summit-1-148",
+      "sourceForm": "summit-1",
+      "sourceQuestion": 148,
+      "section": "reading",
+      "sourcePage": 24,
+      "disposition": "included"
+    },
+    {
+      "id": "summit-1-149",
+      "sourceForm": "summit-1",
+      "sourceQuestion": 149,
+      "section": "reading",
+      "sourcePage": 25,
+      "disposition": "included"
+    },
+    {
+      "id": "summit-1-150",
+      "sourceForm": "summit-1",
+      "sourceQuestion": 150,
+      "section": "reading",
+      "sourcePage": 25,
+      "disposition": "included"
+    },
+    {
+      "id": "summit-1-151",
+      "sourceForm": "summit-1",
+      "sourceQuestion": 151,
+      "section": "reading",
+      "sourcePage": 25,
+      "disposition": "included"
+    },
+    {
+      "id": "summit-1-152",
+      "sourceForm": "summit-1",
+      "sourceQuestion": 152,
+      "section": "reading",
+      "sourcePage": 25,
+      "disposition": "included"
+    },
+    {
+      "id": "summit-1-153",
+      "sourceForm": "summit-1",
+      "sourceQuestion": 153,
+      "section": "reading",
+      "sourcePage": 25,
+      "disposition": "included"
+    },
+    {
+      "id": "summit-1-154",
+      "sourceForm": "summit-1",
+      "sourceQuestion": 154,
+      "section": "reading",
+      "sourcePage": 25,
+      "disposition": "included"
+    },
+    {
+      "id": "summit-1-155",
+      "sourceForm": "summit-1",
+      "sourceQuestion": 155,
+      "section": "reading",
+      "sourcePage": 25,
+      "disposition": "included"
+    },
+    {
+      "id": "summit-1-156",
+      "sourceForm": "summit-1",
+      "sourceQuestion": 156,
+      "section": "reading",
+      "sourcePage": 25,
+      "disposition": "included"
+    },
+    {
+      "id": "summit-1-157",
+      "sourceForm": "summit-1",
+      "sourceQuestion": 157,
+      "section": "reading",
+      "sourcePage": 25,
+      "disposition": "included"
+    },
+    {
+      "id": "summit-1-158",
+      "sourceForm": "summit-1",
+      "sourceQuestion": 158,
+      "section": "reading",
+      "sourcePage": 25,
+      "disposition": "duplicate",
+      "canonicalId": "rea-a1-067",
+      "reason": "Equivalent tested content; see duplicate-decisions.json."
+    },
+    {
+      "id": "summit-1-159",
+      "sourceForm": "summit-1",
+      "sourceQuestion": 159,
+      "section": "reading",
+      "sourcePage": 25,
+      "disposition": "duplicate",
+      "canonicalId": "rea-a1-096",
+      "reason": "Equivalent tested content; see duplicate-decisions.json."
+    },
+    {
+      "id": "summit-1-160",
+      "sourceForm": "summit-1",
+      "sourceQuestion": 160,
+      "section": "reading",
+      "sourcePage": 25,
+      "disposition": "included"
+    },
+    {
+      "id": "summit-1-161",
+      "sourceForm": "summit-1",
+      "sourceQuestion": 161,
+      "section": "reading",
+      "sourcePage": 26,
+      "disposition": "included"
+    },
+    {
+      "id": "summit-1-162",
+      "sourceForm": "summit-1",
+      "sourceQuestion": 162,
+      "section": "reading",
+      "sourcePage": 26,
+      "disposition": "duplicate",
+      "canonicalId": "barrons-2-059",
+      "reason": "Equivalent tested content; see duplicate-decisions.json."
+    },
+    {
+      "id": "summit-1-163",
+      "sourceForm": "summit-1",
+      "sourceQuestion": 163,
+      "section": "reading",
+      "sourcePage": 26,
+      "disposition": "included"
+    },
+    {
+      "id": "summit-1-164",
+      "sourceForm": "summit-1",
+      "sourceQuestion": 164,
+      "section": "reading",
+      "sourcePage": 26,
+      "disposition": "included"
+    },
+    {
+      "id": "summit-1-165",
+      "sourceForm": "summit-1",
+      "sourceQuestion": 165,
+      "section": "reading",
+      "sourcePage": 26,
+      "disposition": "included"
+    },
+    {
+      "id": "summit-1-166",
+      "sourceForm": "summit-1",
+      "sourceQuestion": 166,
+      "section": "reading",
+      "sourcePage": 26,
+      "disposition": "duplicate",
+      "canonicalId": "ver-a1-025",
+      "reason": "Equivalent tested content; see duplicate-decisions.json."
+    },
+    {
+      "id": "summit-1-167",
+      "sourceForm": "summit-1",
+      "sourceQuestion": 167,
+      "section": "reading",
+      "sourcePage": 26,
+      "disposition": "included"
+    },
+    {
+      "id": "summit-1-168",
+      "sourceForm": "summit-1",
+      "sourceQuestion": 168,
+      "section": "reading",
+      "sourcePage": 26,
+      "disposition": "included"
+    },
+    {
+      "id": "summit-1-169",
+      "sourceForm": "summit-1",
+      "sourceQuestion": 169,
+      "section": "reading",
+      "sourcePage": 26,
+      "disposition": "duplicate",
+      "canonicalId": "ver-a1-019",
+      "reason": "Equivalent tested content; see duplicate-decisions.json."
+    },
+    {
+      "id": "summit-1-170",
+      "sourceForm": "summit-1",
+      "sourceQuestion": 170,
+      "section": "reading",
+      "sourcePage": 26,
+      "disposition": "included"
+    },
+    {
+      "id": "summit-1-171",
+      "sourceForm": "summit-1",
+      "sourceQuestion": 171,
+      "section": "reading",
+      "sourcePage": 26,
+      "disposition": "included"
+    },
+    {
+      "id": "summit-1-172",
+      "sourceForm": "summit-1",
+      "sourceQuestion": 172,
+      "section": "reading",
+      "sourcePage": 26,
+      "disposition": "included"
+    },
+    {
+      "id": "summit-1-173",
+      "sourceForm": "summit-1",
+      "sourceQuestion": 173,
+      "section": "reading",
+      "sourcePage": 26,
+      "disposition": "included"
+    },
+    {
+      "id": "summit-1-174",
+      "sourceForm": "summit-1",
+      "sourceQuestion": 174,
+      "section": "reading",
+      "sourcePage": 26,
+      "disposition": "included"
+    },
+    {
+      "id": "summit-1-175",
+      "sourceForm": "summit-1",
+      "sourceQuestion": 175,
+      "section": "mathematics",
+      "sourcePage": 30,
+      "disposition": "included"
+    },
+    {
+      "id": "summit-1-176",
+      "sourceForm": "summit-1",
+      "sourceQuestion": 176,
+      "section": "mathematics",
+      "sourcePage": 30,
+      "disposition": "included"
+    },
+    {
+      "id": "summit-1-177",
+      "sourceForm": "summit-1",
+      "sourceQuestion": 177,
+      "section": "mathematics",
+      "sourcePage": 30,
+      "disposition": "included"
+    },
+    {
+      "id": "summit-1-178",
+      "sourceForm": "summit-1",
+      "sourceQuestion": 178,
+      "section": "mathematics",
+      "sourcePage": 30,
+      "disposition": "included"
+    },
+    {
+      "id": "summit-1-179",
+      "sourceForm": "summit-1",
+      "sourceQuestion": 179,
+      "section": "mathematics",
+      "sourcePage": 30,
+      "disposition": "included"
+    },
+    {
+      "id": "summit-1-180",
+      "sourceForm": "summit-1",
+      "sourceQuestion": 180,
+      "section": "mathematics",
+      "sourcePage": 30,
+      "disposition": "included"
+    },
+    {
+      "id": "summit-1-181",
+      "sourceForm": "summit-1",
+      "sourceQuestion": 181,
+      "section": "mathematics",
+      "sourcePage": 30,
+      "disposition": "included"
+    },
+    {
+      "id": "summit-1-182",
+      "sourceForm": "summit-1",
+      "sourceQuestion": 182,
+      "section": "mathematics",
+      "sourcePage": 30,
+      "disposition": "included"
+    },
+    {
+      "id": "summit-1-183",
+      "sourceForm": "summit-1",
+      "sourceQuestion": 183,
+      "section": "mathematics",
+      "sourcePage": 30,
+      "disposition": "included"
+    },
+    {
+      "id": "summit-1-184",
+      "sourceForm": "summit-1",
+      "sourceQuestion": 184,
+      "section": "mathematics",
+      "sourcePage": 30,
+      "disposition": "included"
+    },
+    {
+      "id": "summit-1-185",
+      "sourceForm": "summit-1",
+      "sourceQuestion": 185,
+      "section": "mathematics",
+      "sourcePage": 31,
+      "disposition": "included"
+    },
+    {
+      "id": "summit-1-186",
+      "sourceForm": "summit-1",
+      "sourceQuestion": 186,
+      "section": "mathematics",
+      "sourcePage": 31,
+      "disposition": "included"
+    },
+    {
+      "id": "summit-1-187",
+      "sourceForm": "summit-1",
+      "sourceQuestion": 187,
+      "section": "mathematics",
+      "sourcePage": 31,
+      "disposition": "included"
+    },
+    {
+      "id": "summit-1-188",
+      "sourceForm": "summit-1",
+      "sourceQuestion": 188,
+      "section": "mathematics",
+      "sourcePage": 31,
+      "disposition": "included"
+    },
+    {
+      "id": "summit-1-189",
+      "sourceForm": "summit-1",
+      "sourceQuestion": 189,
+      "section": "mathematics",
+      "sourcePage": 31,
+      "disposition": "included"
+    },
+    {
+      "id": "summit-1-190",
+      "sourceForm": "summit-1",
+      "sourceQuestion": 190,
+      "section": "mathematics",
+      "sourcePage": 31,
+      "disposition": "included"
+    },
+    {
+      "id": "summit-1-191",
+      "sourceForm": "summit-1",
+      "sourceQuestion": 191,
+      "section": "mathematics",
+      "sourcePage": 31,
+      "disposition": "included"
+    },
+    {
+      "id": "summit-1-192",
+      "sourceForm": "summit-1",
+      "sourceQuestion": 192,
+      "section": "mathematics",
+      "sourcePage": 31,
+      "disposition": "included"
+    },
+    {
+      "id": "summit-1-193",
+      "sourceForm": "summit-1",
+      "sourceQuestion": 193,
+      "section": "mathematics",
+      "sourcePage": 31,
+      "disposition": "included"
+    },
+    {
+      "id": "summit-1-194",
+      "sourceForm": "summit-1",
+      "sourceQuestion": 194,
+      "section": "mathematics",
+      "sourcePage": 31,
+      "disposition": "included"
+    },
+    {
+      "id": "summit-1-195",
+      "sourceForm": "summit-1",
+      "sourceQuestion": 195,
+      "section": "mathematics",
+      "sourcePage": 31,
+      "disposition": "included"
+    },
+    {
+      "id": "summit-1-196",
+      "sourceForm": "summit-1",
+      "sourceQuestion": 196,
+      "section": "mathematics",
+      "sourcePage": 31,
+      "disposition": "included"
+    },
+    {
+      "id": "summit-1-197",
+      "sourceForm": "summit-1",
+      "sourceQuestion": 197,
+      "section": "mathematics",
+      "sourcePage": 32,
+      "disposition": "included"
+    },
+    {
+      "id": "summit-1-198",
+      "sourceForm": "summit-1",
+      "sourceQuestion": 198,
+      "section": "mathematics",
+      "sourcePage": 32,
+      "disposition": "included"
+    },
+    {
+      "id": "summit-1-199",
+      "sourceForm": "summit-1",
+      "sourceQuestion": 199,
+      "section": "mathematics",
+      "sourcePage": 32,
+      "disposition": "included"
+    },
+    {
+      "id": "summit-1-200",
+      "sourceForm": "summit-1",
+      "sourceQuestion": 200,
+      "section": "mathematics",
+      "sourcePage": 32,
+      "disposition": "included"
+    },
+    {
+      "id": "summit-1-201",
+      "sourceForm": "summit-1",
+      "sourceQuestion": 201,
+      "section": "mathematics",
+      "sourcePage": 32,
+      "disposition": "included"
+    },
+    {
+      "id": "summit-1-202",
+      "sourceForm": "summit-1",
+      "sourceQuestion": 202,
+      "section": "mathematics",
+      "sourcePage": 32,
+      "disposition": "included"
+    },
+    {
+      "id": "summit-1-203",
+      "sourceForm": "summit-1",
+      "sourceQuestion": 203,
+      "section": "mathematics",
+      "sourcePage": 32,
+      "disposition": "included"
+    },
+    {
+      "id": "summit-1-204",
+      "sourceForm": "summit-1",
+      "sourceQuestion": 204,
+      "section": "mathematics",
+      "sourcePage": 32,
+      "disposition": "included"
+    },
+    {
+      "id": "summit-1-205",
+      "sourceForm": "summit-1",
+      "sourceQuestion": 205,
+      "section": "mathematics",
+      "sourcePage": 32,
+      "disposition": "included"
+    },
+    {
+      "id": "summit-1-206",
+      "sourceForm": "summit-1",
+      "sourceQuestion": 206,
+      "section": "mathematics",
+      "sourcePage": 32,
+      "disposition": "included"
+    },
+    {
+      "id": "summit-1-207",
+      "sourceForm": "summit-1",
+      "sourceQuestion": 207,
+      "section": "mathematics",
+      "sourcePage": 32,
+      "disposition": "included"
+    },
+    {
+      "id": "summit-1-208",
+      "sourceForm": "summit-1",
+      "sourceQuestion": 208,
+      "section": "mathematics",
+      "sourcePage": 32,
+      "disposition": "included"
+    },
+    {
+      "id": "summit-1-209",
+      "sourceForm": "summit-1",
+      "sourceQuestion": 209,
+      "section": "mathematics",
+      "sourcePage": 32,
+      "disposition": "included"
+    },
+    {
+      "id": "summit-1-210",
+      "sourceForm": "summit-1",
+      "sourceQuestion": 210,
+      "section": "mathematics",
+      "sourcePage": 33,
+      "disposition": "included"
+    },
+    {
+      "id": "summit-1-211",
+      "sourceForm": "summit-1",
+      "sourceQuestion": 211,
+      "section": "mathematics",
+      "sourcePage": 33,
+      "disposition": "included"
+    },
+    {
+      "id": "summit-1-212",
+      "sourceForm": "summit-1",
+      "sourceQuestion": 212,
+      "section": "mathematics",
+      "sourcePage": 33,
+      "disposition": "included"
+    },
+    {
+      "id": "summit-1-213",
+      "sourceForm": "summit-1",
+      "sourceQuestion": 213,
+      "section": "mathematics",
+      "sourcePage": 33,
+      "disposition": "included"
+    },
+    {
+      "id": "summit-1-214",
+      "sourceForm": "summit-1",
+      "sourceQuestion": 214,
+      "section": "mathematics",
+      "sourcePage": 33,
+      "disposition": "included"
+    },
+    {
+      "id": "summit-1-215",
+      "sourceForm": "summit-1",
+      "sourceQuestion": 215,
+      "section": "mathematics",
+      "sourcePage": 33,
+      "disposition": "included"
+    },
+    {
+      "id": "summit-1-216",
+      "sourceForm": "summit-1",
+      "sourceQuestion": 216,
+      "section": "mathematics",
+      "sourcePage": 33,
+      "disposition": "included"
+    },
+    {
+      "id": "summit-1-217",
+      "sourceForm": "summit-1",
+      "sourceQuestion": 217,
+      "section": "mathematics",
+      "sourcePage": 33,
+      "disposition": "included"
+    },
+    {
+      "id": "summit-1-218",
+      "sourceForm": "summit-1",
+      "sourceQuestion": 218,
+      "section": "mathematics",
+      "sourcePage": 33,
+      "disposition": "included"
+    },
+    {
+      "id": "summit-1-219",
+      "sourceForm": "summit-1",
+      "sourceQuestion": 219,
+      "section": "mathematics",
+      "sourcePage": 33,
+      "disposition": "included"
+    },
+    {
+      "id": "summit-1-220",
+      "sourceForm": "summit-1",
+      "sourceQuestion": 220,
+      "section": "mathematics",
+      "sourcePage": 33,
+      "disposition": "included"
+    },
+    {
+      "id": "summit-1-221",
+      "sourceForm": "summit-1",
+      "sourceQuestion": 221,
+      "section": "mathematics",
+      "sourcePage": 34,
+      "disposition": "included"
+    },
+    {
+      "id": "summit-1-222",
+      "sourceForm": "summit-1",
+      "sourceQuestion": 222,
+      "section": "mathematics",
+      "sourcePage": 34,
+      "disposition": "included"
+    },
+    {
+      "id": "summit-1-223",
+      "sourceForm": "summit-1",
+      "sourceQuestion": 223,
+      "section": "mathematics",
+      "sourcePage": 34,
+      "disposition": "included"
+    },
+    {
+      "id": "summit-1-224",
+      "sourceForm": "summit-1",
+      "sourceQuestion": 224,
+      "section": "mathematics",
+      "sourcePage": 34,
+      "disposition": "included"
+    },
+    {
+      "id": "summit-1-225",
+      "sourceForm": "summit-1",
+      "sourceQuestion": 225,
+      "section": "mathematics",
+      "sourcePage": 34,
+      "disposition": "included"
+    },
+    {
+      "id": "summit-1-226",
+      "sourceForm": "summit-1",
+      "sourceQuestion": 226,
+      "section": "mathematics",
+      "sourcePage": 34,
+      "disposition": "included"
+    },
+    {
+      "id": "summit-1-227",
+      "sourceForm": "summit-1",
+      "sourceQuestion": 227,
+      "section": "mathematics",
+      "sourcePage": 34,
+      "disposition": "included"
+    },
+    {
+      "id": "summit-1-228",
+      "sourceForm": "summit-1",
+      "sourceQuestion": 228,
+      "section": "mathematics",
+      "sourcePage": 34,
+      "disposition": "included"
+    },
+    {
+      "id": "summit-1-229",
+      "sourceForm": "summit-1",
+      "sourceQuestion": 229,
+      "section": "mathematics",
+      "sourcePage": 34,
+      "disposition": "included"
+    },
+    {
+      "id": "summit-1-230",
+      "sourceForm": "summit-1",
+      "sourceQuestion": 230,
+      "section": "mathematics",
+      "sourcePage": 34,
+      "disposition": "included"
+    },
+    {
+      "id": "summit-1-231",
+      "sourceForm": "summit-1",
+      "sourceQuestion": 231,
+      "section": "mathematics",
+      "sourcePage": 35,
+      "disposition": "included"
+    },
+    {
+      "id": "summit-1-232",
+      "sourceForm": "summit-1",
+      "sourceQuestion": 232,
+      "section": "mathematics",
+      "sourcePage": 35,
+      "disposition": "included"
+    },
+    {
+      "id": "summit-1-233",
+      "sourceForm": "summit-1",
+      "sourceQuestion": 233,
+      "section": "mathematics",
+      "sourcePage": 35,
+      "disposition": "included"
+    },
+    {
+      "id": "summit-1-234",
+      "sourceForm": "summit-1",
+      "sourceQuestion": 234,
+      "section": "mathematics",
+      "sourcePage": 35,
+      "disposition": "included"
+    },
+    {
+      "id": "summit-1-235",
+      "sourceForm": "summit-1",
+      "sourceQuestion": 235,
+      "section": "mathematics",
+      "sourcePage": 35,
+      "disposition": "included"
+    },
+    {
+      "id": "summit-1-236",
+      "sourceForm": "summit-1",
+      "sourceQuestion": 236,
+      "section": "mathematics",
+      "sourcePage": 35,
+      "disposition": "included"
+    },
+    {
+      "id": "summit-1-237",
+      "sourceForm": "summit-1",
+      "sourceQuestion": 237,
+      "section": "mathematics",
+      "sourcePage": 35,
+      "disposition": "included"
+    },
+    {
+      "id": "summit-1-238",
+      "sourceForm": "summit-1",
+      "sourceQuestion": 238,
+      "section": "mathematics",
+      "sourcePage": 35,
+      "disposition": "included"
+    },
+    {
+      "id": "summit-1-239",
+      "sourceForm": "summit-1",
+      "sourceQuestion": 239,
+      "section": "language",
+      "sourcePage": 39,
+      "disposition": "included"
+    },
+    {
+      "id": "summit-1-240",
+      "sourceForm": "summit-1",
+      "sourceQuestion": 240,
+      "section": "language",
+      "sourcePage": 39,
+      "disposition": "included"
+    },
+    {
+      "id": "summit-1-241",
+      "sourceForm": "summit-1",
+      "sourceQuestion": 241,
+      "section": "language",
+      "sourcePage": 39,
+      "disposition": "included"
+    },
+    {
+      "id": "summit-1-242",
+      "sourceForm": "summit-1",
+      "sourceQuestion": 242,
+      "section": "language",
+      "sourcePage": 39,
+      "disposition": "included"
+    },
+    {
+      "id": "summit-1-243",
+      "sourceForm": "summit-1",
+      "sourceQuestion": 243,
+      "section": "language",
+      "sourcePage": 39,
+      "disposition": "included"
+    },
+    {
+      "id": "summit-1-244",
+      "sourceForm": "summit-1",
+      "sourceQuestion": 244,
+      "section": "language",
+      "sourcePage": 39,
+      "disposition": "included"
+    },
+    {
+      "id": "summit-1-245",
+      "sourceForm": "summit-1",
+      "sourceQuestion": 245,
+      "section": "language",
+      "sourcePage": 39,
+      "disposition": "included"
+    },
+    {
+      "id": "summit-1-246",
+      "sourceForm": "summit-1",
+      "sourceQuestion": 246,
+      "section": "language",
+      "sourcePage": 39,
+      "disposition": "included"
+    },
+    {
+      "id": "summit-1-247",
+      "sourceForm": "summit-1",
+      "sourceQuestion": 247,
+      "section": "language",
+      "sourcePage": 39,
+      "disposition": "included"
+    },
+    {
+      "id": "summit-1-248",
+      "sourceForm": "summit-1",
+      "sourceQuestion": 248,
+      "section": "language",
+      "sourcePage": 39,
+      "disposition": "included"
+    },
+    {
+      "id": "summit-1-249",
+      "sourceForm": "summit-1",
+      "sourceQuestion": 249,
+      "section": "language",
+      "sourcePage": 39,
+      "disposition": "included"
+    },
+    {
+      "id": "summit-1-250",
+      "sourceForm": "summit-1",
+      "sourceQuestion": 250,
+      "section": "language",
+      "sourcePage": 39,
+      "disposition": "included"
+    },
+    {
+      "id": "summit-1-251",
+      "sourceForm": "summit-1",
+      "sourceQuestion": 251,
+      "section": "language",
+      "sourcePage": 39,
+      "disposition": "included"
+    },
+    {
+      "id": "summit-1-252",
+      "sourceForm": "summit-1",
+      "sourceQuestion": 252,
+      "section": "language",
+      "sourcePage": 39,
+      "disposition": "included"
+    },
+    {
+      "id": "summit-1-253",
+      "sourceForm": "summit-1",
+      "sourceQuestion": 253,
+      "section": "language",
+      "sourcePage": 39,
+      "disposition": "included"
+    },
+    {
+      "id": "summit-1-254",
+      "sourceForm": "summit-1",
+      "sourceQuestion": 254,
+      "section": "language",
+      "sourcePage": 39,
+      "disposition": "included"
+    },
+    {
+      "id": "summit-1-255",
+      "sourceForm": "summit-1",
+      "sourceQuestion": 255,
+      "section": "language",
+      "sourcePage": 40,
+      "disposition": "included"
+    },
+    {
+      "id": "summit-1-256",
+      "sourceForm": "summit-1",
+      "sourceQuestion": 256,
+      "section": "language",
+      "sourcePage": 40,
+      "disposition": "included"
+    },
+    {
+      "id": "summit-1-257",
+      "sourceForm": "summit-1",
+      "sourceQuestion": 257,
+      "section": "language",
+      "sourcePage": 40,
+      "disposition": "included"
+    },
+    {
+      "id": "summit-1-258",
+      "sourceForm": "summit-1",
+      "sourceQuestion": 258,
+      "section": "language",
+      "sourcePage": 40,
+      "disposition": "included"
+    },
+    {
+      "id": "summit-1-259",
+      "sourceForm": "summit-1",
+      "sourceQuestion": 259,
+      "section": "language",
+      "sourcePage": 40,
+      "disposition": "included"
+    },
+    {
+      "id": "summit-1-260",
+      "sourceForm": "summit-1",
+      "sourceQuestion": 260,
+      "section": "language",
+      "sourcePage": 40,
+      "disposition": "included"
+    },
+    {
+      "id": "summit-1-261",
+      "sourceForm": "summit-1",
+      "sourceQuestion": 261,
+      "section": "language",
+      "sourcePage": 40,
+      "disposition": "included"
+    },
+    {
+      "id": "summit-1-262",
+      "sourceForm": "summit-1",
+      "sourceQuestion": 262,
+      "section": "language",
+      "sourcePage": 40,
+      "disposition": "included"
+    },
+    {
+      "id": "summit-1-263",
+      "sourceForm": "summit-1",
+      "sourceQuestion": 263,
+      "section": "language",
+      "sourcePage": 40,
+      "disposition": "included"
+    },
+    {
+      "id": "summit-1-264",
+      "sourceForm": "summit-1",
+      "sourceQuestion": 264,
+      "section": "language",
+      "sourcePage": 40,
+      "disposition": "included"
+    },
+    {
+      "id": "summit-1-265",
+      "sourceForm": "summit-1",
+      "sourceQuestion": 265,
+      "section": "language",
+      "sourcePage": 40,
+      "disposition": "included"
+    },
+    {
+      "id": "summit-1-266",
+      "sourceForm": "summit-1",
+      "sourceQuestion": 266,
+      "section": "language",
+      "sourcePage": 40,
+      "disposition": "included"
+    },
+    {
+      "id": "summit-1-267",
+      "sourceForm": "summit-1",
+      "sourceQuestion": 267,
+      "section": "language",
+      "sourcePage": 40,
+      "disposition": "included"
+    },
+    {
+      "id": "summit-1-268",
+      "sourceForm": "summit-1",
+      "sourceQuestion": 268,
+      "section": "language",
+      "sourcePage": 40,
+      "disposition": "included"
+    },
+    {
+      "id": "summit-1-269",
+      "sourceForm": "summit-1",
+      "sourceQuestion": 269,
+      "section": "language",
+      "sourcePage": 40,
+      "disposition": "included"
+    },
+    {
+      "id": "summit-1-270",
+      "sourceForm": "summit-1",
+      "sourceQuestion": 270,
+      "section": "language",
+      "sourcePage": 40,
+      "disposition": "included"
+    },
+    {
+      "id": "summit-1-271",
+      "sourceForm": "summit-1",
+      "sourceQuestion": 271,
+      "section": "language",
+      "sourcePage": 40,
+      "disposition": "included"
+    },
+    {
+      "id": "summit-1-272",
+      "sourceForm": "summit-1",
+      "sourceQuestion": 272,
+      "section": "language",
+      "sourcePage": 41,
+      "disposition": "included"
+    },
+    {
+      "id": "summit-1-273",
+      "sourceForm": "summit-1",
+      "sourceQuestion": 273,
+      "section": "language",
+      "sourcePage": 41,
+      "disposition": "included"
+    },
+    {
+      "id": "summit-1-274",
+      "sourceForm": "summit-1",
+      "sourceQuestion": 274,
+      "section": "language",
+      "sourcePage": 41,
+      "disposition": "included"
+    },
+    {
+      "id": "summit-1-275",
+      "sourceForm": "summit-1",
+      "sourceQuestion": 275,
+      "section": "language",
+      "sourcePage": 41,
+      "disposition": "included"
+    },
+    {
+      "id": "summit-1-276",
+      "sourceForm": "summit-1",
+      "sourceQuestion": 276,
+      "section": "language",
+      "sourcePage": 41,
+      "disposition": "included"
+    },
+    {
+      "id": "summit-1-277",
+      "sourceForm": "summit-1",
+      "sourceQuestion": 277,
+      "section": "language",
+      "sourcePage": 41,
+      "disposition": "included"
+    },
+    {
+      "id": "summit-1-278",
+      "sourceForm": "summit-1",
+      "sourceQuestion": 278,
+      "section": "language",
+      "sourcePage": 41,
+      "disposition": "included"
+    },
+    {
+      "id": "summit-1-279",
+      "sourceForm": "summit-1",
+      "sourceQuestion": 279,
+      "section": "language",
+      "sourcePage": 41,
+      "disposition": "included"
+    },
+    {
+      "id": "summit-1-280",
+      "sourceForm": "summit-1",
+      "sourceQuestion": 280,
+      "section": "language",
+      "sourcePage": 41,
+      "disposition": "included"
+    },
+    {
+      "id": "summit-1-281",
+      "sourceForm": "summit-1",
+      "sourceQuestion": 281,
+      "section": "language",
+      "sourcePage": 41,
+      "disposition": "included"
+    },
+    {
+      "id": "summit-1-282",
+      "sourceForm": "summit-1",
+      "sourceQuestion": 282,
+      "section": "language",
+      "sourcePage": 41,
+      "disposition": "included"
+    },
+    {
+      "id": "summit-1-283",
+      "sourceForm": "summit-1",
+      "sourceQuestion": 283,
+      "section": "language",
+      "sourcePage": 41,
+      "disposition": "included"
+    },
+    {
+      "id": "summit-1-284",
+      "sourceForm": "summit-1",
+      "sourceQuestion": 284,
+      "section": "language",
+      "sourcePage": 41,
+      "disposition": "included"
+    },
+    {
+      "id": "summit-1-285",
+      "sourceForm": "summit-1",
+      "sourceQuestion": 285,
+      "section": "language",
+      "sourcePage": 41,
+      "disposition": "included"
+    },
+    {
+      "id": "summit-1-286",
+      "sourceForm": "summit-1",
+      "sourceQuestion": 286,
+      "section": "language",
+      "sourcePage": 41,
+      "disposition": "included"
+    },
+    {
+      "id": "summit-1-287",
+      "sourceForm": "summit-1",
+      "sourceQuestion": 287,
+      "section": "language",
+      "sourcePage": 41,
+      "disposition": "included"
+    },
+    {
+      "id": "summit-1-288",
+      "sourceForm": "summit-1",
+      "sourceQuestion": 288,
+      "section": "language",
+      "sourcePage": 42,
+      "disposition": "included"
+    },
+    {
+      "id": "summit-1-289",
+      "sourceForm": "summit-1",
+      "sourceQuestion": 289,
+      "section": "language",
+      "sourcePage": 42,
+      "disposition": "included"
+    },
+    {
+      "id": "summit-1-290",
+      "sourceForm": "summit-1",
+      "sourceQuestion": 290,
+      "section": "language",
+      "sourcePage": 42,
+      "disposition": "included"
+    },
+    {
+      "id": "summit-1-291",
+      "sourceForm": "summit-1",
+      "sourceQuestion": 291,
+      "section": "language",
+      "sourcePage": 42,
+      "disposition": "included"
+    },
+    {
+      "id": "summit-1-292",
+      "sourceForm": "summit-1",
+      "sourceQuestion": 292,
+      "section": "language",
+      "sourcePage": 42,
+      "disposition": "included"
+    },
+    {
+      "id": "summit-1-293",
+      "sourceForm": "summit-1",
+      "sourceQuestion": 293,
+      "section": "language",
+      "sourcePage": 42,
+      "disposition": "included"
+    },
+    {
+      "id": "summit-1-294",
+      "sourceForm": "summit-1",
+      "sourceQuestion": 294,
+      "section": "language",
+      "sourcePage": 42,
+      "disposition": "included"
+    },
+    {
+      "id": "summit-1-295",
+      "sourceForm": "summit-1",
+      "sourceQuestion": 295,
+      "section": "language",
+      "sourcePage": 42,
+      "disposition": "included"
+    },
+    {
+      "id": "summit-1-296",
+      "sourceForm": "summit-1",
+      "sourceQuestion": 296,
+      "section": "language",
+      "sourcePage": 43,
+      "disposition": "included"
+    },
+    {
+      "id": "summit-1-297",
+      "sourceForm": "summit-1",
+      "sourceQuestion": 297,
+      "section": "language",
+      "sourcePage": 43,
+      "disposition": "included"
+    },
+    {
+      "id": "summit-1-298",
+      "sourceForm": "summit-1",
+      "sourceQuestion": 298,
+      "section": "language",
+      "sourcePage": 43,
+      "disposition": "included"
+    },
+    {
+      "id": "cake-2-verbal-001",
+      "sourceForm": "cake-2",
+      "sourceQuestion": 1,
+      "section": "verbal",
+      "sourcePage": 3,
+      "disposition": "duplicate",
+      "canonicalId": "summit-1-047",
+      "reason": "Equivalent tested content; see duplicate-decisions.json."
+    },
+    {
+      "id": "cake-2-verbal-002",
+      "sourceForm": "cake-2",
+      "sourceQuestion": 2,
+      "section": "verbal",
+      "sourcePage": 3,
+      "disposition": "included"
+    },
+    {
+      "id": "cake-2-verbal-003",
+      "sourceForm": "cake-2",
+      "sourceQuestion": 3,
+      "section": "verbal",
+      "sourcePage": 3,
+      "disposition": "included"
+    },
+    {
+      "id": "cake-2-verbal-004",
+      "sourceForm": "cake-2",
+      "sourceQuestion": 4,
+      "section": "verbal",
+      "sourcePage": 3,
+      "disposition": "included"
+    },
+    {
+      "id": "cake-2-verbal-005",
+      "sourceForm": "cake-2",
+      "sourceQuestion": 5,
+      "section": "verbal",
+      "sourcePage": 3,
+      "disposition": "included"
+    },
+    {
+      "id": "cake-2-verbal-006",
+      "sourceForm": "cake-2",
+      "sourceQuestion": 6,
+      "section": "verbal",
+      "sourcePage": 3,
+      "disposition": "included"
+    },
+    {
+      "id": "cake-2-verbal-007",
+      "sourceForm": "cake-2",
+      "sourceQuestion": 7,
+      "section": "verbal",
+      "sourcePage": 3,
+      "disposition": "included"
+    },
+    {
+      "id": "cake-2-verbal-008",
+      "sourceForm": "cake-2",
+      "sourceQuestion": 8,
+      "section": "verbal",
+      "sourcePage": 3,
+      "disposition": "included"
+    },
+    {
+      "id": "cake-2-verbal-009",
+      "sourceForm": "cake-2",
+      "sourceQuestion": 9,
+      "section": "verbal",
+      "sourcePage": 3,
+      "disposition": "included"
+    },
+    {
+      "id": "cake-2-verbal-010",
+      "sourceForm": "cake-2",
+      "sourceQuestion": 10,
+      "section": "verbal",
+      "sourcePage": 3,
+      "disposition": "included"
+    },
+    {
+      "id": "cake-2-verbal-011",
+      "sourceForm": "cake-2",
+      "sourceQuestion": 11,
+      "section": "verbal",
+      "sourcePage": 3,
+      "disposition": "included"
+    },
+    {
+      "id": "cake-2-verbal-012",
+      "sourceForm": "cake-2",
+      "sourceQuestion": 12,
+      "section": "verbal",
+      "sourcePage": 3,
+      "disposition": "included"
+    },
+    {
+      "id": "cake-2-verbal-013",
+      "sourceForm": "cake-2",
+      "sourceQuestion": 13,
+      "section": "verbal",
+      "sourcePage": 3,
+      "disposition": "included"
+    },
+    {
+      "id": "cake-2-verbal-014",
+      "sourceForm": "cake-2",
+      "sourceQuestion": 14,
+      "section": "verbal",
+      "sourcePage": 3,
+      "disposition": "included"
+    },
+    {
+      "id": "cake-2-verbal-015",
+      "sourceForm": "cake-2",
+      "sourceQuestion": 15,
+      "section": "verbal",
+      "sourcePage": 3,
+      "disposition": "included"
+    },
+    {
+      "id": "cake-2-verbal-016",
+      "sourceForm": "cake-2",
+      "sourceQuestion": 16,
+      "section": "verbal",
+      "sourcePage": 3,
+      "disposition": "included"
+    },
+    {
+      "id": "cake-2-verbal-017",
+      "sourceForm": "cake-2",
+      "sourceQuestion": 17,
+      "section": "verbal",
+      "sourcePage": 3,
+      "disposition": "duplicate",
+      "canonicalId": "summit-1-030",
+      "reason": "Equivalent tested content; see duplicate-decisions.json."
+    },
+    {
+      "id": "cake-2-verbal-018",
+      "sourceForm": "cake-2",
+      "sourceQuestion": 18,
+      "section": "verbal",
+      "sourcePage": 3,
+      "disposition": "included"
+    },
+    {
+      "id": "cake-2-verbal-019",
+      "sourceForm": "cake-2",
+      "sourceQuestion": 19,
+      "section": "verbal",
+      "sourcePage": 3,
+      "disposition": "included"
+    },
+    {
+      "id": "cake-2-verbal-020",
+      "sourceForm": "cake-2",
+      "sourceQuestion": 20,
+      "section": "verbal",
+      "sourcePage": 3,
+      "disposition": "included"
+    },
+    {
+      "id": "cake-2-verbal-021",
+      "sourceForm": "cake-2",
+      "sourceQuestion": 21,
+      "section": "verbal",
+      "sourcePage": 3,
+      "disposition": "included"
+    },
+    {
+      "id": "cake-2-verbal-022",
+      "sourceForm": "cake-2",
+      "sourceQuestion": 22,
+      "section": "verbal",
+      "sourcePage": 3,
+      "disposition": "included"
+    },
+    {
+      "id": "cake-2-verbal-023",
+      "sourceForm": "cake-2",
+      "sourceQuestion": 23,
+      "section": "verbal",
+      "sourcePage": 3,
+      "disposition": "included"
+    },
+    {
+      "id": "cake-2-verbal-024",
+      "sourceForm": "cake-2",
+      "sourceQuestion": 24,
+      "section": "verbal",
+      "sourcePage": 3,
+      "disposition": "included"
+    },
+    {
+      "id": "cake-2-verbal-025",
+      "sourceForm": "cake-2",
+      "sourceQuestion": 25,
+      "section": "verbal",
+      "sourcePage": 3,
+      "disposition": "included"
+    },
+    {
+      "id": "cake-2-verbal-026",
+      "sourceForm": "cake-2",
+      "sourceQuestion": 26,
+      "section": "verbal",
+      "sourcePage": 3,
+      "disposition": "included"
+    },
+    {
+      "id": "cake-2-verbal-027",
+      "sourceForm": "cake-2",
+      "sourceQuestion": 27,
+      "section": "verbal",
+      "sourcePage": 3,
+      "disposition": "included"
+    },
+    {
+      "id": "cake-2-verbal-028",
+      "sourceForm": "cake-2",
+      "sourceQuestion": 28,
+      "section": "verbal",
+      "sourcePage": 3,
+      "disposition": "included"
+    },
+    {
+      "id": "cake-2-verbal-029",
+      "sourceForm": "cake-2",
+      "sourceQuestion": 29,
+      "section": "verbal",
+      "sourcePage": 3,
+      "disposition": "included"
+    },
+    {
+      "id": "cake-2-verbal-030",
+      "sourceForm": "cake-2",
+      "sourceQuestion": 30,
+      "section": "verbal",
+      "sourcePage": 3,
+      "disposition": "duplicate",
+      "canonicalId": "ver-a1-010",
+      "reason": "Equivalent tested content; see duplicate-decisions.json."
+    },
+    {
+      "id": "cake-2-verbal-031",
+      "sourceForm": "cake-2",
+      "sourceQuestion": 31,
+      "section": "verbal",
+      "sourcePage": 3,
+      "disposition": "included"
+    },
+    {
+      "id": "cake-2-verbal-032",
+      "sourceForm": "cake-2",
+      "sourceQuestion": 32,
+      "section": "verbal",
+      "sourcePage": 3,
+      "disposition": "included"
+    },
+    {
+      "id": "cake-2-verbal-033",
+      "sourceForm": "cake-2",
+      "sourceQuestion": 33,
+      "section": "verbal",
+      "sourcePage": 3,
+      "disposition": "included"
+    },
+    {
+      "id": "cake-2-verbal-034",
+      "sourceForm": "cake-2",
+      "sourceQuestion": 34,
+      "section": "verbal",
+      "sourcePage": 3,
+      "disposition": "included"
+    },
+    {
+      "id": "cake-2-verbal-035",
+      "sourceForm": "cake-2",
+      "sourceQuestion": 35,
+      "section": "verbal",
+      "sourcePage": 3,
+      "disposition": "included"
+    },
+    {
+      "id": "cake-2-verbal-036",
+      "sourceForm": "cake-2",
+      "sourceQuestion": 36,
+      "section": "verbal",
+      "sourcePage": 3,
+      "disposition": "included"
+    },
+    {
+      "id": "cake-2-verbal-037",
+      "sourceForm": "cake-2",
+      "sourceQuestion": 37,
+      "section": "verbal",
+      "sourcePage": 3,
+      "disposition": "included"
+    },
+    {
+      "id": "cake-2-verbal-038",
+      "sourceForm": "cake-2",
+      "sourceQuestion": 38,
+      "section": "verbal",
+      "sourcePage": 3,
+      "disposition": "included"
+    },
+    {
+      "id": "cake-2-verbal-039",
+      "sourceForm": "cake-2",
+      "sourceQuestion": 39,
+      "section": "verbal",
+      "sourcePage": 3,
+      "disposition": "included"
+    },
+    {
+      "id": "cake-2-verbal-040",
+      "sourceForm": "cake-2",
+      "sourceQuestion": 40,
+      "section": "verbal",
+      "sourcePage": 3,
+      "disposition": "included"
+    },
+    {
+      "id": "cake-2-verbal-041",
+      "sourceForm": "cake-2",
+      "sourceQuestion": 41,
+      "section": "verbal",
+      "sourcePage": 4,
+      "disposition": "included"
+    },
+    {
+      "id": "cake-2-verbal-042",
+      "sourceForm": "cake-2",
+      "sourceQuestion": 42,
+      "section": "verbal",
+      "sourcePage": 4,
+      "disposition": "included"
+    },
+    {
+      "id": "cake-2-verbal-043",
+      "sourceForm": "cake-2",
+      "sourceQuestion": 43,
+      "section": "verbal",
+      "sourcePage": 4,
+      "disposition": "included"
+    },
+    {
+      "id": "cake-2-verbal-044",
+      "sourceForm": "cake-2",
+      "sourceQuestion": 44,
+      "section": "verbal",
+      "sourcePage": 4,
+      "disposition": "included"
+    },
+    {
+      "id": "cake-2-verbal-045",
+      "sourceForm": "cake-2",
+      "sourceQuestion": 45,
+      "section": "verbal",
+      "sourcePage": 4,
+      "disposition": "included"
+    },
+    {
+      "id": "cake-2-verbal-046",
+      "sourceForm": "cake-2",
+      "sourceQuestion": 46,
+      "section": "verbal",
+      "sourcePage": 4,
+      "disposition": "included"
+    },
+    {
+      "id": "cake-2-verbal-047",
+      "sourceForm": "cake-2",
+      "sourceQuestion": 47,
+      "section": "verbal",
+      "sourcePage": 4,
+      "disposition": "included"
+    },
+    {
+      "id": "cake-2-verbal-048",
+      "sourceForm": "cake-2",
+      "sourceQuestion": 48,
+      "section": "verbal",
+      "sourcePage": 4,
+      "disposition": "included"
+    },
+    {
+      "id": "cake-2-verbal-049",
+      "sourceForm": "cake-2",
+      "sourceQuestion": 49,
+      "section": "verbal",
+      "sourcePage": 4,
+      "disposition": "included"
+    },
+    {
+      "id": "cake-2-verbal-050",
+      "sourceForm": "cake-2",
+      "sourceQuestion": 50,
+      "section": "verbal",
+      "sourcePage": 4,
+      "disposition": "included"
+    },
+    {
+      "id": "cake-2-verbal-051",
+      "sourceForm": "cake-2",
+      "sourceQuestion": 51,
+      "section": "verbal",
+      "sourcePage": 4,
+      "disposition": "duplicate",
+      "canonicalId": "summit-1-045",
+      "reason": "Equivalent tested content; see duplicate-decisions.json."
+    },
+    {
+      "id": "cake-2-verbal-052",
+      "sourceForm": "cake-2",
+      "sourceQuestion": 52,
+      "section": "verbal",
+      "sourcePage": 4,
+      "disposition": "included"
+    },
+    {
+      "id": "cake-2-verbal-053",
+      "sourceForm": "cake-2",
+      "sourceQuestion": 53,
+      "section": "verbal",
+      "sourcePage": 4,
+      "disposition": "included"
+    },
+    {
+      "id": "cake-2-verbal-054",
+      "sourceForm": "cake-2",
+      "sourceQuestion": 54,
+      "section": "verbal",
+      "sourcePage": 4,
+      "disposition": "included"
+    },
+    {
+      "id": "cake-2-verbal-055",
+      "sourceForm": "cake-2",
+      "sourceQuestion": 55,
+      "section": "verbal",
+      "sourcePage": 4,
+      "disposition": "included"
+    },
+    {
+      "id": "cake-2-verbal-056",
+      "sourceForm": "cake-2",
+      "sourceQuestion": 56,
+      "section": "verbal",
+      "sourcePage": 4,
+      "disposition": "included"
+    },
+    {
+      "id": "cake-2-verbal-057",
+      "sourceForm": "cake-2",
+      "sourceQuestion": 57,
+      "section": "verbal",
+      "sourcePage": 4,
+      "disposition": "included"
+    },
+    {
+      "id": "cake-2-verbal-058",
+      "sourceForm": "cake-2",
+      "sourceQuestion": 58,
+      "section": "verbal",
+      "sourcePage": 4,
+      "disposition": "included"
+    },
+    {
+      "id": "cake-2-verbal-059",
+      "sourceForm": "cake-2",
+      "sourceQuestion": 59,
+      "section": "verbal",
+      "sourcePage": 4,
+      "disposition": "included"
+    },
+    {
+      "id": "cake-2-verbal-060",
+      "sourceForm": "cake-2",
+      "sourceQuestion": 60,
+      "section": "verbal",
+      "sourcePage": 4,
+      "disposition": "duplicate",
+      "canonicalId": "summit-1-163",
+      "reason": "Equivalent tested content; see duplicate-decisions.json."
+    },
+    {
+      "id": "cake-2-quantitative-001",
+      "sourceForm": "cake-2",
+      "sourceQuestion": 1,
+      "section": "quantitative",
+      "sourcePage": 4,
+      "disposition": "included"
+    },
+    {
+      "id": "cake-2-quantitative-002",
+      "sourceForm": "cake-2",
+      "sourceQuestion": 2,
+      "section": "quantitative",
+      "sourcePage": 4,
+      "disposition": "included"
+    },
+    {
+      "id": "cake-2-quantitative-003",
+      "sourceForm": "cake-2",
+      "sourceQuestion": 3,
+      "section": "quantitative",
+      "sourcePage": 4,
+      "disposition": "included"
+    },
+    {
+      "id": "cake-2-quantitative-004",
+      "sourceForm": "cake-2",
+      "sourceQuestion": 4,
+      "section": "quantitative",
+      "sourcePage": 4,
+      "disposition": "included"
+    },
+    {
+      "id": "cake-2-quantitative-005",
+      "sourceForm": "cake-2",
+      "sourceQuestion": 5,
+      "section": "quantitative",
+      "sourcePage": 4,
+      "disposition": "included"
+    },
+    {
+      "id": "cake-2-quantitative-006",
+      "sourceForm": "cake-2",
+      "sourceQuestion": 6,
+      "section": "quantitative",
+      "sourcePage": 4,
+      "disposition": "included"
+    },
+    {
+      "id": "cake-2-quantitative-007",
+      "sourceForm": "cake-2",
+      "sourceQuestion": 7,
+      "section": "quantitative",
+      "sourcePage": 4,
+      "disposition": "included"
+    },
+    {
+      "id": "cake-2-quantitative-008",
+      "sourceForm": "cake-2",
+      "sourceQuestion": 8,
+      "section": "quantitative",
+      "sourcePage": 4,
+      "disposition": "included"
+    },
+    {
+      "id": "cake-2-quantitative-009",
+      "sourceForm": "cake-2",
+      "sourceQuestion": 9,
+      "section": "quantitative",
+      "sourcePage": 4,
+      "disposition": "included"
+    },
+    {
+      "id": "cake-2-quantitative-010",
+      "sourceForm": "cake-2",
+      "sourceQuestion": 10,
+      "section": "quantitative",
+      "sourcePage": 4,
+      "disposition": "included"
+    },
+    {
+      "id": "cake-2-quantitative-011",
+      "sourceForm": "cake-2",
+      "sourceQuestion": 11,
+      "section": "quantitative",
+      "sourcePage": 4,
+      "disposition": "included"
+    },
+    {
+      "id": "cake-2-quantitative-012",
+      "sourceForm": "cake-2",
+      "sourceQuestion": 12,
+      "section": "quantitative",
+      "sourcePage": 4,
+      "disposition": "included"
+    },
+    {
+      "id": "cake-2-quantitative-013",
+      "sourceForm": "cake-2",
+      "sourceQuestion": 13,
+      "section": "quantitative",
+      "sourcePage": 4,
+      "disposition": "included"
+    },
+    {
+      "id": "cake-2-quantitative-014",
+      "sourceForm": "cake-2",
+      "sourceQuestion": 14,
+      "section": "quantitative",
+      "sourcePage": 4,
+      "disposition": "included"
+    },
+    {
+      "id": "cake-2-quantitative-015",
+      "sourceForm": "cake-2",
+      "sourceQuestion": 15,
+      "section": "quantitative",
+      "sourcePage": 4,
+      "disposition": "included"
+    },
+    {
+      "id": "cake-2-quantitative-016",
+      "sourceForm": "cake-2",
+      "sourceQuestion": 16,
+      "section": "quantitative",
+      "sourcePage": 4,
+      "disposition": "included"
+    },
+    {
+      "id": "cake-2-quantitative-017",
+      "sourceForm": "cake-2",
+      "sourceQuestion": 17,
+      "section": "quantitative",
+      "sourcePage": 5,
+      "disposition": "included"
+    },
+    {
+      "id": "cake-2-quantitative-018",
+      "sourceForm": "cake-2",
+      "sourceQuestion": 18,
+      "section": "quantitative",
+      "sourcePage": 5,
+      "disposition": "included"
+    },
+    {
+      "id": "cake-2-quantitative-019",
+      "sourceForm": "cake-2",
+      "sourceQuestion": 19,
+      "section": "quantitative",
+      "sourcePage": 5,
+      "disposition": "included"
+    },
+    {
+      "id": "cake-2-quantitative-020",
+      "sourceForm": "cake-2",
+      "sourceQuestion": 20,
+      "section": "quantitative",
+      "sourcePage": 5,
+      "disposition": "included"
+    },
+    {
+      "id": "cake-2-quantitative-021",
+      "sourceForm": "cake-2",
+      "sourceQuestion": 21,
+      "section": "quantitative",
+      "sourcePage": 5,
+      "disposition": "included"
+    },
+    {
+      "id": "cake-2-quantitative-022",
+      "sourceForm": "cake-2",
+      "sourceQuestion": 22,
+      "section": "quantitative",
+      "sourcePage": 5,
+      "disposition": "included"
+    },
+    {
+      "id": "cake-2-quantitative-023",
+      "sourceForm": "cake-2",
+      "sourceQuestion": 23,
+      "section": "quantitative",
+      "sourcePage": 5,
+      "disposition": "included"
+    },
+    {
+      "id": "cake-2-quantitative-024",
+      "sourceForm": "cake-2",
+      "sourceQuestion": 24,
+      "section": "quantitative",
+      "sourcePage": 5,
+      "disposition": "included"
+    },
+    {
+      "id": "cake-2-quantitative-025",
+      "sourceForm": "cake-2",
+      "sourceQuestion": 25,
+      "section": "quantitative",
+      "sourcePage": 6,
+      "disposition": "included"
+    },
+    {
+      "id": "cake-2-quantitative-026",
+      "sourceForm": "cake-2",
+      "sourceQuestion": 26,
+      "section": "quantitative",
+      "sourcePage": 6,
+      "disposition": "included"
+    },
+    {
+      "id": "cake-2-quantitative-027",
+      "sourceForm": "cake-2",
+      "sourceQuestion": 27,
+      "section": "quantitative",
+      "sourcePage": 6,
+      "disposition": "included"
+    },
+    {
+      "id": "cake-2-quantitative-028",
+      "sourceForm": "cake-2",
+      "sourceQuestion": 28,
+      "section": "quantitative",
+      "sourcePage": 6,
+      "disposition": "included"
+    },
+    {
+      "id": "cake-2-quantitative-029",
+      "sourceForm": "cake-2",
+      "sourceQuestion": 29,
+      "section": "quantitative",
+      "sourcePage": 6,
+      "disposition": "included"
+    },
+    {
+      "id": "cake-2-quantitative-030",
+      "sourceForm": "cake-2",
+      "sourceQuestion": 30,
+      "section": "quantitative",
+      "sourcePage": 6,
+      "disposition": "included"
+    },
+    {
+      "id": "cake-2-quantitative-031",
+      "sourceForm": "cake-2",
+      "sourceQuestion": 31,
+      "section": "quantitative",
+      "sourcePage": 6,
+      "disposition": "included"
+    },
+    {
+      "id": "cake-2-quantitative-032",
+      "sourceForm": "cake-2",
+      "sourceQuestion": 32,
+      "section": "quantitative",
+      "sourcePage": 6,
+      "disposition": "included"
+    },
+    {
+      "id": "cake-2-quantitative-033",
+      "sourceForm": "cake-2",
+      "sourceQuestion": 33,
+      "section": "quantitative",
+      "sourcePage": 6,
+      "disposition": "included"
+    },
+    {
+      "id": "cake-2-quantitative-034",
+      "sourceForm": "cake-2",
+      "sourceQuestion": 34,
+      "section": "quantitative",
+      "sourcePage": 6,
+      "disposition": "included"
+    },
+    {
+      "id": "cake-2-quantitative-035",
+      "sourceForm": "cake-2",
+      "sourceQuestion": 35,
+      "section": "quantitative",
+      "sourcePage": 6,
+      "disposition": "included"
+    },
+    {
+      "id": "cake-2-quantitative-036",
+      "sourceForm": "cake-2",
+      "sourceQuestion": 36,
+      "section": "quantitative",
+      "sourcePage": 6,
+      "disposition": "included"
+    },
+    {
+      "id": "cake-2-quantitative-037",
+      "sourceForm": "cake-2",
+      "sourceQuestion": 37,
+      "section": "quantitative",
+      "sourcePage": 6,
+      "disposition": "included"
+    },
+    {
+      "id": "cake-2-quantitative-038",
+      "sourceForm": "cake-2",
+      "sourceQuestion": 38,
+      "section": "quantitative",
+      "sourcePage": 6,
+      "disposition": "included"
+    },
+    {
+      "id": "cake-2-quantitative-039",
+      "sourceForm": "cake-2",
+      "sourceQuestion": 39,
+      "section": "quantitative",
+      "sourcePage": 6,
+      "disposition": "included"
+    },
+    {
+      "id": "cake-2-quantitative-040",
+      "sourceForm": "cake-2",
+      "sourceQuestion": 40,
+      "section": "quantitative",
+      "sourcePage": 6,
+      "disposition": "included"
+    },
+    {
+      "id": "cake-2-quantitative-041",
+      "sourceForm": "cake-2",
+      "sourceQuestion": 41,
+      "section": "quantitative",
+      "sourcePage": 6,
+      "disposition": "included"
+    },
+    {
+      "id": "cake-2-quantitative-042",
+      "sourceForm": "cake-2",
+      "sourceQuestion": 42,
+      "section": "quantitative",
+      "sourcePage": 6,
+      "disposition": "included"
+    },
+    {
+      "id": "cake-2-quantitative-043",
+      "sourceForm": "cake-2",
+      "sourceQuestion": 43,
+      "section": "quantitative",
+      "sourcePage": 6,
+      "disposition": "included"
+    },
+    {
+      "id": "cake-2-quantitative-044",
+      "sourceForm": "cake-2",
+      "sourceQuestion": 44,
+      "section": "quantitative",
+      "sourcePage": 6,
+      "disposition": "included"
+    },
+    {
+      "id": "cake-2-quantitative-045",
+      "sourceForm": "cake-2",
+      "sourceQuestion": 45,
+      "section": "quantitative",
+      "sourcePage": 6,
+      "disposition": "included"
+    },
+    {
+      "id": "cake-2-quantitative-046",
+      "sourceForm": "cake-2",
+      "sourceQuestion": 46,
+      "section": "quantitative",
+      "sourcePage": 6,
+      "disposition": "included"
+    },
+    {
+      "id": "cake-2-quantitative-047",
+      "sourceForm": "cake-2",
+      "sourceQuestion": 47,
+      "section": "quantitative",
+      "sourcePage": 6,
+      "disposition": "included"
+    },
+    {
+      "id": "cake-2-quantitative-048",
+      "sourceForm": "cake-2",
+      "sourceQuestion": 48,
+      "section": "quantitative",
+      "sourcePage": 6,
+      "disposition": "included"
+    },
+    {
+      "id": "cake-2-quantitative-049",
+      "sourceForm": "cake-2",
+      "sourceQuestion": 49,
+      "section": "quantitative",
+      "sourcePage": 6,
+      "disposition": "included"
+    },
+    {
+      "id": "cake-2-quantitative-050",
+      "sourceForm": "cake-2",
+      "sourceQuestion": 50,
+      "section": "quantitative",
+      "sourcePage": 7,
+      "disposition": "included"
+    },
+    {
+      "id": "cake-2-quantitative-051",
+      "sourceForm": "cake-2",
+      "sourceQuestion": 51,
+      "section": "quantitative",
+      "sourcePage": 7,
+      "disposition": "included"
+    },
+    {
+      "id": "cake-2-quantitative-052",
+      "sourceForm": "cake-2",
+      "sourceQuestion": 52,
+      "section": "quantitative",
+      "sourcePage": 7,
+      "disposition": "included"
+    },
+    {
+      "id": "cake-2-reading-001",
+      "sourceForm": "cake-2",
+      "sourceQuestion": 1,
+      "section": "reading",
+      "sourcePage": 7,
+      "disposition": "included"
+    },
+    {
+      "id": "cake-2-reading-002",
+      "sourceForm": "cake-2",
+      "sourceQuestion": 2,
+      "section": "reading",
+      "sourcePage": 7,
+      "disposition": "included"
+    },
+    {
+      "id": "cake-2-reading-003",
+      "sourceForm": "cake-2",
+      "sourceQuestion": 3,
+      "section": "reading",
+      "sourcePage": 7,
+      "disposition": "included"
+    },
+    {
+      "id": "cake-2-reading-004",
+      "sourceForm": "cake-2",
+      "sourceQuestion": 4,
+      "section": "reading",
+      "sourcePage": 7,
+      "disposition": "included"
+    },
+    {
+      "id": "cake-2-reading-005",
+      "sourceForm": "cake-2",
+      "sourceQuestion": 5,
+      "section": "reading",
+      "sourcePage": 7,
+      "disposition": "included"
+    },
+    {
+      "id": "cake-2-reading-006",
+      "sourceForm": "cake-2",
+      "sourceQuestion": 6,
+      "section": "reading",
+      "sourcePage": 7,
+      "disposition": "included"
+    },
+    {
+      "id": "cake-2-reading-007",
+      "sourceForm": "cake-2",
+      "sourceQuestion": 7,
+      "section": "reading",
+      "sourcePage": 7,
+      "disposition": "included"
+    },
+    {
+      "id": "cake-2-reading-008",
+      "sourceForm": "cake-2",
+      "sourceQuestion": 8,
+      "section": "reading",
+      "sourcePage": 7,
+      "disposition": "included"
+    },
+    {
+      "id": "cake-2-reading-009",
+      "sourceForm": "cake-2",
+      "sourceQuestion": 9,
+      "section": "reading",
+      "sourcePage": 8,
+      "disposition": "included"
+    },
+    {
+      "id": "cake-2-reading-010",
+      "sourceForm": "cake-2",
+      "sourceQuestion": 10,
+      "section": "reading",
+      "sourcePage": 8,
+      "disposition": "included"
+    },
+    {
+      "id": "cake-2-reading-011",
+      "sourceForm": "cake-2",
+      "sourceQuestion": 11,
+      "section": "reading",
+      "sourcePage": 8,
+      "disposition": "included"
+    },
+    {
+      "id": "cake-2-reading-012",
+      "sourceForm": "cake-2",
+      "sourceQuestion": 12,
+      "section": "reading",
+      "sourcePage": 8,
+      "disposition": "included"
+    },
+    {
+      "id": "cake-2-reading-013",
+      "sourceForm": "cake-2",
+      "sourceQuestion": 13,
+      "section": "reading",
+      "sourcePage": 8,
+      "disposition": "included"
+    },
+    {
+      "id": "cake-2-reading-014",
+      "sourceForm": "cake-2",
+      "sourceQuestion": 14,
+      "section": "reading",
+      "sourcePage": 8,
+      "disposition": "duplicate",
+      "canonicalId": "summit-1-134",
+      "reason": "Equivalent tested content; see duplicate-decisions.json."
+    },
+    {
+      "id": "cake-2-reading-015",
+      "sourceForm": "cake-2",
+      "sourceQuestion": 15,
+      "section": "reading",
+      "sourcePage": 8,
+      "disposition": "duplicate",
+      "canonicalId": "summit-1-133",
+      "reason": "Equivalent tested content; see duplicate-decisions.json."
+    },
+    {
+      "id": "cake-2-reading-016",
+      "sourceForm": "cake-2",
+      "sourceQuestion": 16,
+      "section": "reading",
+      "sourcePage": 8,
+      "disposition": "included"
+    },
+    {
+      "id": "cake-2-reading-017",
+      "sourceForm": "cake-2",
+      "sourceQuestion": 17,
+      "section": "reading",
+      "sourcePage": 8,
+      "disposition": "duplicate",
+      "canonicalId": "summit-1-137",
+      "reason": "Equivalent tested content; see duplicate-decisions.json."
+    },
+    {
+      "id": "cake-2-reading-018",
+      "sourceForm": "cake-2",
+      "sourceQuestion": 18,
+      "section": "reading",
+      "sourcePage": 8,
+      "disposition": "included"
+    },
+    {
+      "id": "cake-2-reading-019",
+      "sourceForm": "cake-2",
+      "sourceQuestion": 19,
+      "section": "reading",
+      "sourcePage": 8,
+      "disposition": "duplicate",
+      "canonicalId": "summit-1-136",
+      "reason": "Equivalent tested content; see duplicate-decisions.json."
+    },
+    {
+      "id": "cake-2-reading-020",
+      "sourceForm": "cake-2",
+      "sourceQuestion": 20,
+      "section": "reading",
+      "sourcePage": 8,
+      "disposition": "included"
+    },
+    {
+      "id": "cake-2-reading-021",
+      "sourceForm": "cake-2",
+      "sourceQuestion": 21,
+      "section": "reading",
+      "sourcePage": 8,
+      "disposition": "included"
+    },
+    {
+      "id": "cake-2-reading-022",
+      "sourceForm": "cake-2",
+      "sourceQuestion": 22,
+      "section": "reading",
+      "sourcePage": 9,
+      "disposition": "included"
+    },
+    {
+      "id": "cake-2-reading-023",
+      "sourceForm": "cake-2",
+      "sourceQuestion": 23,
+      "section": "reading",
+      "sourcePage": 9,
+      "disposition": "included"
+    },
+    {
+      "id": "cake-2-reading-024",
+      "sourceForm": "cake-2",
+      "sourceQuestion": 24,
+      "section": "reading",
+      "sourcePage": 9,
+      "disposition": "included"
+    },
+    {
+      "id": "cake-2-reading-025",
+      "sourceForm": "cake-2",
+      "sourceQuestion": 25,
+      "section": "reading",
+      "sourcePage": 9,
+      "disposition": "included"
+    },
+    {
+      "id": "cake-2-reading-026",
+      "sourceForm": "cake-2",
+      "sourceQuestion": 26,
+      "section": "reading",
+      "sourcePage": 9,
+      "disposition": "included"
+    },
+    {
+      "id": "cake-2-reading-027",
+      "sourceForm": "cake-2",
+      "sourceQuestion": 27,
+      "section": "reading",
+      "sourcePage": 9,
+      "disposition": "included"
+    },
+    {
+      "id": "cake-2-reading-028",
+      "sourceForm": "cake-2",
+      "sourceQuestion": 28,
+      "section": "reading",
+      "sourcePage": 9,
+      "disposition": "included"
+    },
+    {
+      "id": "cake-2-reading-029",
+      "sourceForm": "cake-2",
+      "sourceQuestion": 29,
+      "section": "reading",
+      "sourcePage": 9,
+      "disposition": "included"
+    },
+    {
+      "id": "cake-2-reading-030",
+      "sourceForm": "cake-2",
+      "sourceQuestion": 30,
+      "section": "reading",
+      "sourcePage": 9,
+      "disposition": "included"
+    },
+    {
+      "id": "cake-2-reading-031",
+      "sourceForm": "cake-2",
+      "sourceQuestion": 31,
+      "section": "reading",
+      "sourcePage": 10,
+      "disposition": "included"
+    },
+    {
+      "id": "cake-2-reading-032",
+      "sourceForm": "cake-2",
+      "sourceQuestion": 32,
+      "section": "reading",
+      "sourcePage": 10,
+      "disposition": "included"
+    },
+    {
+      "id": "cake-2-reading-033",
+      "sourceForm": "cake-2",
+      "sourceQuestion": 33,
+      "section": "reading",
+      "sourcePage": 10,
+      "disposition": "included"
+    },
+    {
+      "id": "cake-2-reading-034",
+      "sourceForm": "cake-2",
+      "sourceQuestion": 34,
+      "section": "reading",
+      "sourcePage": 10,
+      "disposition": "included"
+    },
+    {
+      "id": "cake-2-reading-035",
+      "sourceForm": "cake-2",
+      "sourceQuestion": 35,
+      "section": "reading",
+      "sourcePage": 10,
+      "disposition": "included"
+    },
+    {
+      "id": "cake-2-reading-036",
+      "sourceForm": "cake-2",
+      "sourceQuestion": 36,
+      "section": "reading",
+      "sourcePage": 10,
+      "disposition": "included"
+    },
+    {
+      "id": "cake-2-reading-037",
+      "sourceForm": "cake-2",
+      "sourceQuestion": 37,
+      "section": "reading",
+      "sourcePage": 10,
+      "disposition": "included"
+    },
+    {
+      "id": "cake-2-reading-038",
+      "sourceForm": "cake-2",
+      "sourceQuestion": 38,
+      "section": "reading",
+      "sourcePage": 10,
+      "disposition": "included"
+    },
+    {
+      "id": "cake-2-reading-039",
+      "sourceForm": "cake-2",
+      "sourceQuestion": 39,
+      "section": "reading",
+      "sourcePage": 10,
+      "disposition": "included"
+    },
+    {
+      "id": "cake-2-reading-040",
+      "sourceForm": "cake-2",
+      "sourceQuestion": 40,
+      "section": "reading",
+      "sourcePage": 10,
+      "disposition": "included"
+    },
+    {
+      "id": "cake-2-reading-041",
+      "sourceForm": "cake-2",
+      "sourceQuestion": 41,
+      "section": "reading",
+      "sourcePage": 11,
+      "disposition": "included"
+    },
+    {
+      "id": "cake-2-reading-042",
+      "sourceForm": "cake-2",
+      "sourceQuestion": 42,
+      "section": "reading",
+      "sourcePage": 11,
+      "disposition": "included"
+    },
+    {
+      "id": "cake-2-reading-043",
+      "sourceForm": "cake-2",
+      "sourceQuestion": 43,
+      "section": "reading",
+      "sourcePage": 11,
+      "disposition": "included"
+    },
+    {
+      "id": "cake-2-reading-044",
+      "sourceForm": "cake-2",
+      "sourceQuestion": 44,
+      "section": "reading",
+      "sourcePage": 11,
+      "disposition": "included"
+    },
+    {
+      "id": "cake-2-reading-045",
+      "sourceForm": "cake-2",
+      "sourceQuestion": 45,
+      "section": "reading",
+      "sourcePage": 11,
+      "disposition": "included"
+    },
+    {
+      "id": "cake-2-reading-046",
+      "sourceForm": "cake-2",
+      "sourceQuestion": 46,
+      "section": "reading",
+      "sourcePage": 11,
+      "disposition": "included"
+    },
+    {
+      "id": "cake-2-reading-047",
+      "sourceForm": "cake-2",
+      "sourceQuestion": 47,
+      "section": "reading",
+      "sourcePage": 11,
+      "disposition": "included"
+    },
+    {
+      "id": "cake-2-reading-048",
+      "sourceForm": "cake-2",
+      "sourceQuestion": 48,
+      "section": "reading",
+      "sourcePage": 11,
+      "disposition": "duplicate",
+      "canonicalId": "ver-a1-024",
+      "reason": "Equivalent tested content; see duplicate-decisions.json."
+    },
+    {
+      "id": "cake-2-reading-049",
+      "sourceForm": "cake-2",
+      "sourceQuestion": 49,
+      "section": "reading",
+      "sourcePage": 11,
+      "disposition": "duplicate",
+      "canonicalId": "rea-a1-068",
+      "reason": "Equivalent tested content; see duplicate-decisions.json."
+    },
+    {
+      "id": "cake-2-reading-050",
+      "sourceForm": "cake-2",
+      "sourceQuestion": 50,
+      "section": "reading",
+      "sourcePage": 11,
+      "disposition": "included"
+    },
+    {
+      "id": "cake-2-reading-051",
+      "sourceForm": "cake-2",
+      "sourceQuestion": 51,
+      "section": "reading",
+      "sourcePage": 11,
+      "disposition": "included"
+    },
+    {
+      "id": "cake-2-reading-052",
+      "sourceForm": "cake-2",
+      "sourceQuestion": 52,
+      "section": "reading",
+      "sourcePage": 11,
+      "disposition": "duplicate",
+      "canonicalId": "ver-a1-016",
+      "reason": "Equivalent tested content; see duplicate-decisions.json."
+    },
+    {
+      "id": "cake-2-reading-053",
+      "sourceForm": "cake-2",
+      "sourceQuestion": 53,
+      "section": "reading",
+      "sourcePage": 11,
+      "disposition": "included"
+    },
+    {
+      "id": "cake-2-reading-054",
+      "sourceForm": "cake-2",
+      "sourceQuestion": 54,
+      "section": "reading",
+      "sourcePage": 11,
+      "disposition": "included"
+    },
+    {
+      "id": "cake-2-reading-055",
+      "sourceForm": "cake-2",
+      "sourceQuestion": 55,
+      "section": "reading",
+      "sourcePage": 11,
+      "disposition": "included"
+    },
+    {
+      "id": "cake-2-reading-056",
+      "sourceForm": "cake-2",
+      "sourceQuestion": 56,
+      "section": "reading",
+      "sourcePage": 11,
+      "disposition": "included"
+    },
+    {
+      "id": "cake-2-reading-057",
+      "sourceForm": "cake-2",
+      "sourceQuestion": 57,
+      "section": "reading",
+      "sourcePage": 11,
+      "disposition": "included"
+    },
+    {
+      "id": "cake-2-reading-058",
+      "sourceForm": "cake-2",
+      "sourceQuestion": 58,
+      "section": "reading",
+      "sourcePage": 11,
+      "disposition": "included"
+    },
+    {
+      "id": "cake-2-reading-059",
+      "sourceForm": "cake-2",
+      "sourceQuestion": 59,
+      "section": "reading",
+      "sourcePage": 11,
+      "disposition": "included"
+    },
+    {
+      "id": "cake-2-reading-060",
+      "sourceForm": "cake-2",
+      "sourceQuestion": 60,
+      "section": "reading",
+      "sourcePage": 11,
+      "disposition": "duplicate",
+      "canonicalId": "ver-a1-006",
+      "reason": "Equivalent tested content; see duplicate-decisions.json."
+    },
+    {
+      "id": "cake-2-reading-061",
+      "sourceForm": "cake-2",
+      "sourceQuestion": 61,
+      "section": "reading",
+      "sourcePage": 11,
+      "disposition": "duplicate",
+      "canonicalId": "gables-2-058",
+      "reason": "Equivalent tested content; see duplicate-decisions.json."
+    },
+    {
+      "id": "cake-2-reading-062",
+      "sourceForm": "cake-2",
+      "sourceQuestion": 62,
+      "section": "reading",
+      "sourcePage": 11,
+      "disposition": "duplicate",
+      "canonicalId": "summit-1-161",
+      "reason": "Equivalent tested content; see duplicate-decisions.json."
+    },
+    {
+      "id": "cake-2-mathematics-001",
+      "sourceForm": "cake-2",
+      "sourceQuestion": 1,
+      "section": "mathematics",
+      "sourcePage": 11,
+      "disposition": "included"
+    },
+    {
+      "id": "cake-2-mathematics-002",
+      "sourceForm": "cake-2",
+      "sourceQuestion": 2,
+      "section": "mathematics",
+      "sourcePage": 11,
+      "disposition": "included"
+    },
+    {
+      "id": "cake-2-mathematics-003",
+      "sourceForm": "cake-2",
+      "sourceQuestion": 3,
+      "section": "mathematics",
+      "sourcePage": 11,
+      "disposition": "included"
+    },
+    {
+      "id": "cake-2-mathematics-004",
+      "sourceForm": "cake-2",
+      "sourceQuestion": 4,
+      "section": "mathematics",
+      "sourcePage": 11,
+      "disposition": "included"
+    },
+    {
+      "id": "cake-2-mathematics-005",
+      "sourceForm": "cake-2",
+      "sourceQuestion": 5,
+      "section": "mathematics",
+      "sourcePage": 11,
+      "disposition": "included"
+    },
+    {
+      "id": "cake-2-mathematics-006",
+      "sourceForm": "cake-2",
+      "sourceQuestion": 6,
+      "section": "mathematics",
+      "sourcePage": 11,
+      "disposition": "included"
+    },
+    {
+      "id": "cake-2-mathematics-007",
+      "sourceForm": "cake-2",
+      "sourceQuestion": 7,
+      "section": "mathematics",
+      "sourcePage": 11,
+      "disposition": "included"
+    },
+    {
+      "id": "cake-2-mathematics-008",
+      "sourceForm": "cake-2",
+      "sourceQuestion": 8,
+      "section": "mathematics",
+      "sourcePage": 11,
+      "disposition": "included"
+    },
+    {
+      "id": "cake-2-mathematics-009",
+      "sourceForm": "cake-2",
+      "sourceQuestion": 9,
+      "section": "mathematics",
+      "sourcePage": 11,
+      "disposition": "included"
+    },
+    {
+      "id": "cake-2-mathematics-010",
+      "sourceForm": "cake-2",
+      "sourceQuestion": 10,
+      "section": "mathematics",
+      "sourcePage": 11,
+      "disposition": "included"
+    },
+    {
+      "id": "cake-2-mathematics-011",
+      "sourceForm": "cake-2",
+      "sourceQuestion": 11,
+      "section": "mathematics",
+      "sourcePage": 11,
+      "disposition": "included"
+    },
+    {
+      "id": "cake-2-mathematics-012",
+      "sourceForm": "cake-2",
+      "sourceQuestion": 12,
+      "section": "mathematics",
+      "sourcePage": 12,
+      "disposition": "included"
+    },
+    {
+      "id": "cake-2-mathematics-013",
+      "sourceForm": "cake-2",
+      "sourceQuestion": 13,
+      "section": "mathematics",
+      "sourcePage": 12,
+      "disposition": "included"
+    },
+    {
+      "id": "cake-2-mathematics-014",
+      "sourceForm": "cake-2",
+      "sourceQuestion": 14,
+      "section": "mathematics",
+      "sourcePage": 12,
+      "disposition": "included"
+    },
+    {
+      "id": "cake-2-mathematics-015",
+      "sourceForm": "cake-2",
+      "sourceQuestion": 15,
+      "section": "mathematics",
+      "sourcePage": 12,
+      "disposition": "included"
+    },
+    {
+      "id": "cake-2-mathematics-016",
+      "sourceForm": "cake-2",
+      "sourceQuestion": 16,
+      "section": "mathematics",
+      "sourcePage": 12,
+      "disposition": "included"
+    },
+    {
+      "id": "cake-2-mathematics-017",
+      "sourceForm": "cake-2",
+      "sourceQuestion": 17,
+      "section": "mathematics",
+      "sourcePage": 12,
+      "disposition": "included"
+    },
+    {
+      "id": "cake-2-mathematics-018",
+      "sourceForm": "cake-2",
+      "sourceQuestion": 18,
+      "section": "mathematics",
+      "sourcePage": 12,
+      "disposition": "included"
+    },
+    {
+      "id": "cake-2-mathematics-019",
+      "sourceForm": "cake-2",
+      "sourceQuestion": 19,
+      "section": "mathematics",
+      "sourcePage": 12,
+      "disposition": "included"
+    },
+    {
+      "id": "cake-2-mathematics-020",
+      "sourceForm": "cake-2",
+      "sourceQuestion": 20,
+      "section": "mathematics",
+      "sourcePage": 12,
+      "disposition": "included"
+    },
+    {
+      "id": "cake-2-mathematics-021",
+      "sourceForm": "cake-2",
+      "sourceQuestion": 21,
+      "section": "mathematics",
+      "sourcePage": 12,
+      "disposition": "included"
+    },
+    {
+      "id": "cake-2-mathematics-022",
+      "sourceForm": "cake-2",
+      "sourceQuestion": 22,
+      "section": "mathematics",
+      "sourcePage": 12,
+      "disposition": "included"
+    },
+    {
+      "id": "cake-2-mathematics-023",
+      "sourceForm": "cake-2",
+      "sourceQuestion": 23,
+      "section": "mathematics",
+      "sourcePage": 12,
+      "disposition": "included"
+    },
+    {
+      "id": "cake-2-mathematics-024",
+      "sourceForm": "cake-2",
+      "sourceQuestion": 24,
+      "section": "mathematics",
+      "sourcePage": 12,
+      "disposition": "included"
+    },
+    {
+      "id": "cake-2-mathematics-025",
+      "sourceForm": "cake-2",
+      "sourceQuestion": 25,
+      "section": "mathematics",
+      "sourcePage": 12,
+      "disposition": "included"
+    },
+    {
+      "id": "cake-2-mathematics-026",
+      "sourceForm": "cake-2",
+      "sourceQuestion": 26,
+      "section": "mathematics",
+      "sourcePage": 12,
+      "disposition": "included"
+    },
+    {
+      "id": "cake-2-mathematics-027",
+      "sourceForm": "cake-2",
+      "sourceQuestion": 27,
+      "section": "mathematics",
+      "sourcePage": 12,
+      "disposition": "included"
+    },
+    {
+      "id": "cake-2-mathematics-028",
+      "sourceForm": "cake-2",
+      "sourceQuestion": 28,
+      "section": "mathematics",
+      "sourcePage": 12,
+      "disposition": "included"
+    },
+    {
+      "id": "cake-2-mathematics-029",
+      "sourceForm": "cake-2",
+      "sourceQuestion": 29,
+      "section": "mathematics",
+      "sourcePage": 12,
+      "disposition": "included"
+    },
+    {
+      "id": "cake-2-mathematics-030",
+      "sourceForm": "cake-2",
+      "sourceQuestion": 30,
+      "section": "mathematics",
+      "sourcePage": 12,
+      "disposition": "included"
+    },
+    {
+      "id": "cake-2-mathematics-031",
+      "sourceForm": "cake-2",
+      "sourceQuestion": 31,
+      "section": "mathematics",
+      "sourcePage": 12,
+      "disposition": "included"
+    },
+    {
+      "id": "cake-2-mathematics-032",
+      "sourceForm": "cake-2",
+      "sourceQuestion": 32,
+      "section": "mathematics",
+      "sourcePage": 12,
+      "disposition": "included"
+    },
+    {
+      "id": "cake-2-mathematics-033",
+      "sourceForm": "cake-2",
+      "sourceQuestion": 33,
+      "section": "mathematics",
+      "sourcePage": 13,
+      "disposition": "included"
+    },
+    {
+      "id": "cake-2-mathematics-034",
+      "sourceForm": "cake-2",
+      "sourceQuestion": 34,
+      "section": "mathematics",
+      "sourcePage": 13,
+      "disposition": "included"
+    },
+    {
+      "id": "cake-2-mathematics-035",
+      "sourceForm": "cake-2",
+      "sourceQuestion": 35,
+      "section": "mathematics",
+      "sourcePage": 13,
+      "disposition": "included"
+    },
+    {
+      "id": "cake-2-mathematics-036",
+      "sourceForm": "cake-2",
+      "sourceQuestion": 36,
+      "section": "mathematics",
+      "sourcePage": 13,
+      "disposition": "included"
+    },
+    {
+      "id": "cake-2-mathematics-037",
+      "sourceForm": "cake-2",
+      "sourceQuestion": 37,
+      "section": "mathematics",
+      "sourcePage": 13,
+      "disposition": "included"
+    },
+    {
+      "id": "cake-2-mathematics-038",
+      "sourceForm": "cake-2",
+      "sourceQuestion": 38,
+      "section": "mathematics",
+      "sourcePage": 13,
+      "disposition": "included"
+    },
+    {
+      "id": "cake-2-mathematics-039",
+      "sourceForm": "cake-2",
+      "sourceQuestion": 39,
+      "section": "mathematics",
+      "sourcePage": 13,
+      "disposition": "included"
+    },
+    {
+      "id": "cake-2-mathematics-040",
+      "sourceForm": "cake-2",
+      "sourceQuestion": 40,
+      "section": "mathematics",
+      "sourcePage": 13,
+      "disposition": "included"
+    },
+    {
+      "id": "cake-2-mathematics-041",
+      "sourceForm": "cake-2",
+      "sourceQuestion": 41,
+      "section": "mathematics",
+      "sourcePage": 13,
+      "disposition": "included"
+    },
+    {
+      "id": "cake-2-mathematics-042",
+      "sourceForm": "cake-2",
+      "sourceQuestion": 42,
+      "section": "mathematics",
+      "sourcePage": 13,
+      "disposition": "included"
+    },
+    {
+      "id": "cake-2-mathematics-043",
+      "sourceForm": "cake-2",
+      "sourceQuestion": 43,
+      "section": "mathematics",
+      "sourcePage": 13,
+      "disposition": "included"
+    },
+    {
+      "id": "cake-2-mathematics-044",
+      "sourceForm": "cake-2",
+      "sourceQuestion": 44,
+      "section": "mathematics",
+      "sourcePage": 13,
+      "disposition": "included"
+    },
+    {
+      "id": "cake-2-mathematics-045",
+      "sourceForm": "cake-2",
+      "sourceQuestion": 45,
+      "section": "mathematics",
+      "sourcePage": 13,
+      "disposition": "included"
+    },
+    {
+      "id": "cake-2-mathematics-046",
+      "sourceForm": "cake-2",
+      "sourceQuestion": 46,
+      "section": "mathematics",
+      "sourcePage": 13,
+      "disposition": "included"
+    },
+    {
+      "id": "cake-2-mathematics-047",
+      "sourceForm": "cake-2",
+      "sourceQuestion": 47,
+      "section": "mathematics",
+      "sourcePage": 13,
+      "disposition": "included"
+    },
+    {
+      "id": "cake-2-mathematics-048",
+      "sourceForm": "cake-2",
+      "sourceQuestion": 48,
+      "section": "mathematics",
+      "sourcePage": 13,
+      "disposition": "included"
+    },
+    {
+      "id": "cake-2-mathematics-049",
+      "sourceForm": "cake-2",
+      "sourceQuestion": 49,
+      "section": "mathematics",
+      "sourcePage": 13,
+      "disposition": "included"
+    },
+    {
+      "id": "cake-2-mathematics-050",
+      "sourceForm": "cake-2",
+      "sourceQuestion": 50,
+      "section": "mathematics",
+      "sourcePage": 13,
+      "disposition": "included"
+    },
+    {
+      "id": "cake-2-mathematics-051",
+      "sourceForm": "cake-2",
+      "sourceQuestion": 51,
+      "section": "mathematics",
+      "sourcePage": 13,
+      "disposition": "included"
+    },
+    {
+      "id": "cake-2-mathematics-052",
+      "sourceForm": "cake-2",
+      "sourceQuestion": 52,
+      "section": "mathematics",
+      "sourcePage": 13,
+      "disposition": "included"
+    },
+    {
+      "id": "cake-2-mathematics-053",
+      "sourceForm": "cake-2",
+      "sourceQuestion": 53,
+      "section": "mathematics",
+      "sourcePage": 13,
+      "disposition": "included"
+    },
+    {
+      "id": "cake-2-mathematics-054",
+      "sourceForm": "cake-2",
+      "sourceQuestion": 54,
+      "section": "mathematics",
+      "sourcePage": 13,
+      "disposition": "included"
+    },
+    {
+      "id": "cake-2-mathematics-055",
+      "sourceForm": "cake-2",
+      "sourceQuestion": 55,
+      "section": "mathematics",
+      "sourcePage": 13,
+      "disposition": "included"
+    },
+    {
+      "id": "cake-2-mathematics-056",
+      "sourceForm": "cake-2",
+      "sourceQuestion": 56,
+      "section": "mathematics",
+      "sourcePage": 13,
+      "disposition": "included"
+    },
+    {
+      "id": "cake-2-mathematics-057",
+      "sourceForm": "cake-2",
+      "sourceQuestion": 57,
+      "section": "mathematics",
+      "sourcePage": 13,
+      "disposition": "included"
+    },
+    {
+      "id": "cake-2-mathematics-058",
+      "sourceForm": "cake-2",
+      "sourceQuestion": 58,
+      "section": "mathematics",
+      "sourcePage": 14,
+      "disposition": "included"
+    },
+    {
+      "id": "cake-2-mathematics-059",
+      "sourceForm": "cake-2",
+      "sourceQuestion": 59,
+      "section": "mathematics",
+      "sourcePage": 14,
+      "disposition": "included"
+    },
+    {
+      "id": "cake-2-mathematics-060",
+      "sourceForm": "cake-2",
+      "sourceQuestion": 60,
+      "section": "mathematics",
+      "sourcePage": 14,
+      "disposition": "included"
+    },
+    {
+      "id": "cake-2-mathematics-061",
+      "sourceForm": "cake-2",
+      "sourceQuestion": 61,
+      "section": "mathematics",
+      "sourcePage": 14,
+      "disposition": "included"
+    },
+    {
+      "id": "cake-2-mathematics-062",
+      "sourceForm": "cake-2",
+      "sourceQuestion": 62,
+      "section": "mathematics",
+      "sourcePage": 14,
+      "disposition": "included"
+    },
+    {
+      "id": "cake-2-mathematics-063",
+      "sourceForm": "cake-2",
+      "sourceQuestion": 63,
+      "section": "mathematics",
+      "sourcePage": 14,
+      "disposition": "included"
+    },
+    {
+      "id": "cake-2-mathematics-064",
+      "sourceForm": "cake-2",
+      "sourceQuestion": 64,
+      "section": "mathematics",
+      "sourcePage": 14,
+      "disposition": "included"
+    },
+    {
+      "id": "cake-2-language-001",
+      "sourceForm": "cake-2",
+      "sourceQuestion": 1,
+      "section": "language",
+      "sourcePage": 14,
+      "disposition": "included"
+    },
+    {
+      "id": "cake-2-language-002",
+      "sourceForm": "cake-2",
+      "sourceQuestion": 2,
+      "section": "language",
+      "sourcePage": 14,
+      "disposition": "included"
+    },
+    {
+      "id": "cake-2-language-003",
+      "sourceForm": "cake-2",
+      "sourceQuestion": 3,
+      "section": "language",
+      "sourcePage": 14,
+      "disposition": "included"
+    },
+    {
+      "id": "cake-2-language-004",
+      "sourceForm": "cake-2",
+      "sourceQuestion": 4,
+      "section": "language",
+      "sourcePage": 14,
+      "disposition": "included"
+    },
+    {
+      "id": "cake-2-language-005",
+      "sourceForm": "cake-2",
+      "sourceQuestion": 5,
+      "section": "language",
+      "sourcePage": 14,
+      "disposition": "included"
+    },
+    {
+      "id": "cake-2-language-006",
+      "sourceForm": "cake-2",
+      "sourceQuestion": 6,
+      "section": "language",
+      "sourcePage": 14,
+      "disposition": "included"
+    },
+    {
+      "id": "cake-2-language-007",
+      "sourceForm": "cake-2",
+      "sourceQuestion": 7,
+      "section": "language",
+      "sourcePage": 14,
+      "disposition": "included"
+    },
+    {
+      "id": "cake-2-language-008",
+      "sourceForm": "cake-2",
+      "sourceQuestion": 8,
+      "section": "language",
+      "sourcePage": 14,
+      "disposition": "included"
+    },
+    {
+      "id": "cake-2-language-009",
+      "sourceForm": "cake-2",
+      "sourceQuestion": 9,
+      "section": "language",
+      "sourcePage": 14,
+      "disposition": "included"
+    },
+    {
+      "id": "cake-2-language-010",
+      "sourceForm": "cake-2",
+      "sourceQuestion": 10,
+      "section": "language",
+      "sourcePage": 14,
+      "disposition": "included"
+    },
+    {
+      "id": "cake-2-language-011",
+      "sourceForm": "cake-2",
+      "sourceQuestion": 11,
+      "section": "language",
+      "sourcePage": 14,
+      "disposition": "included"
+    },
+    {
+      "id": "cake-2-language-012",
+      "sourceForm": "cake-2",
+      "sourceQuestion": 12,
+      "section": "language",
+      "sourcePage": 14,
+      "disposition": "included"
+    },
+    {
+      "id": "cake-2-language-013",
+      "sourceForm": "cake-2",
+      "sourceQuestion": 13,
+      "section": "language",
+      "sourcePage": 14,
+      "disposition": "duplicate",
+      "canonicalId": "summit-1-276",
+      "reason": "Equivalent tested content; see duplicate-decisions.json."
+    },
+    {
+      "id": "cake-2-language-014",
+      "sourceForm": "cake-2",
+      "sourceQuestion": 14,
+      "section": "language",
+      "sourcePage": 14,
+      "disposition": "included"
+    },
+    {
+      "id": "cake-2-language-015",
+      "sourceForm": "cake-2",
+      "sourceQuestion": 15,
+      "section": "language",
+      "sourcePage": 14,
+      "disposition": "included"
+    },
+    {
+      "id": "cake-2-language-016",
+      "sourceForm": "cake-2",
+      "sourceQuestion": 16,
+      "section": "language",
+      "sourcePage": 14,
+      "disposition": "included"
+    },
+    {
+      "id": "cake-2-language-017",
+      "sourceForm": "cake-2",
+      "sourceQuestion": 17,
+      "section": "language",
+      "sourcePage": 14,
+      "disposition": "included"
+    },
+    {
+      "id": "cake-2-language-018",
+      "sourceForm": "cake-2",
+      "sourceQuestion": 18,
+      "section": "language",
+      "sourcePage": 14,
+      "disposition": "included"
+    },
+    {
+      "id": "cake-2-language-019",
+      "sourceForm": "cake-2",
+      "sourceQuestion": 19,
+      "section": "language",
+      "sourcePage": 15,
+      "disposition": "included"
+    },
+    {
+      "id": "cake-2-language-020",
+      "sourceForm": "cake-2",
+      "sourceQuestion": 20,
+      "section": "language",
+      "sourcePage": 15,
+      "disposition": "included"
+    },
+    {
+      "id": "cake-2-language-021",
+      "sourceForm": "cake-2",
+      "sourceQuestion": 21,
+      "section": "language",
+      "sourcePage": 15,
+      "disposition": "included"
+    },
+    {
+      "id": "cake-2-language-022",
+      "sourceForm": "cake-2",
+      "sourceQuestion": 22,
+      "section": "language",
+      "sourcePage": 15,
+      "disposition": "included"
+    },
+    {
+      "id": "cake-2-language-023",
+      "sourceForm": "cake-2",
+      "sourceQuestion": 23,
+      "section": "language",
+      "sourcePage": 15,
+      "disposition": "included"
+    },
+    {
+      "id": "cake-2-language-024",
+      "sourceForm": "cake-2",
+      "sourceQuestion": 24,
+      "section": "language",
+      "sourcePage": 15,
+      "disposition": "included"
+    },
+    {
+      "id": "cake-2-language-025",
+      "sourceForm": "cake-2",
+      "sourceQuestion": 25,
+      "section": "language",
+      "sourcePage": 15,
+      "disposition": "included"
+    },
+    {
+      "id": "cake-2-language-026",
+      "sourceForm": "cake-2",
+      "sourceQuestion": 26,
+      "section": "language",
+      "sourcePage": 15,
+      "disposition": "included"
+    },
+    {
+      "id": "cake-2-language-027",
+      "sourceForm": "cake-2",
+      "sourceQuestion": 27,
+      "section": "language",
+      "sourcePage": 15,
+      "disposition": "included"
+    },
+    {
+      "id": "cake-2-language-028",
+      "sourceForm": "cake-2",
+      "sourceQuestion": 28,
+      "section": "language",
+      "sourcePage": 15,
+      "disposition": "included"
+    },
+    {
+      "id": "cake-2-language-029",
+      "sourceForm": "cake-2",
+      "sourceQuestion": 29,
+      "section": "language",
+      "sourcePage": 15,
+      "disposition": "included"
+    },
+    {
+      "id": "cake-2-language-030",
+      "sourceForm": "cake-2",
+      "sourceQuestion": 30,
+      "section": "language",
+      "sourcePage": 15,
+      "disposition": "included"
+    },
+    {
+      "id": "cake-2-language-031",
+      "sourceForm": "cake-2",
+      "sourceQuestion": 31,
+      "section": "language",
+      "sourcePage": 15,
+      "disposition": "included"
+    },
+    {
+      "id": "cake-2-language-032",
+      "sourceForm": "cake-2",
+      "sourceQuestion": 32,
+      "section": "language",
+      "sourcePage": 15,
+      "disposition": "included"
+    },
+    {
+      "id": "cake-2-language-033",
+      "sourceForm": "cake-2",
+      "sourceQuestion": 33,
+      "section": "language",
+      "sourcePage": 15,
+      "disposition": "included"
+    },
+    {
+      "id": "cake-2-language-034",
+      "sourceForm": "cake-2",
+      "sourceQuestion": 34,
+      "section": "language",
+      "sourcePage": 15,
+      "disposition": "included"
+    },
+    {
+      "id": "cake-2-language-035",
+      "sourceForm": "cake-2",
+      "sourceQuestion": 35,
+      "section": "language",
+      "sourcePage": 15,
+      "disposition": "included"
+    },
+    {
+      "id": "cake-2-language-036",
+      "sourceForm": "cake-2",
+      "sourceQuestion": 36,
+      "section": "language",
+      "sourcePage": 15,
+      "disposition": "included"
+    },
+    {
+      "id": "cake-2-language-037",
+      "sourceForm": "cake-2",
+      "sourceQuestion": 37,
+      "section": "language",
+      "sourcePage": 15,
+      "disposition": "included"
+    },
+    {
+      "id": "cake-2-language-038",
+      "sourceForm": "cake-2",
+      "sourceQuestion": 38,
+      "section": "language",
+      "sourcePage": 15,
+      "disposition": "included"
+    },
+    {
+      "id": "cake-2-language-039",
+      "sourceForm": "cake-2",
+      "sourceQuestion": 39,
+      "section": "language",
+      "sourcePage": 15,
+      "disposition": "included"
+    },
+    {
+      "id": "cake-2-language-040",
+      "sourceForm": "cake-2",
+      "sourceQuestion": 40,
+      "section": "language",
+      "sourcePage": 15,
+      "disposition": "included"
+    },
+    {
+      "id": "cake-2-language-041",
+      "sourceForm": "cake-2",
+      "sourceQuestion": 41,
+      "section": "language",
+      "sourcePage": 15,
+      "disposition": "included"
+    },
+    {
+      "id": "cake-2-language-042",
+      "sourceForm": "cake-2",
+      "sourceQuestion": 42,
+      "section": "language",
+      "sourcePage": 15,
+      "disposition": "included"
+    },
+    {
+      "id": "cake-2-language-043",
+      "sourceForm": "cake-2",
+      "sourceQuestion": 43,
+      "section": "language",
+      "sourcePage": 15,
+      "disposition": "included"
+    },
+    {
+      "id": "cake-2-language-044",
+      "sourceForm": "cake-2",
+      "sourceQuestion": 44,
+      "section": "language",
+      "sourcePage": 15,
+      "disposition": "included"
+    },
+    {
+      "id": "cake-2-language-045",
+      "sourceForm": "cake-2",
+      "sourceQuestion": 45,
+      "section": "language",
+      "sourcePage": 15,
+      "disposition": "included"
+    },
+    {
+      "id": "cake-2-language-046",
+      "sourceForm": "cake-2",
+      "sourceQuestion": 46,
+      "section": "language",
+      "sourcePage": 16,
+      "disposition": "included"
+    },
+    {
+      "id": "cake-2-language-047",
+      "sourceForm": "cake-2",
+      "sourceQuestion": 47,
+      "section": "language",
+      "sourcePage": 16,
+      "disposition": "included"
+    },
+    {
+      "id": "cake-2-language-048",
+      "sourceForm": "cake-2",
+      "sourceQuestion": 48,
+      "section": "language",
+      "sourcePage": 16,
+      "disposition": "included"
+    },
+    {
+      "id": "cake-2-language-049",
+      "sourceForm": "cake-2",
+      "sourceQuestion": 49,
+      "section": "language",
+      "sourcePage": 16,
+      "disposition": "included"
+    },
+    {
+      "id": "cake-2-language-050",
+      "sourceForm": "cake-2",
+      "sourceQuestion": 50,
+      "section": "language",
+      "sourcePage": 16,
+      "disposition": "included"
+    },
+    {
+      "id": "cake-2-language-051",
+      "sourceForm": "cake-2",
+      "sourceQuestion": 51,
+      "section": "language",
+      "sourcePage": 16,
+      "disposition": "included"
+    },
+    {
+      "id": "cake-2-language-052",
+      "sourceForm": "cake-2",
+      "sourceQuestion": 52,
+      "section": "language",
+      "sourcePage": 16,
+      "disposition": "included"
+    },
+    {
+      "id": "cake-2-language-053",
+      "sourceForm": "cake-2",
+      "sourceQuestion": 53,
+      "section": "language",
+      "sourcePage": 16,
+      "disposition": "included"
+    },
+    {
+      "id": "cake-2-language-054",
+      "sourceForm": "cake-2",
+      "sourceQuestion": 54,
+      "section": "language",
+      "sourcePage": 16,
+      "disposition": "included"
+    },
+    {
+      "id": "cake-2-language-055",
+      "sourceForm": "cake-2",
+      "sourceQuestion": 55,
+      "section": "language",
+      "sourcePage": 16,
+      "disposition": "included"
+    },
+    {
+      "id": "cake-2-language-056",
+      "sourceForm": "cake-2",
+      "sourceQuestion": 56,
+      "section": "language",
+      "sourcePage": 16,
+      "disposition": "included"
+    },
+    {
+      "id": "cake-2-language-057",
+      "sourceForm": "cake-2",
+      "sourceQuestion": 57,
+      "section": "language",
+      "sourcePage": 16,
+      "disposition": "included"
+    },
+    {
+      "id": "cake-2-language-058",
+      "sourceForm": "cake-2",
+      "sourceQuestion": 58,
+      "section": "language",
+      "sourcePage": 16,
+      "disposition": "included"
+    },
+    {
+      "id": "cake-2-language-059",
+      "sourceForm": "cake-2",
+      "sourceQuestion": 59,
+      "section": "language",
+      "sourcePage": 16,
+      "disposition": "included"
+    },
+    {
+      "id": "cake-2-language-060",
+      "sourceForm": "cake-2",
+      "sourceQuestion": 60,
+      "section": "language",
+      "sourcePage": 16,
+      "disposition": "included"
+    }
+  ]
+}

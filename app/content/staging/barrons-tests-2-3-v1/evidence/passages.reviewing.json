@@ -1,0 +1,173 @@
+[
+  {
+    "id": "barrons-2-passage-113",
+    "sourceForm": "barrons-2",
+    "questionRange": [
+      113,
+      122
+    ],
+    "title": "A Brief Biography of Beethoven",
+    "paragraphs": [
+      "Ludwig van Beethoven was born in Bonn, in present-day Germany, in December 1770. His exact birth date is uncertain, but a record shows that he was baptized on December 17. Since infants were commonly baptized soon after birth, December 16 is traditionally regarded as his birthday. His father, Johann, taught him music as a young child. Accounts describe Johann’s methods as harsh, involving cruelty and punishment. He coerced Ludwig into practicing and hoped to present him as a musical prodigy. Ludwig gave an early public performance in 1778, when he was seven. Later, he worked as an organist and helped support his family.",
+      "Beethoven visited Vienna in 1787, hoping to study with Mozart, but returned to Bonn because his mother was ill. After her death, he took on greater family responsibilities. In 1792 he moved to Vienna, where he continued his musical training and developed his career. A prolific composer, he created symphonies, sonatas, chamber music, and other works.",
+      "Beethoven began experiencing hearing difficulties as a young man. His hearing worsened, eventually making public performance difficult, but he continued composing. When he died in Vienna in March 1827, he was 56. His music remains an important part of the concert repertoire, and he is remembered as one of history’s most talented composers."
+    ],
+    "editorialNotes": [
+      "Corrected age at first performance (7) and death (56). Removed unsupported legal-guardian assertion and precise composition count; distinguished 1787 visit from 1792 move. Preserved vocabulary targets coerced/prolific and passage-dependent facts."
+    ],
+    "references": [
+      "https://www.bonn.de/bonn-erleben/beethoven/beethoven-kuenstler.php?loc=en",
+      "https://www.beethoven.de/en/beethoven",
+      "https://assets.cambridge.org/97805215/80748/sample/9780521580748wsc00.pdf",
+      "https://assets.cambridge.org/97805215/60191/sample/9780521560191ws.pdf"
+    ]
+  },
+  {
+    "id": "barrons-2-passage-123",
+    "sourceForm": "barrons-2",
+    "questionRange": [
+      123,
+      132
+    ],
+    "title": "The Fox and the Goat",
+    "paragraphs": [
+      "Aesop’s Fables are traditional tales associated with an ancient Greek storyteller believed to have lived in the sixth century BCE. They are known for their moral messages and were passed from person to person through storytelling. One of these fables is The Fox and the Goat.",
+      "A Fox one day fell into a deep well and could find no means of escape. A Goat, overcome with thirst, came to the same well, and seeing the Fox, inquired if the water was good. Concealing his sad plight under a merry guise, the Fox indulged in a lavish praise of the water, saying it was excellent beyond measure, and encouraged the Goat to descend. The Goat, mindful only of his thirst, thoughtlessly jumped down, but just as he drank, the Fox informed him of the difficulty they were both in and suggested a scheme for their common escape.",
+      "“If,” said he, “you will place your forefeet upon the wall and bend your head, I will run up your back and escape, and help you out afterwards.” The Goat readily assented, and the Fox leaped upon his back. Steadying himself with the Goat’s horns, he safely reached the mouth of the well and made off as fast as he could. When the Goat upbraided him for breaking his promise, he turned around and cried out, “You foolish old fellow! If you had as many brains in your head as you have hairs in your beard, you would never have gone down before you had inspected the way up, nor have exposed yourself to dangers from which you had no means of escape.”"
+    ],
+    "editorialNotes": [
+      "Corrected sixteenth-century claim to traditional sixth-century BCE attribution; removed unsupported fixed fable count. Story transcribed from supplied photograph."
+    ],
+    "references": [
+      "https://jacksonbibliography.library.utoronto.ca/author/details/aesop/91"
+    ]
+  },
+  {
+    "id": "barrons-2-passage-133",
+    "sourceForm": "barrons-2",
+    "questionRange": [
+      133,
+      142
+    ],
+    "title": "The History of the Potato Chip",
+    "paragraphs": [
+      "Have you ever wondered how potato chips became popular? A famous legend credits George Crum, a chef working in New York in the 1850s. According to the story, a customer complained that his fried potatoes were too thick. Insulted, Crum cut the potatoes paper thin. The customer loved the crisp slices. The details of the invention are disputed, so this account is best understood as a popular story rather than a proven explanation.",
+      "Earl Wise began making potato chips in 1921. Other businesses also produced chips. Equipment such as automatic potato peelers helped manufacturers process larger quantities of potatoes, while improved packaging made the snack easier to distribute. Chips were convenient because they were ready to eat; a family could share them while watching television without preparing another dish.",
+      "Wartime restrictions also affected the industry. In 1942, controls limited supplies such as cooking oil. Industry representatives argued that potato chips should be considered an essential food. A history of the industry records that they persuaded the government to accept this classification. Such decisions mattered because businesses were mandated to follow wartime controls. Being called essential in this historical setting did not mean chips were nutritionally necessary.",
+      "The story of potato chips therefore includes more than one chef or company. Manufacturing equipment, packaging, business decisions, and changing habits all helped turn a simple food into a widely sold snack."
+    ],
+    "editorialNotes": [
+      "Qualified Crum origin as legend, corrected Wise date 1915→1921, removed unsupported 40%/number-one market claims and ready-to-eat vegetable rationale. Q137 adapted to documented essential classification."
+    ],
+    "references": [
+      "https://lemelson.mit.edu/resources/george-crum",
+      "https://wisesnacks.com/pages/frequently-asked-questions",
+      "https://www.alimentarium.org/en/fact-sheet/crisps",
+      "https://slah.us/snack-tin-checklist/"
+    ]
+  },
+  {
+    "id": "barrons-2-passage-143",
+    "sourceForm": "barrons-2",
+    "questionRange": [
+      143,
+      152
+    ],
+    "title": "The Blizzard of ’78",
+    "paragraphs": [
+      "In February 1978, a severe blizzard struck New England. Some residents were skeptical of warnings after inaccurate forecasts earlier that winter. A slightly later arrival of heavy snow reinforced their doubts. However, the National Weather Service had warned of near-blizzard conditions in advance.",
+      "Cold Canadian air and relatively warm ocean air helped fuel the storm. It stalled off southern New England for nearly 36 hours. Heavy snow and strong winds were prevalent, and the storm lingered long enough to strand thousands of cars. Coastal flooding damaged or destroyed homes.",
+      "Boston recorded 27.1 inches of snow. Chatham recorded a wind gust of 93 miles per hour. The storm claimed about 100 lives in New England. Its effects disrupted the region for days, making the Blizzard of ’78 a lasting reminder that warnings deserve attention even when an earlier forecast was imperfect."
+    ],
+    "editorialNotes": [
+      "Corrected false claim that February storm was poorly forecast, incorrect track description, Boston snowfall and generalized wind figures. Removed unsupported injury/damage totals. Updated dependent questions 143/146/147/148/152."
+    ],
+    "references": [
+      "https://www.weather.gov/media/box/science/Blizzard_of_1978.pdf"
+    ]
+  },
+  {
+    "id": "barrons-3-passage-113",
+    "sourceForm": "barrons-3",
+    "questionRange": [
+      113,
+      122
+    ],
+    "title": "Animals and Humans",
+    "paragraphs": [
+      "The inner workings of animal minds may be more complex than we once assumed. Why is this topic controversial? As people, we tend to think of ourselves as exceptional, different from all other animals. Yet nature seems to be showing us that we are not the only animals with remarkable mental and emotional abilities.",
+      "Consider reports of octopuses solving puzzles, elephants showing behavior associated with grief, ravens remembering information, and dolphins splashing and playing. Researchers have studied dolphins’ playful signals and their responses to other dolphins. Such behavior gives us reasons to investigate further rather than dismiss animal experiences. Some scientists concede that animals can have emotional lives, while cautioning us against assuming that every behavior means exactly what it would mean in a human.",
+      "We can talk about our feelings, but spoken human language is not the only way to communicate. Does your dog wag its tail when you come home or bark to be let outside? Does it respond when you call its name? These signals do not prove that a dog thinks exactly as we do, but they challenge the idea that animals cannot communicate with us.",
+      "If we take animal experiences seriously, we may rethink how we relate to other species. We should welcome careful research into their communication and feelings. Recognizing both similarities and differences could deepen our understanding of animals and ourselves."
+    ],
+    "editorialNotes": [
+      "Adapted the source argument to distinguish evidence from assumptions about subjective feelings. Removed the unverified aquarium anecdote and the unsupported claim that emotion automatically makes an animal a moral agent. Preserved the argument, examples, vocabulary targets, and first-person plural perspective."
+    ],
+    "references": [
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC11519433/"
+    ]
+  },
+  {
+    "id": "barrons-3-passage-123",
+    "sourceForm": "barrons-3",
+    "questionRange": [
+      123,
+      132
+    ],
+    "title": "Selected Stanzas from The Raven — Edgar Allan Poe",
+    "paragraphs": [
+      "Presently my soul grew stronger; hesitating then no longer,\n“Sir,” said I, “or Madam, truly your forgiveness I implore;\nBut the fact is I was napping, and so gently you came rapping,\nAnd so faintly you came tapping, tapping at my chamber door,\nThat I scarce was sure I heard you”—here I opened wide the door;—\nDarkness there and nothing more.",
+      "[…] ",
+      "Back into the chamber turning, all my soul within me burning,\nSoon again I heard a tapping somewhat louder than before.\n“Surely,” said I, “surely that is something at my window lattice;\nLet me see, then, what thereat is, and this mystery explore—\nLet my heart be still a moment and this mystery explore;—\n’Tis the wind and nothing more!”",
+      "Open here I flung the shutter, when, with many a flirt and flutter,\nIn there stepped a stately Raven of the saintly days of yore;\nNot the least obeisance made he; not a minute stopped or stayed he;\nBut, with mien of lord or lady, perched above my chamber door—\nPerched upon a bust of Pallas just above my chamber door—\nPerched, and sat, and nothing more."
+    ],
+    "editorialNotes": [
+      "Public-domain poem excerpt transcribed from supplied pages; restored thereat and marked the omitted intervening stanza. Preserve verse line breaks."
+    ],
+    "references": []
+  },
+  {
+    "id": "barrons-3-passage-133",
+    "sourceForm": "barrons-3",
+    "questionRange": [
+      133,
+      142
+    ],
+    "title": "A Family at the Big E",
+    "paragraphs": [
+      "Every fall, the Atherton family looked forward to the Big E, the Eastern States Exposition in West Springfield, Massachusetts. The fair represents all six New England states: Connecticut, Maine, Massachusetts, New Hampshire, Rhode Island, and Vermont. To Betty and Michael Atherton, it was bigger than life. They had attended together since they were newlyweds, but their family memories reached much further back.",
+      "Michael remembered going as a child, when his admission cost only a dollar. His father, Tim, brought a cow to the dairy show, and his mother, Diane, entered a competition too. He could still picture his parents proudly carrying blue ribbons. His great-grandfather George had also attended in the exposition’s early years. The event traced its beginnings to 1916; in the family’s telling, George had been there for its debut.",
+      "Now Michael and Betty enjoyed sharing those memories with their own children. They sampled a lobster roll from Maine and maple candy from Vermont, then stopped to look at honey and other New England products. Each familiar building brought another story to mind.",
+      "At the end of the day, as the autumn air grew chilly, they pulled on their mittens and sat on a bench with a dish of poutine. Somewhere nearby, cows were mooing. Michael and Betty fondly remembered the visits of earlier years and imagined their children returning one day with families of their own."
+    ],
+    "editorialNotes": [
+      "Fictional family narrative adapted from the source. Corrected the exposition’s founding to 1916 and qualified the family debut story. Removed time-sensitive attendance/rank and worldwide exclusivity claims. Retained nostalgic tone, hyperbole, onomatopoeia, and family relationships."
+    ],
+    "references": [
+      "https://www.easternstatesexposition.com/p/about/donation-request",
+      "https://www.govinfo.gov/content/pkg/CREC-2016-09-21/pdf/CREC-2016-09-21-pt1-PgH5723-5.pdf"
+    ]
+  },
+  {
+    "id": "barrons-3-passage-143",
+    "sourceForm": "barrons-3",
+    "questionRange": [
+      143,
+      152
+    ],
+    "title": "Privateers: Pirates of War",
+    "paragraphs": [
+      "Privateering was a wartime practice in which governments authorized privately owned vessels to attack enemy shipping. A government commission set the terms under which a privateer could operate. Capturing enemy merchant vessels could weaken an opponent by hindering trade. Because privateers could profit from captured goods, some observers described the practice as legalized pirating.",
+      "Privateers and pirates both raided ships, but their authority differed. Pirates operated without a government commission. Privateers acted under government authorization and were supposed to follow its limits. Their motives could include both patriotism and profit. Privateering was used during the American Revolution and the War of 1812, among other conflicts.",
+      "The distinction did not prevent abuse. Some privateers ventured beyond their assigned duties and exceeded the limits of their commissions. Such conduct raised questions about whether government authorization was being used as a cover for improper raids.",
+      "The Declaration of Paris of 1856 abolished privateering for the states that became parties to it. It did not automatically bind every country; the United States did not formally adhere to the declaration. The agreement nevertheless marked an important effort to restrict this form of wartime raiding."
+    ],
+    "editorialNotes": [
+      "Corrected the source’s assertion of universal abolition: the treaty applied to its parties. Removed unsupported origin-of-piracy claim. Preserved definition, comparison, historical examples, and target vocabulary."
+    ],
+    "references": [
+      "https://ihl-databases.icrc.org/assets/treaties/105-IHL-1-EN.pdf",
+      "https://history.state.gov/historicaldocuments/frus1861/d4"
+    ]
+  }
+]

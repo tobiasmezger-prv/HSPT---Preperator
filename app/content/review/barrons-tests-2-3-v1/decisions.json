@@ -1,0 +1,508 @@
+{
+  "bankSha256": "b9e24ff2d0778fa7cbae4e9c6a33ef0590edf82edf56345cebc20b4ab9af067b",
+  "manifestSha256": "fc395cb5f16ce511a0f4630c0575c37f8d2d9b3610c7e625cef6c8717e9674ba",
+  "reviewer": "",
+  "date": "",
+  "items": [
+    {
+      "id": "barrons-2-017",
+      "decision": "pending",
+      "notes": ""
+    },
+    {
+      "id": "barrons-3-011",
+      "decision": "pending",
+      "notes": ""
+    },
+    {
+      "id": "barrons-2-023",
+      "decision": "pending",
+      "notes": ""
+    },
+    {
+      "id": "barrons-3-009",
+      "decision": "pending",
+      "notes": ""
+    },
+    {
+      "id": "barrons-2-003",
+      "decision": "pending",
+      "notes": ""
+    },
+    {
+      "id": "barrons-2-031",
+      "decision": "pending",
+      "notes": ""
+    },
+    {
+      "id": "barrons-3-020",
+      "decision": "pending",
+      "notes": ""
+    },
+    {
+      "id": "barrons-2-034",
+      "decision": "pending",
+      "notes": ""
+    },
+    {
+      "id": "barrons-3-025",
+      "decision": "pending",
+      "notes": ""
+    },
+    {
+      "id": "barrons-3-015",
+      "decision": "pending",
+      "notes": ""
+    },
+    {
+      "id": "barrons-3-048",
+      "decision": "pending",
+      "notes": ""
+    },
+    {
+      "id": "barrons-3-022",
+      "decision": "pending",
+      "notes": ""
+    },
+    {
+      "id": "barrons-3-051",
+      "decision": "pending",
+      "notes": ""
+    },
+    {
+      "id": "barrons-2-049",
+      "decision": "pending",
+      "notes": ""
+    },
+    {
+      "id": "barrons-3-007",
+      "decision": "pending",
+      "notes": ""
+    },
+    {
+      "id": "barrons-3-008",
+      "decision": "pending",
+      "notes": ""
+    },
+    {
+      "id": "barrons-2-052",
+      "decision": "pending",
+      "notes": ""
+    },
+    {
+      "id": "barrons-2-006",
+      "decision": "pending",
+      "notes": ""
+    },
+    {
+      "id": "barrons-2-013",
+      "decision": "pending",
+      "notes": ""
+    },
+    {
+      "id": "barrons-2-033",
+      "decision": "pending",
+      "notes": ""
+    },
+    {
+      "id": "barrons-2-103",
+      "decision": "pending",
+      "notes": ""
+    },
+    {
+      "id": "barrons-3-068",
+      "decision": "pending",
+      "notes": ""
+    },
+    {
+      "id": "barrons-3-097",
+      "decision": "pending",
+      "notes": ""
+    },
+    {
+      "id": "barrons-3-076",
+      "decision": "pending",
+      "notes": ""
+    },
+    {
+      "id": "barrons-2-075",
+      "decision": "pending",
+      "notes": ""
+    },
+    {
+      "id": "barrons-3-065",
+      "decision": "pending",
+      "notes": ""
+    },
+    {
+      "id": "barrons-3-078",
+      "decision": "pending",
+      "notes": ""
+    },
+    {
+      "id": "barrons-3-109",
+      "decision": "pending",
+      "notes": ""
+    },
+    {
+      "id": "barrons-3-090",
+      "decision": "pending",
+      "notes": ""
+    },
+    {
+      "id": "barrons-3-112",
+      "decision": "pending",
+      "notes": ""
+    },
+    {
+      "id": "barrons-2-112",
+      "decision": "pending",
+      "notes": ""
+    },
+    {
+      "id": "barrons-2-101",
+      "decision": "pending",
+      "notes": ""
+    },
+    {
+      "id": "barrons-2-098",
+      "decision": "pending",
+      "notes": ""
+    },
+    {
+      "id": "barrons-2-069",
+      "decision": "pending",
+      "notes": ""
+    },
+    {
+      "id": "barrons-2-064",
+      "decision": "pending",
+      "notes": ""
+    },
+    {
+      "id": "barrons-3-075",
+      "decision": "pending",
+      "notes": ""
+    },
+    {
+      "id": "barrons-3-108",
+      "decision": "pending",
+      "notes": ""
+    },
+    {
+      "id": "barrons-2-108",
+      "decision": "pending",
+      "notes": ""
+    },
+    {
+      "id": "barrons-2-061",
+      "decision": "pending",
+      "notes": ""
+    },
+    {
+      "id": "barrons-2-083",
+      "decision": "pending",
+      "notes": ""
+    },
+    {
+      "id": "barrons-2-160",
+      "decision": "pending",
+      "notes": ""
+    },
+    {
+      "id": "barrons-3-169",
+      "decision": "pending",
+      "notes": ""
+    },
+    {
+      "id": "barrons-2-139",
+      "decision": "pending",
+      "notes": ""
+    },
+    {
+      "id": "barrons-2-137",
+      "decision": "pending",
+      "notes": ""
+    },
+    {
+      "id": "barrons-3-114",
+      "decision": "pending",
+      "notes": ""
+    },
+    {
+      "id": "barrons-3-119",
+      "decision": "pending",
+      "notes": ""
+    },
+    {
+      "id": "barrons-3-134",
+      "decision": "pending",
+      "notes": ""
+    },
+    {
+      "id": "barrons-2-114",
+      "decision": "pending",
+      "notes": ""
+    },
+    {
+      "id": "barrons-3-124",
+      "decision": "pending",
+      "notes": ""
+    },
+    {
+      "id": "barrons-3-127",
+      "decision": "pending",
+      "notes": ""
+    },
+    {
+      "id": "barrons-3-149",
+      "decision": "pending",
+      "notes": ""
+    },
+    {
+      "id": "barrons-3-161",
+      "decision": "pending",
+      "notes": ""
+    },
+    {
+      "id": "barrons-2-146",
+      "decision": "pending",
+      "notes": ""
+    },
+    {
+      "id": "barrons-3-140",
+      "decision": "pending",
+      "notes": ""
+    },
+    {
+      "id": "barrons-3-145",
+      "decision": "pending",
+      "notes": ""
+    },
+    {
+      "id": "barrons-2-115",
+      "decision": "pending",
+      "notes": ""
+    },
+    {
+      "id": "barrons-2-152",
+      "decision": "pending",
+      "notes": ""
+    },
+    {
+      "id": "barrons-2-159",
+      "decision": "pending",
+      "notes": ""
+    },
+    {
+      "id": "barrons-2-116",
+      "decision": "pending",
+      "notes": ""
+    },
+    {
+      "id": "barrons-2-171",
+      "decision": "pending",
+      "notes": ""
+    },
+    {
+      "id": "barrons-2-205",
+      "decision": "pending",
+      "notes": ""
+    },
+    {
+      "id": "barrons-3-199",
+      "decision": "pending",
+      "notes": ""
+    },
+    {
+      "id": "barrons-3-230",
+      "decision": "pending",
+      "notes": ""
+    },
+    {
+      "id": "barrons-3-175",
+      "decision": "pending",
+      "notes": ""
+    },
+    {
+      "id": "barrons-3-207",
+      "decision": "pending",
+      "notes": ""
+    },
+    {
+      "id": "barrons-3-213",
+      "decision": "pending",
+      "notes": ""
+    },
+    {
+      "id": "barrons-3-221",
+      "decision": "pending",
+      "notes": ""
+    },
+    {
+      "id": "barrons-3-205",
+      "decision": "pending",
+      "notes": ""
+    },
+    {
+      "id": "barrons-2-220",
+      "decision": "pending",
+      "notes": ""
+    },
+    {
+      "id": "barrons-3-233",
+      "decision": "pending",
+      "notes": ""
+    },
+    {
+      "id": "barrons-2-236",
+      "decision": "pending",
+      "notes": ""
+    },
+    {
+      "id": "barrons-3-218",
+      "decision": "pending",
+      "notes": ""
+    },
+    {
+      "id": "barrons-3-228",
+      "decision": "pending",
+      "notes": ""
+    },
+    {
+      "id": "barrons-2-203",
+      "decision": "pending",
+      "notes": ""
+    },
+    {
+      "id": "barrons-2-225",
+      "decision": "pending",
+      "notes": ""
+    },
+    {
+      "id": "barrons-2-175",
+      "decision": "pending",
+      "notes": ""
+    },
+    {
+      "id": "barrons-2-208",
+      "decision": "pending",
+      "notes": ""
+    },
+    {
+      "id": "barrons-2-228",
+      "decision": "pending",
+      "notes": ""
+    },
+    {
+      "id": "barrons-2-229",
+      "decision": "pending",
+      "notes": ""
+    },
+    {
+      "id": "barrons-2-227",
+      "decision": "pending",
+      "notes": ""
+    },
+    {
+      "id": "barrons-2-292",
+      "decision": "pending",
+      "notes": ""
+    },
+    {
+      "id": "barrons-3-291",
+      "decision": "pending",
+      "notes": ""
+    },
+    {
+      "id": "barrons-2-294",
+      "decision": "pending",
+      "notes": ""
+    },
+    {
+      "id": "barrons-3-297",
+      "decision": "pending",
+      "notes": ""
+    },
+    {
+      "id": "barrons-2-239",
+      "decision": "pending",
+      "notes": ""
+    },
+    {
+      "id": "barrons-2-298",
+      "decision": "pending",
+      "notes": ""
+    },
+    {
+      "id": "barrons-2-282",
+      "decision": "pending",
+      "notes": ""
+    },
+    {
+      "id": "barrons-2-279",
+      "decision": "pending",
+      "notes": ""
+    },
+    {
+      "id": "barrons-2-269",
+      "decision": "pending",
+      "notes": ""
+    },
+    {
+      "id": "barrons-3-284",
+      "decision": "pending",
+      "notes": ""
+    },
+    {
+      "id": "barrons-2-291",
+      "decision": "pending",
+      "notes": ""
+    },
+    {
+      "id": "barrons-3-290",
+      "decision": "pending",
+      "notes": ""
+    },
+    {
+      "id": "barrons-2-246",
+      "decision": "pending",
+      "notes": ""
+    },
+    {
+      "id": "barrons-3-267",
+      "decision": "pending",
+      "notes": ""
+    },
+    {
+      "id": "barrons-3-285",
+      "decision": "pending",
+      "notes": ""
+    },
+    {
+      "id": "barrons-3-243",
+      "decision": "pending",
+      "notes": ""
+    },
+    {
+      "id": "barrons-3-283",
+      "decision": "pending",
+      "notes": ""
+    },
+    {
+      "id": "barrons-2-257",
+      "decision": "pending",
+      "notes": ""
+    },
+    {
+      "id": "barrons-3-252",
+      "decision": "pending",
+      "notes": ""
+    },
+    {
+      "id": "barrons-3-256",
+      "decision": "pending",
+      "notes": ""
+    }
+  ]
+}

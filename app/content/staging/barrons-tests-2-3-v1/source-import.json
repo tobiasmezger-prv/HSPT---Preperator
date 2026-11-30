@@ -1,0 +1,16 @@
+{
+  "policy": "barrons-tests-2-3-20-per-section-v1",
+  "inventorySha256": "8cb84a6ac0ef52b29a319fce5d88e2ebd72e0869e08fdd31d0c72fb5d0cb3995",
+  "distribution": {
+    "status": "permitted",
+    "basis": "Owner supplied these photographs and explicitly requested adding these two tests to the existing personal test bank on 2026-11-29. Records authorization for this app, not a third-party redistribution license."
+  },
+  "sources": [
+    {
+      "path": "output/imports/barrons-tests-2-3-2026-11-29/photo-manifest.json",
+      "sha256": "95e865d5e45543441c4c5f926288333037a61d5c57be5dc52d0239aa8a7d061c"
+    }
+  ],
+  "baselineRelease": "all-sections-v0003",
+  "sampleRule": "20 per section: 10 from each test; no self-calibration; approval pending"
+}

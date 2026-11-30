@@ -1,0 +1,86 @@
+[
+  {
+    "id": "barrons-2-094",
+    "otherId": "barrons-2-089",
+    "score": 0.69,
+    "stem": "Compare A = 0.63, B = 5/8, and C = 63%. Which statement is true?",
+    "otherStem": "Compare A = 1\u2078, B = 1 \u00d7 8, and C = 8\u00b9. Which statement is true?",
+    "choices": [
+      "A is less than B.",
+      "B is less than A and equal to C.",
+      "C is less than A or B.",
+      "A and C are greater than B."
+    ],
+    "otherChoices": [
+      "B is greater than C.",
+      "B is equal to C.",
+      "C is less than B and A.",
+      "A is greater than B."
+    ],
+    "passage": false,
+    "diagram": false
+  },
+  {
+    "id": "barrons-2-219",
+    "otherId": "gables-2-224",
+    "score": 0.75,
+    "stem": "Simplify 1 2/3 + 2 1/3 + 1/6.",
+    "otherStem": "Simplify: (5 2/3) \u00f7 (2 5/6).",
+    "choices": [
+      "4",
+      "4 1/6",
+      "5 1/6",
+      "11/6"
+    ],
+    "otherChoices": [
+      "2 1/2",
+      "1/2",
+      "2",
+      "1 1/3"
+    ],
+    "passage": false,
+    "diagram": false
+  },
+  {
+    "id": "barrons-3-064",
+    "otherId": "barrons-2-106",
+    "score": 0.82,
+    "stem": "Compare A = (8 \u00f7 2) \u00d7 4, B = 2 \u00d7 (8 \u00f7 4), and C = (4 \u00f7 2) \u00d7 8. Which statement is true?",
+    "otherStem": "Compare A = 5\u00b2 \u2212 8, B = 3\u00b3 \u2212 4, and C = 2 \u00d7 4\u00b2. Which statement is true?",
+    "choices": [
+      "A > B > C",
+      "A > B = C",
+      "A = C > B",
+      "A = B > C"
+    ],
+    "otherChoices": [
+      "C > A > B",
+      "A > B > C",
+      "A > B = C",
+      "C > B > A"
+    ],
+    "passage": false,
+    "diagram": false
+  },
+  {
+    "id": "barrons-3-101",
+    "otherId": "gables-2-102",
+    "score": 0.73,
+    "stem": "Examine the bar graph. Which statement is true?",
+    "otherStem": "Examine the bar graph and choose the best answer.",
+    "choices": [
+      "A + B = C",
+      "C \u2212 B = D",
+      "B + D = C",
+      "C \u2212 D = A"
+    ],
+    "otherChoices": [
+      "B + C \u2212 A = D",
+      "C \u2212 A \u2212 B = D",
+      "C + D = A + B",
+      "D \u2212 B = A + C"
+    ],
+    "passage": false,
+    "diagram": true
+  }
+]

@@ -1,0 +1,17 @@
+{
+  "sourcePositions": 596,
+  "candidateAdditions": 585,
+  "duplicates": 11,
+  "unresolved": 0,
+  "sectionAdditions": {
+    "verbal": 118,
+    "quantitative": 104,
+    "reading": 116,
+    "mathematics": 127,
+    "language": 120
+  },
+  "oldCount": 1691,
+  "proposedCount": 2276,
+  "approval": "pending",
+  "published": false
+}

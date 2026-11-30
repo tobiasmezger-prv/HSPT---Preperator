@@ -1,0 +1,508 @@
+{
+  "policy": "barrons-tests-2-3-20-per-section-v1",
+  "bankSha256": "5d354ed0ea034ad329d56a0ff31d2ea8cb996d89a71a9f141bf3f25f96894aa6",
+  "checksSha256": "d08e3576cb2254c6d2887074b128f53a925414f3c5442dea7b499edb597f5b58",
+  "policySha256": "8babfa0f729d530241b9e9a102ff6b01a738b67a228c1447a6c87a301e71e8a6",
+  "sample": [
+    {
+      "id": "barrons-2-046",
+      "section": "verbal",
+      "sourceForm": "barrons-2"
+    },
+    {
+      "id": "barrons-3-001",
+      "section": "verbal",
+      "sourceForm": "barrons-3"
+    },
+    {
+      "id": "barrons-2-006",
+      "section": "verbal",
+      "sourceForm": "barrons-2"
+    },
+    {
+      "id": "barrons-3-040",
+      "section": "verbal",
+      "sourceForm": "barrons-3"
+    },
+    {
+      "id": "barrons-3-030",
+      "section": "verbal",
+      "sourceForm": "barrons-3"
+    },
+    {
+      "id": "barrons-3-025",
+      "section": "verbal",
+      "sourceForm": "barrons-3"
+    },
+    {
+      "id": "barrons-3-020",
+      "section": "verbal",
+      "sourceForm": "barrons-3"
+    },
+    {
+      "id": "barrons-3-015",
+      "section": "verbal",
+      "sourceForm": "barrons-3"
+    },
+    {
+      "id": "barrons-2-031",
+      "section": "verbal",
+      "sourceForm": "barrons-2"
+    },
+    {
+      "id": "barrons-2-034",
+      "section": "verbal",
+      "sourceForm": "barrons-2"
+    },
+    {
+      "id": "barrons-3-024",
+      "section": "verbal",
+      "sourceForm": "barrons-3"
+    },
+    {
+      "id": "barrons-2-004",
+      "section": "verbal",
+      "sourceForm": "barrons-2"
+    },
+    {
+      "id": "barrons-3-049",
+      "section": "verbal",
+      "sourceForm": "barrons-3"
+    },
+    {
+      "id": "barrons-2-039",
+      "section": "verbal",
+      "sourceForm": "barrons-2"
+    },
+    {
+      "id": "barrons-2-032",
+      "section": "verbal",
+      "sourceForm": "barrons-2"
+    },
+    {
+      "id": "barrons-2-027",
+      "section": "verbal",
+      "sourceForm": "barrons-2"
+    },
+    {
+      "id": "barrons-3-036",
+      "section": "verbal",
+      "sourceForm": "barrons-3"
+    },
+    {
+      "id": "barrons-2-012",
+      "section": "verbal",
+      "sourceForm": "barrons-2"
+    },
+    {
+      "id": "barrons-3-029",
+      "section": "verbal",
+      "sourceForm": "barrons-3"
+    },
+    {
+      "id": "barrons-2-028",
+      "section": "verbal",
+      "sourceForm": "barrons-2"
+    },
+    {
+      "id": "barrons-2-068",
+      "section": "quantitative",
+      "sourceForm": "barrons-2"
+    },
+    {
+      "id": "barrons-3-064",
+      "section": "quantitative",
+      "sourceForm": "barrons-3"
+    },
+    {
+      "id": "barrons-3-109",
+      "section": "quantitative",
+      "sourceForm": "barrons-3"
+    },
+    {
+      "id": "barrons-3-088",
+      "section": "quantitative",
+      "sourceForm": "barrons-3"
+    },
+    {
+      "id": "barrons-2-097",
+      "section": "quantitative",
+      "sourceForm": "barrons-2"
+    },
+    {
+      "id": "barrons-3-084",
+      "section": "quantitative",
+      "sourceForm": "barrons-3"
+    },
+    {
+      "id": "barrons-3-095",
+      "section": "quantitative",
+      "sourceForm": "barrons-3"
+    },
+    {
+      "id": "barrons-2-083",
+      "section": "quantitative",
+      "sourceForm": "barrons-2"
+    },
+    {
+      "id": "barrons-3-067",
+      "section": "quantitative",
+      "sourceForm": "barrons-3"
+    },
+    {
+      "id": "barrons-3-107",
+      "section": "quantitative",
+      "sourceForm": "barrons-3"
+    },
+    {
+      "id": "barrons-2-108",
+      "section": "quantitative",
+      "sourceForm": "barrons-2"
+    },
+    {
+      "id": "barrons-3-101",
+      "section": "quantitative",
+      "sourceForm": "barrons-3"
+    },
+    {
+      "id": "barrons-2-098",
+      "section": "quantitative",
+      "sourceForm": "barrons-2"
+    },
+    {
+      "id": "barrons-2-069",
+      "section": "quantitative",
+      "sourceForm": "barrons-2"
+    },
+    {
+      "id": "barrons-3-087",
+      "section": "quantitative",
+      "sourceForm": "barrons-3"
+    },
+    {
+      "id": "barrons-2-101",
+      "section": "quantitative",
+      "sourceForm": "barrons-2"
+    },
+    {
+      "id": "barrons-2-112",
+      "section": "quantitative",
+      "sourceForm": "barrons-2"
+    },
+    {
+      "id": "barrons-3-098",
+      "section": "quantitative",
+      "sourceForm": "barrons-3"
+    },
+    {
+      "id": "barrons-2-064",
+      "section": "quantitative",
+      "sourceForm": "barrons-2"
+    },
+    {
+      "id": "barrons-2-061",
+      "section": "quantitative",
+      "sourceForm": "barrons-2"
+    },
+    {
+      "id": "barrons-2-170",
+      "section": "reading",
+      "sourceForm": "barrons-2"
+    },
+    {
+      "id": "barrons-3-123",
+      "section": "reading",
+      "sourceForm": "barrons-3"
+    },
+    {
+      "id": "barrons-2-131",
+      "section": "reading",
+      "sourceForm": "barrons-2"
+    },
+    {
+      "id": "barrons-2-143",
+      "section": "reading",
+      "sourceForm": "barrons-2"
+    },
+    {
+      "id": "barrons-3-114",
+      "section": "reading",
+      "sourceForm": "barrons-3"
+    },
+    {
+      "id": "barrons-2-126",
+      "section": "reading",
+      "sourceForm": "barrons-2"
+    },
+    {
+      "id": "barrons-3-117",
+      "section": "reading",
+      "sourceForm": "barrons-3"
+    },
+    {
+      "id": "barrons-3-148",
+      "section": "reading",
+      "sourceForm": "barrons-3"
+    },
+    {
+      "id": "barrons-3-133",
+      "section": "reading",
+      "sourceForm": "barrons-3"
+    },
+    {
+      "id": "barrons-3-116",
+      "section": "reading",
+      "sourceForm": "barrons-3"
+    },
+    {
+      "id": "barrons-2-114",
+      "section": "reading",
+      "sourceForm": "barrons-2"
+    },
+    {
+      "id": "barrons-2-133",
+      "section": "reading",
+      "sourceForm": "barrons-2"
+    },
+    {
+      "id": "barrons-3-169",
+      "section": "reading",
+      "sourceForm": "barrons-3"
+    },
+    {
+      "id": "barrons-3-174",
+      "section": "reading",
+      "sourceForm": "barrons-3"
+    },
+    {
+      "id": "barrons-2-146",
+      "section": "reading",
+      "sourceForm": "barrons-2"
+    },
+    {
+      "id": "barrons-3-139",
+      "section": "reading",
+      "sourceForm": "barrons-3"
+    },
+    {
+      "id": "barrons-2-115",
+      "section": "reading",
+      "sourceForm": "barrons-2"
+    },
+    {
+      "id": "barrons-3-152",
+      "section": "reading",
+      "sourceForm": "barrons-3"
+    },
+    {
+      "id": "barrons-2-137",
+      "section": "reading",
+      "sourceForm": "barrons-2"
+    },
+    {
+      "id": "barrons-2-152",
+      "section": "reading",
+      "sourceForm": "barrons-2"
+    },
+    {
+      "id": "barrons-2-233",
+      "section": "mathematics",
+      "sourceForm": "barrons-2"
+    },
+    {
+      "id": "barrons-3-222",
+      "section": "mathematics",
+      "sourceForm": "barrons-3"
+    },
+    {
+      "id": "barrons-3-196",
+      "section": "mathematics",
+      "sourceForm": "barrons-3"
+    },
+    {
+      "id": "barrons-3-204",
+      "section": "mathematics",
+      "sourceForm": "barrons-3"
+    },
+    {
+      "id": "barrons-3-237",
+      "section": "mathematics",
+      "sourceForm": "barrons-3"
+    },
+    {
+      "id": "barrons-2-183",
+      "section": "mathematics",
+      "sourceForm": "barrons-2"
+    },
+    {
+      "id": "barrons-3-203",
+      "section": "mathematics",
+      "sourceForm": "barrons-3"
+    },
+    {
+      "id": "barrons-2-217",
+      "section": "mathematics",
+      "sourceForm": "barrons-2"
+    },
+    {
+      "id": "barrons-3-206",
+      "section": "mathematics",
+      "sourceForm": "barrons-3"
+    },
+    {
+      "id": "barrons-2-203",
+      "section": "mathematics",
+      "sourceForm": "barrons-2"
+    },
+    {
+      "id": "barrons-3-225",
+      "section": "mathematics",
+      "sourceForm": "barrons-3"
+    },
+    {
+      "id": "barrons-2-197",
+      "section": "mathematics",
+      "sourceForm": "barrons-2"
+    },
+    {
+      "id": "barrons-3-198",
+      "section": "mathematics",
+      "sourceForm": "barrons-3"
+    },
+    {
+      "id": "barrons-2-228",
+      "section": "mathematics",
+      "sourceForm": "barrons-2"
+    },
+    {
+      "id": "barrons-2-188",
+      "section": "mathematics",
+      "sourceForm": "barrons-2"
+    },
+    {
+      "id": "barrons-3-231",
+      "section": "mathematics",
+      "sourceForm": "barrons-3"
+    },
+    {
+      "id": "barrons-3-228",
+      "section": "mathematics",
+      "sourceForm": "barrons-3"
+    },
+    {
+      "id": "barrons-2-236",
+      "section": "mathematics",
+      "sourceForm": "barrons-2"
+    },
+    {
+      "id": "barrons-2-194",
+      "section": "mathematics",
+      "sourceForm": "barrons-2"
+    },
+    {
+      "id": "barrons-2-205",
+      "section": "mathematics",
+      "sourceForm": "barrons-2"
+    },
+    {
+      "id": "barrons-2-267",
+      "section": "language",
+      "sourceForm": "barrons-2"
+    },
+    {
+      "id": "barrons-3-294",
+      "section": "language",
+      "sourceForm": "barrons-3"
+    },
+    {
+      "id": "barrons-3-295",
+      "section": "language",
+      "sourceForm": "barrons-3"
+    },
+    {
+      "id": "barrons-2-283",
+      "section": "language",
+      "sourceForm": "barrons-2"
+    },
+    {
+      "id": "barrons-2-285",
+      "section": "language",
+      "sourceForm": "barrons-2"
+    },
+    {
+      "id": "barrons-3-279",
+      "section": "language",
+      "sourceForm": "barrons-3"
+    },
+    {
+      "id": "barrons-2-297",
+      "section": "language",
+      "sourceForm": "barrons-2"
+    },
+    {
+      "id": "barrons-2-279",
+      "section": "language",
+      "sourceForm": "barrons-2"
+    },
+    {
+      "id": "barrons-2-269",
+      "section": "language",
+      "sourceForm": "barrons-2"
+    },
+    {
+      "id": "barrons-3-284",
+      "section": "language",
+      "sourceForm": "barrons-3"
+    },
+    {
+      "id": "barrons-2-291",
+      "section": "language",
+      "sourceForm": "barrons-2"
+    },
+    {
+      "id": "barrons-2-284",
+      "section": "language",
+      "sourceForm": "barrons-2"
+    },
+    {
+      "id": "barrons-3-267",
+      "section": "language",
+      "sourceForm": "barrons-3"
+    },
+    {
+      "id": "barrons-3-252",
+      "section": "language",
+      "sourceForm": "barrons-3"
+    },
+    {
+      "id": "barrons-3-291",
+      "section": "language",
+      "sourceForm": "barrons-3"
+    },
+    {
+      "id": "barrons-2-246",
+      "section": "language",
+      "sourceForm": "barrons-2"
+    },
+    {
+      "id": "barrons-3-285",
+      "section": "language",
+      "sourceForm": "barrons-3"
+    },
+    {
+      "id": "barrons-3-243",
+      "section": "language",
+      "sourceForm": "barrons-3"
+    },
+    {
+      "id": "barrons-3-289",
+      "section": "language",
+      "sourceForm": "barrons-3"
+    },
+    {
+      "id": "barrons-2-257",
+      "section": "language",
+      "sourceForm": "barrons-2"
+    }
+  ]
+}

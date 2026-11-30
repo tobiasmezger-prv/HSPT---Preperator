@@ -1,0 +1,352 @@
+[
+  {
+    "uploadOrder": 1,
+    "sourcePath": "/Users/tobiasmezger/Pictures/Photos Library.photoslibrary/originals/7/7D29E45F-A20B-4C9B-BDD6-AF62E92C577D.heic",
+    "workingImage": "output/imports/barrons-tests-2-3-2026-11-29/images/01.jpg",
+    "exists": true,
+    "sha256": "3495355ee3f9b640336ef7c29c7b1a1e077d4897c426bbfaa63388c13f521d03"
+  },
+  {
+    "uploadOrder": 2,
+    "sourcePath": "/Users/tobiasmezger/Pictures/Photos Library.photoslibrary/originals/4/45F503A6-BCAD-42E2-BFBC-DE1756273F69.heic",
+    "workingImage": "output/imports/barrons-tests-2-3-2026-11-29/images/02.jpg",
+    "exists": true,
+    "sha256": "c6949e6d320c9bd4982fe742f3a42b9b863780b20f8b477887e54d52bfe56164"
+  },
+  {
+    "uploadOrder": 3,
+    "sourcePath": "/Users/tobiasmezger/Pictures/Photos Library.photoslibrary/originals/9/9F956AD7-9F36-4C92-A23E-17240D28B7BE.heic",
+    "workingImage": "output/imports/barrons-tests-2-3-2026-11-29/images/03.jpg",
+    "exists": true,
+    "sha256": "fe7c6c1d301223a61bf98984d386de9bbc1bf2476551c9a2c026eb46e8db8594"
+  },
+  {
+    "uploadOrder": 4,
+    "sourcePath": "/Users/tobiasmezger/Pictures/Photos Library.photoslibrary/originals/B/B85A007F-B4CE-4819-9D8D-D653CE408B9D.heic",
+    "workingImage": "output/imports/barrons-tests-2-3-2026-11-29/images/04.jpg",
+    "exists": true,
+    "sha256": "97de3b05a76e6460cba19deee0bbcee7f5012719d347cf750bbf885635c19075"
+  },
+  {
+    "uploadOrder": 5,
+    "sourcePath": "/Users/tobiasmezger/Pictures/Photos Library.photoslibrary/originals/4/4241EC20-80F0-4CB2-A194-CC245B7C8054.heic",
+    "workingImage": "output/imports/barrons-tests-2-3-2026-11-29/images/05.jpg",
+    "exists": true,
+    "sha256": "2546444e9d23f0332cb9298b5c1b37f77442d95048d65d01c6708e38199f5b9d"
+  },
+  {
+    "uploadOrder": 6,
+    "sourcePath": "/Users/tobiasmezger/Pictures/Photos Library.photoslibrary/originals/7/751759F3-0D04-4462-B38D-483A0221D59D.heic",
+    "workingImage": "output/imports/barrons-tests-2-3-2026-11-29/images/06.jpg",
+    "exists": true,
+    "sha256": "4ed49b34b885a7ed4d919370e8544cc94e5ae8cfd2710f5aa86efa67ab32a394"
+  },
+  {
+    "uploadOrder": 7,
+    "sourcePath": "/Users/tobiasmezger/Pictures/Photos Library.photoslibrary/originals/9/9E4638D5-1822-404F-88C6-2B81AED272A6.heic",
+    "workingImage": "output/imports/barrons-tests-2-3-2026-11-29/images/07.jpg",
+    "exists": true,
+    "sha256": "b81fc3678671eabbfdcad37a4545017dd5c938221de4ccfc9234ffbaf0e8b20c"
+  },
+  {
+    "uploadOrder": 8,
+    "sourcePath": "/Users/tobiasmezger/Pictures/Photos Library.photoslibrary/originals/3/3466F71B-01AC-4058-8E2D-C2932548D24D.heic",
+    "workingImage": "output/imports/barrons-tests-2-3-2026-11-29/images/08.jpg",
+    "exists": true,
+    "sha256": "492cb982f68650449110e21ff4247b77b31e878d8f0d35c08d254423ebc4ba74"
+  },
+  {
+    "uploadOrder": 9,
+    "sourcePath": "/Users/tobiasmezger/Pictures/Photos Library.photoslibrary/originals/9/9557A3E7-532C-47B8-B700-3812571A850A.heic",
+    "workingImage": "output/imports/barrons-tests-2-3-2026-11-29/images/09.jpg",
+    "exists": true,
+    "sha256": "f292df002d0376889a801de934a831a8c7229fc7353e9a84978130d4181bf239"
+  },
+  {
+    "uploadOrder": 10,
+    "sourcePath": "/Users/tobiasmezger/Pictures/Photos Library.photoslibrary/originals/8/8657B355-5940-4BE4-9F11-236589AC705F.heic",
+    "workingImage": "output/imports/barrons-tests-2-3-2026-11-29/images/10.jpg",
+    "exists": true,
+    "sha256": "1c98477af7c6e3b4b288167edf0c78e17be31cde75eac1cef18c1b8a8fb55825"
+  },
+  {
+    "uploadOrder": 11,
+    "sourcePath": "/Users/tobiasmezger/Pictures/Photos Library.photoslibrary/originals/7/7704DC89-8CD6-437D-9406-C6D827B8A82A.heic",
+    "workingImage": "output/imports/barrons-tests-2-3-2026-11-29/images/11.jpg",
+    "exists": true,
+    "sha256": "f40a580bed46e7850c72e56c43892cd1019008040289a6deb2b51373135dcbbb"
+  },
+  {
+    "uploadOrder": 12,
+    "sourcePath": "/Users/tobiasmezger/Pictures/Photos Library.photoslibrary/originals/7/70079EC6-AF9A-487D-B914-14E83C1780C5.heic",
+    "workingImage": "output/imports/barrons-tests-2-3-2026-11-29/images/12.jpg",
+    "exists": true,
+    "sha256": "0fb5c2a993f80fc1cbc406bc2e9cdff4f9e47d5036f561f26ef56abf6b72a622"
+  },
+  {
+    "uploadOrder": 13,
+    "sourcePath": "/Users/tobiasmezger/Pictures/Photos Library.photoslibrary/originals/9/93FAA9E0-ECB2-4800-8F04-A9CEB6834CF2.heic",
+    "workingImage": "output/imports/barrons-tests-2-3-2026-11-29/images/13.jpg",
+    "exists": true,
+    "sha256": "23352080a5f0fa6d414107a0ab415e3a559fb06b1f0a904e0ae4d4013b9a2e70"
+  },
+  {
+    "uploadOrder": 14,
+    "sourcePath": "/Users/tobiasmezger/Pictures/Photos Library.photoslibrary/originals/0/0CD360E5-FF51-44D7-B1D4-2C473C290AC1.heic",
+    "workingImage": "output/imports/barrons-tests-2-3-2026-11-29/images/14.jpg",
+    "exists": true,
+    "sha256": "6cfa0ed87ab1336b038ff5d762dbb270c8fb36fe2550be7882785ecec47a6e79"
+  },
+  {
+    "uploadOrder": 15,
+    "sourcePath": "/Users/tobiasmezger/Pictures/Photos Library.photoslibrary/originals/C/C9C12695-93F6-4778-B6B0-7A493AEB3881.heic",
+    "workingImage": "output/imports/barrons-tests-2-3-2026-11-29/images/15.jpg",
+    "exists": true,
+    "sha256": "96645d093ef7de1c6f6ba92cd57e0d257f9c99ae000be681b913e087e260b910"
+  },
+  {
+    "uploadOrder": 16,
+    "sourcePath": "/Users/tobiasmezger/Pictures/Photos Library.photoslibrary/originals/2/2D29BDB8-4E3F-4591-BFB3-818525176995.heic",
+    "workingImage": "output/imports/barrons-tests-2-3-2026-11-29/images/16.jpg",
+    "exists": true,
+    "sha256": "cbcac31cac9129d63fa877b4fac45178ccfdffa10b94bb880e7b402a9eeedda3"
+  },
+  {
+    "uploadOrder": 17,
+    "sourcePath": "/Users/tobiasmezger/Pictures/Photos Library.photoslibrary/originals/C/CE4ACA80-E0B7-43FB-9AAC-1FBCA2A641FE.heic",
+    "workingImage": "output/imports/barrons-tests-2-3-2026-11-29/images/17.jpg",
+    "exists": true,
+    "sha256": "42aa310c017cc3a142db84f07ac769352031c5054b72c4450f46f444bd2e1df5"
+  },
+  {
+    "uploadOrder": 18,
+    "sourcePath": "/Users/tobiasmezger/Pictures/Photos Library.photoslibrary/originals/0/019A8BDF-1DEC-48FE-B440-46F416E942BB.heic",
+    "workingImage": "output/imports/barrons-tests-2-3-2026-11-29/images/18.jpg",
+    "exists": true,
+    "sha256": "ee8e65868a6b2881cd5f8bc13d6cfd3355d104d1359ed014b4932178c2bfca6c"
+  },
+  {
+    "uploadOrder": 19,
+    "sourcePath": "/Users/tobiasmezger/Pictures/Photos Library.photoslibrary/originals/4/46DFD6EF-1842-4F9A-B27F-355E1AA581F9.heic",
+    "workingImage": "output/imports/barrons-tests-2-3-2026-11-29/images/19.jpg",
+    "exists": true,
+    "sha256": "8e7a4b4e364875562b5ee78a4ba0acb71d4fcdfc34d6b1888f81b64252abd259"
+  },
+  {
+    "uploadOrder": 20,
+    "sourcePath": "/Users/tobiasmezger/Pictures/Photos Library.photoslibrary/originals/5/5969EBEF-71E9-499A-B5B4-3E0508FD8B29.heic",
+    "workingImage": "output/imports/barrons-tests-2-3-2026-11-29/images/20.jpg",
+    "exists": true,
+    "sha256": "2adf3c1870d830161eb703995c35e4a6cb7afab007b706a602a429001739c578"
+  },
+  {
+    "uploadOrder": 21,
+    "sourcePath": "/Users/tobiasmezger/Pictures/Photos Library.photoslibrary/originals/6/614D563D-19A9-45AF-AFD1-93E64727077D.heic",
+    "workingImage": "output/imports/barrons-tests-2-3-2026-11-29/images/21.jpg",
+    "exists": true,
+    "sha256": "ccd65a1accf6451083ee6540fe6bec06c4dee071c1a0bdb78ff3da31d7e4bbdf"
+  },
+  {
+    "uploadOrder": 22,
+    "sourcePath": "/Users/tobiasmezger/Pictures/Photos Library.photoslibrary/originals/5/5816A142-9674-4A36-B81F-42B7B84B5E25.heic",
+    "workingImage": "output/imports/barrons-tests-2-3-2026-11-29/images/22.jpg",
+    "exists": true,
+    "sha256": "30bb2ba9f5f5ea6baf5e7a50462f373e05c9918fe4cb794b72b4a529f0a9d027"
+  },
+  {
+    "uploadOrder": 23,
+    "sourcePath": "/Users/tobiasmezger/Pictures/Photos Library.photoslibrary/originals/5/58565A40-37BC-4401-A776-ECF56A1F4F6C.heic",
+    "workingImage": "output/imports/barrons-tests-2-3-2026-11-29/images/23.jpg",
+    "exists": true,
+    "sha256": "e05ba2581f314019cd8e16c438838872ea004f0d55758ab6e123bba3bf872ac0"
+  },
+  {
+    "uploadOrder": 24,
+    "sourcePath": "/Users/tobiasmezger/Pictures/Photos Library.photoslibrary/originals/E/E6304112-FF4F-41BF-ABB2-A1EDE8916B23.heic",
+    "workingImage": "output/imports/barrons-tests-2-3-2026-11-29/images/24.jpg",
+    "exists": true,
+    "sha256": "563ca2659ab68587aa3776e5c608ec9583af76f04b4afa12ae7e3526610b03f4"
+  },
+  {
+    "uploadOrder": 25,
+    "sourcePath": "/Users/tobiasmezger/Pictures/Photos Library.photoslibrary/originals/2/20017675-8240-4ED8-8315-B4EFAFA05ECD.heic",
+    "workingImage": "output/imports/barrons-tests-2-3-2026-11-29/images/25.jpg",
+    "exists": true,
+    "sha256": "01d424b0959c05197fb2ad2babdf6095a25f5e455acf109f03e6e3530e864fb8"
+  },
+  {
+    "uploadOrder": 26,
+    "sourcePath": "/Users/tobiasmezger/Pictures/Photos Library.photoslibrary/originals/1/1B99DDEF-8C32-4D00-A693-26DE17BA2668.heic",
+    "workingImage": "output/imports/barrons-tests-2-3-2026-11-29/images/26.jpg",
+    "exists": true,
+    "sha256": "bf6e5785e4516830eca3c520c8d8d161827a265b818e8a46280ed8f0fb4dfddf"
+  },
+  {
+    "uploadOrder": 27,
+    "sourcePath": "/Users/tobiasmezger/Pictures/Photos Library.photoslibrary/originals/2/2229243A-5206-4E7D-8847-8A222A38D4BA.heic",
+    "workingImage": "output/imports/barrons-tests-2-3-2026-11-29/images/27.jpg",
+    "exists": true,
+    "sha256": "6531ba028b8d6ff3734f61488aa41e62828e5d58215e974fe363dfaf58367717"
+  },
+  {
+    "uploadOrder": 28,
+    "sourcePath": "/Users/tobiasmezger/Pictures/Photos Library.photoslibrary/originals/C/C10B92E0-6F93-4F25-8884-ED05283662D6.heic",
+    "workingImage": "output/imports/barrons-tests-2-3-2026-11-29/images/28.jpg",
+    "exists": true,
+    "sha256": "6538304eeacb02020d5bb5d4acbe9081efb02ce0cb59ce0d37943e107b5b2e45"
+  },
+  {
+    "uploadOrder": 29,
+    "sourcePath": "/Users/tobiasmezger/Pictures/Photos Library.photoslibrary/originals/9/90D2F108-1DF0-4BBC-9D7F-7CE24FB3D08E.heic",
+    "workingImage": "output/imports/barrons-tests-2-3-2026-11-29/images/29.jpg",
+    "exists": true,
+    "sha256": "a803a0ebf9b56664d9eb7bb3b4eabd199e7bf892d2a829a05a63e9a17789cdb2"
+  },
+  {
+    "uploadOrder": 30,
+    "sourcePath": "/Users/tobiasmezger/Pictures/Photos Library.photoslibrary/originals/5/5A88335E-4E8C-4B66-993A-9AED40685104.heic",
+    "workingImage": "output/imports/barrons-tests-2-3-2026-11-29/images/30.jpg",
+    "exists": true,
+    "sha256": "9a4ec9d040a53a41af17dc8147c8350b2b0283c349a23dad9e2789fc8729f11a"
+  },
+  {
+    "uploadOrder": 31,
+    "sourcePath": "/Users/tobiasmezger/Pictures/Photos Library.photoslibrary/originals/8/8E754E36-B169-4E42-A0DA-78C06EBAC38E.heic",
+    "workingImage": "output/imports/barrons-tests-2-3-2026-11-29/images/31.jpg",
+    "exists": true,
+    "sha256": "6b2a2462d4df3d75c5c6278b7f47590d454662c151a206bf4b1112ed2d4d3d7c"
+  },
+  {
+    "uploadOrder": 32,
+    "sourcePath": "/Users/tobiasmezger/Pictures/Photos Library.photoslibrary/originals/A/AD4321F6-07BC-4E67-98DA-FAD201509BEA.heic",
+    "workingImage": "output/imports/barrons-tests-2-3-2026-11-29/images/32.jpg",
+    "exists": true,
+    "sha256": "4ea4a42d5b307c0aefaf0c46e7065cd8c0453a875c840bfb822f908868d4c715"
+  },
+  {
+    "uploadOrder": 33,
+    "sourcePath": "/Users/tobiasmezger/Pictures/Photos Library.photoslibrary/originals/B/BED3C8BA-F178-4240-A8AB-772EBFA50626.heic",
+    "workingImage": "output/imports/barrons-tests-2-3-2026-11-29/images/33.jpg",
+    "exists": true,
+    "sha256": "c3c018a157e8f0c788eb3099caabcd1570108bba20b711ec130049c47b774dad"
+  },
+  {
+    "uploadOrder": 34,
+    "sourcePath": "/Users/tobiasmezger/Pictures/Photos Library.photoslibrary/originals/2/2F11B2CB-D9C5-4D61-BBB3-FCBD4527A303.heic",
+    "workingImage": "output/imports/barrons-tests-2-3-2026-11-29/images/34.jpg",
+    "exists": true,
+    "sha256": "ccee8e82aca7a04f62ae0fbf9ce8b2eb92539057e4c4ace62fd94a10f3d13ab9"
+  },
+  {
+    "uploadOrder": 35,
+    "sourcePath": "/Users/tobiasmezger/Pictures/Photos Library.photoslibrary/originals/3/3C7C744E-6312-4E46-BC64-EF58F4AA08E7.heic",
+    "workingImage": "output/imports/barrons-tests-2-3-2026-11-29/images/35.jpg",
+    "exists": true,
+    "sha256": "330f3ccbd8106a46e1be5c2df55a1f84bef699f0473cb4cbd18f423f9a60f9fe"
+  },
+  {
+    "uploadOrder": 36,
+    "sourcePath": "/Users/tobiasmezger/Pictures/Photos Library.photoslibrary/originals/5/5D992304-A696-418F-9648-BA17719ED790.heic",
+    "workingImage": "output/imports/barrons-tests-2-3-2026-11-29/images/36.jpg",
+    "exists": true,
+    "sha256": "d6720ee64925e13bea75765a73d8b1f969651955e61cc6207aa76192d8702c5f"
+  },
+  {
+    "uploadOrder": 37,
+    "sourcePath": "/Users/tobiasmezger/Pictures/Photos Library.photoslibrary/originals/E/E5341BFF-EAC9-4847-875C-347A2DE1156A.heic",
+    "workingImage": "output/imports/barrons-tests-2-3-2026-11-29/images/37.jpg",
+    "exists": true,
+    "sha256": "c7ae025ca8c144a4ede343e3f91f859abd1af1519384ca8d3d96ea32018cf761"
+  },
+  {
+    "uploadOrder": 38,
+    "sourcePath": "/Users/tobiasmezger/Pictures/Photos Library.photoslibrary/originals/3/30EE268B-FF58-4576-AE3B-43893C96503F.heic",
+    "workingImage": "output/imports/barrons-tests-2-3-2026-11-29/images/38.jpg",
+    "exists": true,
+    "sha256": "cde268995926a9412cff24136d1498c44cf46067093a76536564aa38ddb9daab"
+  },
+  {
+    "uploadOrder": 39,
+    "sourcePath": "/Users/tobiasmezger/Pictures/Photos Library.photoslibrary/originals/1/18E9CA19-7585-4E47-AD35-4FC0FCFC3622.heic",
+    "workingImage": "output/imports/barrons-tests-2-3-2026-11-29/images/39.jpg",
+    "exists": true,
+    "sha256": "c86eed2a9583c3f09aab7a56f9e5a1d14fa01c873354e6205a64332e29fe8ad5"
+  },
+  {
+    "uploadOrder": 40,
+    "sourcePath": "/Users/tobiasmezger/Pictures/Photos Library.photoslibrary/originals/8/86B0C090-B54E-4A59-9A29-D12333A2D153.heic",
+    "workingImage": "output/imports/barrons-tests-2-3-2026-11-29/images/40.jpg",
+    "exists": true,
+    "sha256": "30c851fc2437c9088ce20feb1b3d66a96fecd0eaa39c197bcec729815a2d2880"
+  },
+  {
+    "uploadOrder": 41,
+    "sourcePath": "/Users/tobiasmezger/Pictures/Photos Library.photoslibrary/originals/3/38C9739E-A7A3-4C84-8061-A3D03B191346.heic",
+    "workingImage": "output/imports/barrons-tests-2-3-2026-11-29/images/41.jpg",
+    "exists": true,
+    "sha256": "9a3a99f3a291dd78b0a482f188f74bfcb500f991003f3d9b86a95c2f755c975d"
+  },
+  {
+    "uploadOrder": 42,
+    "sourcePath": "/Users/tobiasmezger/Pictures/Photos Library.photoslibrary/originals/3/3DF19321-3C85-4436-B1A2-41CD6214AF32.heic",
+    "workingImage": "output/imports/barrons-tests-2-3-2026-11-29/images/42.jpg",
+    "exists": true,
+    "sha256": "d9431f4228b383bfac51327423c09253f3d3727cc6c9896ba734d050704aec45"
+  },
+  {
+    "uploadOrder": 43,
+    "sourcePath": "/Users/tobiasmezger/Pictures/Photos Library.photoslibrary/originals/D/D02F1B61-52CB-4072-B0EB-8890CC48B5BC.heic",
+    "workingImage": "output/imports/barrons-tests-2-3-2026-11-29/images/43.jpg",
+    "exists": true,
+    "sha256": "26995936b0f4607e7ee9b58b59fb72fc80dd81bcaac61536c3c77db713e45ba7"
+  },
+  {
+    "uploadOrder": 44,
+    "sourcePath": "/Users/tobiasmezger/Pictures/Photos Library.photoslibrary/originals/F/F578E956-76F6-4FE2-848E-10760CE27984.heic",
+    "workingImage": "output/imports/barrons-tests-2-3-2026-11-29/images/44.jpg",
+    "exists": true,
+    "sha256": "338a75eb6c00d9d1b508210a202daaa344fcd5a506bcf367d267d0291e4bf13b"
+  },
+  {
+    "uploadOrder": 45,
+    "sourcePath": "/Users/tobiasmezger/Pictures/Photos Library.photoslibrary/originals/A/A9258DC2-CFA8-429C-8AAF-B918FDEFD605.heic",
+    "workingImage": "output/imports/barrons-tests-2-3-2026-11-29/images/45.jpg",
+    "exists": true,
+    "sha256": "b5c169f6a8986dfda48a899887bf8fc6137c8216f04d7cb45a42060a0d0cbc0b"
+  },
+  {
+    "uploadOrder": 46,
+    "sourcePath": "/Users/tobiasmezger/Pictures/Photos Library.photoslibrary/originals/E/E8DE060E-48F3-44AE-93B8-A74D1A231E7D.heic",
+    "workingImage": "output/imports/barrons-tests-2-3-2026-11-29/images/46.jpg",
+    "exists": true,
+    "sha256": "b4d80e680a1c9a9f3e0fe3b0a486723fd9e298666624e2bfffafa7f2a35cd820"
+  },
+  {
+    "uploadOrder": 47,
+    "sourcePath": "/Users/tobiasmezger/Pictures/Photos Library.photoslibrary/originals/B/B6B92E79-9927-48BF-A587-5FA90EBEA6F6.heic",
+    "workingImage": "output/imports/barrons-tests-2-3-2026-11-29/images/47.jpg",
+    "exists": true,
+    "sha256": "cf4042056b6ff430d8ba9eb545c4487ddc1b69569dfcfa87aeeff44ae145fb3b"
+  },
+  {
+    "uploadOrder": 48,
+    "sourcePath": "/Users/tobiasmezger/Pictures/Photos Library.photoslibrary/originals/D/D40D7E4A-6E47-4728-8D93-BCD8FFE95A38.heic",
+    "workingImage": "output/imports/barrons-tests-2-3-2026-11-29/images/48.jpg",
+    "exists": true,
+    "sha256": "947b88efac7c8a8dbbd1170fd694b63cc78ccdbd6c556e1bfb37be8e8c16688b"
+  },
+  {
+    "uploadOrder": 49,
+    "sourcePath": "/Users/tobiasmezger/Pictures/Photos Library.photoslibrary/originals/0/0FB3688F-921D-4E9C-AE51-44BAA4C65FC1.heic",
+    "workingImage": "output/imports/barrons-tests-2-3-2026-11-29/images/49.jpg",
+    "exists": true,
+    "sha256": "ab4bfb7fa4cd6e77cb22a3d1bce616801ed16ecff8b7e45c64fd8dd823d506fc"
+  },
+  {
+    "uploadOrder": 50,
+    "sourcePath": "/Users/tobiasmezger/Pictures/Photos Library.photoslibrary/originals/E/E49C8A16-5F8F-4A52-B529-53E65DA6BED9.heic",
+    "workingImage": "output/imports/barrons-tests-2-3-2026-11-29/images/50.jpg",
+    "exists": true,
+    "sha256": "5c0cac3f93e4242aa19525b00f021ba3d43df8bd4de200943c64ccdcea20d606"
+  }
+]

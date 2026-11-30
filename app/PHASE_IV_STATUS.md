@@ -82,3 +82,17 @@ Validation: all 64 tests passed, TypeScript and production/PWA build passed, and
 The horizontal wordmark now uses the app’s primary green (`#234d46`) for HSPT and headline color (`#253731`) for Preparator. A CSS alpha mask preserves the approved lettering and transparent artwork while applying exact interface colors. The local preview updates automatically. Production build and all 64 tests passed.
 
 HSPT lettering subsequently changed to Georgia, matching the main headline’s serif family, weight, and letter spacing at logo size, per user preference. Preparator retains its original graffiti artwork, isolated with the same alpha mask.
+
+
+## Barron’s Tests 2 and 3 intake — 2026-11-29
+
+The current accepted bank is **1,691 questions**, release `all-sections-v0003`; earlier counts above describe historical stages. Two additional photographed tests have been fully transcribed and reviewed. Of 596 source positions, 585 are staged additions and 11 are excluded duplicates. Text and recreated SVG diagrams replace page scans. All printed keys were reconciled; source errors and adaptations are documented.
+
+[Review the current 20-question sample for each section](../output/question-bank/barrons-tests-2-3-review-v2/index.html). Each section includes ten questions from each test. Fresh sample approval is pending; publication remains blocked. After approval, append all 585 additions through the existing release workflow and update the overall index, bringing the proposed bank to 2,276. Existing questions and student progress are preserved.
+
+All 70 tests, TypeScript compilation, existing release validation, and production/PWA build passed. See [the intake status](content/staging/barrons-tests-2-3-v1/STATUS.md) for evidence and limitations. Nothing from this intake has been uploaded or deployed.
+
+
+## Barron’s Tests 2 and 3 approved and added
+
+The owner approved the new samples. All 585 accepted additions are now in active local release `all-sections-v0004` (2,276 questions); 11 duplicate source positions remain excluded. Existing 1,691 records are unchanged. Section totals: verbal 458, quantitative 411, reading 464, mathematics 483, language 460. [Updated bank index](content/QUESTION_BANK_INDEX.md). No remote deployment in this step.

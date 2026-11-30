@@ -1,0 +1,73 @@
+{
+  "baseline": "all-sections-v0003",
+  "baselineSha256": "8cc3e58c601b21c9d9414d958e31cbd8048fa440d9a3891a6520c18f0f069b85",
+  "baselineQuestionCount": 1691,
+  "newSourcePositions": 596,
+  "duplicates": [
+    {
+      "id": "barrons-2-014",
+      "canonicalId": "gables-2-167",
+      "reason": "Same vocabulary target, sense, and synonym-selection task; differing distractors do not add a new question."
+    },
+    {
+      "id": "barrons-2-055",
+      "canonicalId": "barrons-1-011",
+      "reason": "Same vocabulary target, sense, and synonym-selection task; differing distractors do not add a new question."
+    },
+    {
+      "id": "barrons-2-156",
+      "canonicalId": "gables-2-025",
+      "reason": "Same vocabulary target, sense, and synonym-selection task; differing distractors do not add a new question."
+    },
+    {
+      "id": "barrons-2-157",
+      "canonicalId": "gables-3-045",
+      "reason": "Same vocabulary target, sense, and synonym-selection task; differing distractors do not add a new question."
+    },
+    {
+      "id": "barrons-2-163",
+      "canonicalId": "ver-a1-023",
+      "reason": "Same vocabulary target, sense, and synonym-selection task; differing distractors do not add a new question."
+    },
+    {
+      "id": "barrons-2-172",
+      "canonicalId": "ver-a1-002",
+      "reason": "Same vocabulary target, sense, and synonym-selection task; differing distractors do not add a new question."
+    },
+    {
+      "id": "barrons-2-174",
+      "canonicalId": "ver-a1-005",
+      "reason": "Same vocabulary target, sense, and synonym-selection task; differing distractors do not add a new question."
+    },
+    {
+      "id": "barrons-3-153",
+      "canonicalId": "barrons-3-055",
+      "reason": "Same vocabulary target, sense, and synonym-selection task; differing distractors do not add a new question."
+    },
+    {
+      "id": "barrons-3-157",
+      "canonicalId": "barrons-2-153",
+      "reason": "Same vocabulary target, sense, and synonym-selection task; differing distractors do not add a new question."
+    },
+    {
+      "id": "barrons-3-163",
+      "canonicalId": "gables-1-008",
+      "reason": "Same vocabulary target, sense, and synonym-selection task; differing distractors do not add a new question."
+    },
+    {
+      "id": "barrons-3-215",
+      "canonicalId": "barrons-2-208",
+      "reason": "Same six-sided polygon identification task; retain one version."
+    }
+  ],
+  "retainedCandidateNotes": [
+    "barrons-2-186 vs barrons-1-186: different values, place value and computation.",
+    "barrons-2-094 vs barrons-2-089: fraction/percent comparison versus exponents.",
+    "barrons-2-219 vs gables-2-224: addition versus division, different operands.",
+    "barrons-3-064 vs barrons-2-106: different expressions and operators.",
+    "barrons-3-101 vs gables-2-102: different graph values and answer relationships.",
+    "Repeated vocabulary with opposite rather than synonymous meaning is a distinct task (obsolete, mitigate, benevolent, diminish, mundane, lenient).",
+    "Common true/false/uncertain choices and error-detection boilerplate are not duplicates when premises or sentences differ."
+  ],
+  "unresolved": []
+}

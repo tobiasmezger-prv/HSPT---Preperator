@@ -1,0 +1,509 @@
+{
+  "bankSha256": "5d354ed0ea034ad329d56a0ff31d2ea8cb996d89a71a9f141bf3f25f96894aa6",
+  "manifestSha256": "e61901fa9c5af7aab6a6571dec9511bb1e5ec0f1d9442551bc55dbe3c39a28f1",
+  "reviewer": "Tobias Mezger (project owner)",
+  "date": "2026-11-30T02:48:32.766164+00:00",
+  "items": [
+    {
+      "id": "barrons-2-046",
+      "decision": "approve",
+      "notes": "Owner approved the complete sample in conversation and authorized appending all accepted questions."
+    },
+    {
+      "id": "barrons-3-001",
+      "decision": "approve",
+      "notes": "Owner approved the complete sample in conversation and authorized appending all accepted questions."
+    },
+    {
+      "id": "barrons-2-006",
+      "decision": "approve",
+      "notes": "Owner approved the complete sample in conversation and authorized appending all accepted questions."
+    },
+    {
+      "id": "barrons-3-040",
+      "decision": "approve",
+      "notes": "Owner approved the complete sample in conversation and authorized appending all accepted questions."
+    },
+    {
+      "id": "barrons-3-030",
+      "decision": "approve",
+      "notes": "Owner approved the complete sample in conversation and authorized appending all accepted questions."
+    },
+    {
+      "id": "barrons-3-025",
+      "decision": "approve",
+      "notes": "Owner approved the complete sample in conversation and authorized appending all accepted questions."
+    },
+    {
+      "id": "barrons-3-020",
+      "decision": "approve",
+      "notes": "Owner approved the complete sample in conversation and authorized appending all accepted questions."
+    },
+    {
+      "id": "barrons-3-015",
+      "decision": "approve",
+      "notes": "Owner approved the complete sample in conversation and authorized appending all accepted questions."
+    },
+    {
+      "id": "barrons-2-031",
+      "decision": "approve",
+      "notes": "Owner approved the complete sample in conversation and authorized appending all accepted questions."
+    },
+    {
+      "id": "barrons-2-034",
+      "decision": "approve",
+      "notes": "Owner approved the complete sample in conversation and authorized appending all accepted questions."
+    },
+    {
+      "id": "barrons-3-024",
+      "decision": "approve",
+      "notes": "Owner approved the complete sample in conversation and authorized appending all accepted questions."
+    },
+    {
+      "id": "barrons-2-004",
+      "decision": "approve",
+      "notes": "Owner approved the complete sample in conversation and authorized appending all accepted questions."
+    },
+    {
+      "id": "barrons-3-049",
+      "decision": "approve",
+      "notes": "Owner approved the complete sample in conversation and authorized appending all accepted questions."
+    },
+    {
+      "id": "barrons-2-039",
+      "decision": "approve",
+      "notes": "Owner approved the complete sample in conversation and authorized appending all accepted questions."
+    },
+    {
+      "id": "barrons-2-032",
+      "decision": "approve",
+      "notes": "Owner approved the complete sample in conversation and authorized appending all accepted questions."
+    },
+    {
+      "id": "barrons-2-027",
+      "decision": "approve",
+      "notes": "Owner approved the complete sample in conversation and authorized appending all accepted questions."
+    },
+    {
+      "id": "barrons-3-036",
+      "decision": "approve",
+      "notes": "Owner approved the complete sample in conversation and authorized appending all accepted questions."
+    },
+    {
+      "id": "barrons-2-012",
+      "decision": "approve",
+      "notes": "Owner approved the complete sample in conversation and authorized appending all accepted questions."
+    },
+    {
+      "id": "barrons-3-029",
+      "decision": "approve",
+      "notes": "Owner approved the complete sample in conversation and authorized appending all accepted questions."
+    },
+    {
+      "id": "barrons-2-028",
+      "decision": "approve",
+      "notes": "Owner approved the complete sample in conversation and authorized appending all accepted questions."
+    },
+    {
+      "id": "barrons-2-068",
+      "decision": "approve",
+      "notes": "Owner approved the complete sample in conversation and authorized appending all accepted questions."
+    },
+    {
+      "id": "barrons-3-064",
+      "decision": "approve",
+      "notes": "Owner approved the complete sample in conversation and authorized appending all accepted questions."
+    },
+    {
+      "id": "barrons-3-109",
+      "decision": "approve",
+      "notes": "Owner approved the complete sample in conversation and authorized appending all accepted questions."
+    },
+    {
+      "id": "barrons-3-088",
+      "decision": "approve",
+      "notes": "Owner approved the complete sample in conversation and authorized appending all accepted questions."
+    },
+    {
+      "id": "barrons-2-097",
+      "decision": "approve",
+      "notes": "Owner approved the complete sample in conversation and authorized appending all accepted questions."
+    },
+    {
+      "id": "barrons-3-084",
+      "decision": "approve",
+      "notes": "Owner approved the complete sample in conversation and authorized appending all accepted questions."
+    },
+    {
+      "id": "barrons-3-095",
+      "decision": "approve",
+      "notes": "Owner approved the complete sample in conversation and authorized appending all accepted questions."
+    },
+    {
+      "id": "barrons-2-083",
+      "decision": "approve",
+      "notes": "Owner approved the complete sample in conversation and authorized appending all accepted questions."
+    },
+    {
+      "id": "barrons-3-067",
+      "decision": "approve",
+      "notes": "Owner approved the complete sample in conversation and authorized appending all accepted questions."
+    },
+    {
+      "id": "barrons-3-107",
+      "decision": "approve",
+      "notes": "Owner approved the complete sample in conversation and authorized appending all accepted questions."
+    },
+    {
+      "id": "barrons-2-108",
+      "decision": "approve",
+      "notes": "Owner approved the complete sample in conversation and authorized appending all accepted questions."
+    },
+    {
+      "id": "barrons-3-101",
+      "decision": "approve",
+      "notes": "Owner approved the complete sample in conversation and authorized appending all accepted questions."
+    },
+    {
+      "id": "barrons-2-098",
+      "decision": "approve",
+      "notes": "Owner approved the complete sample in conversation and authorized appending all accepted questions."
+    },
+    {
+      "id": "barrons-2-069",
+      "decision": "approve",
+      "notes": "Owner approved the complete sample in conversation and authorized appending all accepted questions."
+    },
+    {
+      "id": "barrons-3-087",
+      "decision": "approve",
+      "notes": "Owner approved the complete sample in conversation and authorized appending all accepted questions."
+    },
+    {
+      "id": "barrons-2-101",
+      "decision": "approve",
+      "notes": "Owner approved the complete sample in conversation and authorized appending all accepted questions."
+    },
+    {
+      "id": "barrons-2-112",
+      "decision": "approve",
+      "notes": "Owner approved the complete sample in conversation and authorized appending all accepted questions."
+    },
+    {
+      "id": "barrons-3-098",
+      "decision": "approve",
+      "notes": "Owner approved the complete sample in conversation and authorized appending all accepted questions."
+    },
+    {
+      "id": "barrons-2-064",
+      "decision": "approve",
+      "notes": "Owner approved the complete sample in conversation and authorized appending all accepted questions."
+    },
+    {
+      "id": "barrons-2-061",
+      "decision": "approve",
+      "notes": "Owner approved the complete sample in conversation and authorized appending all accepted questions."
+    },
+    {
+      "id": "barrons-2-170",
+      "decision": "approve",
+      "notes": "Owner approved the complete sample in conversation and authorized appending all accepted questions."
+    },
+    {
+      "id": "barrons-3-123",
+      "decision": "approve",
+      "notes": "Owner approved the complete sample in conversation and authorized appending all accepted questions."
+    },
+    {
+      "id": "barrons-2-131",
+      "decision": "approve",
+      "notes": "Owner approved the complete sample in conversation and authorized appending all accepted questions."
+    },
+    {
+      "id": "barrons-2-143",
+      "decision": "approve",
+      "notes": "Owner approved the complete sample in conversation and authorized appending all accepted questions."
+    },
+    {
+      "id": "barrons-3-114",
+      "decision": "approve",
+      "notes": "Owner approved the complete sample in conversation and authorized appending all accepted questions."
+    },
+    {
+      "id": "barrons-2-126",
+      "decision": "approve",
+      "notes": "Owner approved the complete sample in conversation and authorized appending all accepted questions."
+    },
+    {
+      "id": "barrons-3-117",
+      "decision": "approve",
+      "notes": "Owner approved the complete sample in conversation and authorized appending all accepted questions."
+    },
+    {
+      "id": "barrons-3-148",
+      "decision": "approve",
+      "notes": "Owner approved the complete sample in conversation and authorized appending all accepted questions."
+    },
+    {
+      "id": "barrons-3-133",
+      "decision": "approve",
+      "notes": "Owner approved the complete sample in conversation and authorized appending all accepted questions."
+    },
+    {
+      "id": "barrons-3-116",
+      "decision": "approve",
+      "notes": "Owner approved the complete sample in conversation and authorized appending all accepted questions."
+    },
+    {
+      "id": "barrons-2-114",
+      "decision": "approve",
+      "notes": "Owner approved the complete sample in conversation and authorized appending all accepted questions."
+    },
+    {
+      "id": "barrons-2-133",
+      "decision": "approve",
+      "notes": "Owner approved the complete sample in conversation and authorized appending all accepted questions."
+    },
+    {
+      "id": "barrons-3-169",
+      "decision": "approve",
+      "notes": "Owner approved the complete sample in conversation and authorized appending all accepted questions."
+    },
+    {
+      "id": "barrons-3-174",
+      "decision": "approve",
+      "notes": "Owner approved the complete sample in conversation and authorized appending all accepted questions."
+    },
+    {
+      "id": "barrons-2-146",
+      "decision": "approve",
+      "notes": "Owner approved the complete sample in conversation and authorized appending all accepted questions."
+    },
+    {
+      "id": "barrons-3-139",
+      "decision": "approve",
+      "notes": "Owner approved the complete sample in conversation and authorized appending all accepted questions."
+    },
+    {
+      "id": "barrons-2-115",
+      "decision": "approve",
+      "notes": "Owner approved the complete sample in conversation and authorized appending all accepted questions."
+    },
+    {
+      "id": "barrons-3-152",
+      "decision": "approve",
+      "notes": "Owner approved the complete sample in conversation and authorized appending all accepted questions."
+    },
+    {
+      "id": "barrons-2-137",
+      "decision": "approve",
+      "notes": "Owner approved the complete sample in conversation and authorized appending all accepted questions."
+    },
+    {
+      "id": "barrons-2-152",
+      "decision": "approve",
+      "notes": "Owner approved the complete sample in conversation and authorized appending all accepted questions."
+    },
+    {
+      "id": "barrons-2-233",
+      "decision": "approve",
+      "notes": "Owner approved the complete sample in conversation and authorized appending all accepted questions."
+    },
+    {
+      "id": "barrons-3-222",
+      "decision": "approve",
+      "notes": "Owner approved the complete sample in conversation and authorized appending all accepted questions."
+    },
+    {
+      "id": "barrons-3-196",
+      "decision": "approve",
+      "notes": "Owner approved the complete sample in conversation and authorized appending all accepted questions."
+    },
+    {
+      "id": "barrons-3-204",
+      "decision": "approve",
+      "notes": "Owner approved the complete sample in conversation and authorized appending all accepted questions."
+    },
+    {
+      "id": "barrons-3-237",
+      "decision": "approve",
+      "notes": "Owner approved the complete sample in conversation and authorized appending all accepted questions."
+    },
+    {
+      "id": "barrons-2-183",
+      "decision": "approve",
+      "notes": "Owner approved the complete sample in conversation and authorized appending all accepted questions."
+    },
+    {
+      "id": "barrons-3-203",
+      "decision": "approve",
+      "notes": "Owner approved the complete sample in conversation and authorized appending all accepted questions."
+    },
+    {
+      "id": "barrons-2-217",
+      "decision": "approve",
+      "notes": "Owner approved the complete sample in conversation and authorized appending all accepted questions."
+    },
+    {
+      "id": "barrons-3-206",
+      "decision": "approve",
+      "notes": "Owner approved the complete sample in conversation and authorized appending all accepted questions."
+    },
+    {
+      "id": "barrons-2-203",
+      "decision": "approve",
+      "notes": "Owner approved the complete sample in conversation and authorized appending all accepted questions."
+    },
+    {
+      "id": "barrons-3-225",
+      "decision": "approve",
+      "notes": "Owner approved the complete sample in conversation and authorized appending all accepted questions."
+    },
+    {
+      "id": "barrons-2-197",
+      "decision": "approve",
+      "notes": "Owner approved the complete sample in conversation and authorized appending all accepted questions."
+    },
+    {
+      "id": "barrons-3-198",
+      "decision": "approve",
+      "notes": "Owner approved the complete sample in conversation and authorized appending all accepted questions."
+    },
+    {
+      "id": "barrons-2-228",
+      "decision": "approve",
+      "notes": "Owner approved the complete sample in conversation and authorized appending all accepted questions."
+    },
+    {
+      "id": "barrons-2-188",
+      "decision": "approve",
+      "notes": "Owner approved the complete sample in conversation and authorized appending all accepted questions."
+    },
+    {
+      "id": "barrons-3-231",
+      "decision": "approve",
+      "notes": "Owner approved the complete sample in conversation and authorized appending all accepted questions."
+    },
+    {
+      "id": "barrons-3-228",
+      "decision": "approve",
+      "notes": "Owner approved the complete sample in conversation and authorized appending all accepted questions."
+    },
+    {
+      "id": "barrons-2-236",
+      "decision": "approve",
+      "notes": "Owner approved the complete sample in conversation and authorized appending all accepted questions."
+    },
+    {
+      "id": "barrons-2-194",
+      "decision": "approve",
+      "notes": "Owner approved the complete sample in conversation and authorized appending all accepted questions."
+    },
+    {
+      "id": "barrons-2-205",
+      "decision": "approve",
+      "notes": "Owner approved the complete sample in conversation and authorized appending all accepted questions."
+    },
+    {
+      "id": "barrons-2-267",
+      "decision": "approve",
+      "notes": "Owner approved the complete sample in conversation and authorized appending all accepted questions."
+    },
+    {
+      "id": "barrons-3-294",
+      "decision": "approve",
+      "notes": "Owner approved the complete sample in conversation and authorized appending all accepted questions."
+    },
+    {
+      "id": "barrons-3-295",
+      "decision": "approve",
+      "notes": "Owner approved the complete sample in conversation and authorized appending all accepted questions."
+    },
+    {
+      "id": "barrons-2-283",
+      "decision": "approve",
+      "notes": "Owner approved the complete sample in conversation and authorized appending all accepted questions."
+    },
+    {
+      "id": "barrons-2-285",
+      "decision": "approve",
+      "notes": "Owner approved the complete sample in conversation and authorized appending all accepted questions."
+    },
+    {
+      "id": "barrons-3-279",
+      "decision": "approve",
+      "notes": "Owner approved the complete sample in conversation and authorized appending all accepted questions."
+    },
+    {
+      "id": "barrons-2-297",
+      "decision": "approve",
+      "notes": "Owner approved the complete sample in conversation and authorized appending all accepted questions."
+    },
+    {
+      "id": "barrons-2-279",
+      "decision": "approve",
+      "notes": "Owner approved the complete sample in conversation and authorized appending all accepted questions."
+    },
+    {
+      "id": "barrons-2-269",
+      "decision": "approve",
+      "notes": "Owner approved the complete sample in conversation and authorized appending all accepted questions."
+    },
+    {
+      "id": "barrons-3-284",
+      "decision": "approve",
+      "notes": "Owner approved the complete sample in conversation and authorized appending all accepted questions."
+    },
+    {
+      "id": "barrons-2-291",
+      "decision": "approve",
+      "notes": "Owner approved the complete sample in conversation and authorized appending all accepted questions."
+    },
+    {
+      "id": "barrons-2-284",
+      "decision": "approve",
+      "notes": "Owner approved the complete sample in conversation and authorized appending all accepted questions."
+    },
+    {
+      "id": "barrons-3-267",
+      "decision": "approve",
+      "notes": "Owner approved the complete sample in conversation and authorized appending all accepted questions."
+    },
+    {
+      "id": "barrons-3-252",
+      "decision": "approve",
+      "notes": "Owner approved the complete sample in conversation and authorized appending all accepted questions."
+    },
+    {
+      "id": "barrons-3-291",
+      "decision": "approve",
+      "notes": "Owner approved the complete sample in conversation and authorized appending all accepted questions."
+    },
+    {
+      "id": "barrons-2-246",
+      "decision": "approve",
+      "notes": "Owner approved the complete sample in conversation and authorized appending all accepted questions."
+    },
+    {
+      "id": "barrons-3-285",
+      "decision": "approve",
+      "notes": "Owner approved the complete sample in conversation and authorized appending all accepted questions."
+    },
+    {
+      "id": "barrons-3-243",
+      "decision": "approve",
+      "notes": "Owner approved the complete sample in conversation and authorized appending all accepted questions."
+    },
+    {
+      "id": "barrons-3-289",
+      "decision": "approve",
+      "notes": "Owner approved the complete sample in conversation and authorized appending all accepted questions."
+    },
+    {
+      "id": "barrons-2-257",
+      "decision": "approve",
+      "notes": "Owner approved the complete sample in conversation and authorized appending all accepted questions."
+    }
+  ],
+  "authorization": "Approved, please add all questions to the question bank."
+}

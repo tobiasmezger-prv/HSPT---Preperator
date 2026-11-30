@@ -1,0 +1,847 @@
+{
+  "candidateSha256": "caf8930a124a41e378d9a011327db30d556b94bbb8bc54e9aa715407ae4a387a",
+  "method": "Independent rational arithmetic from question operands; compare every parseable numeric choice and require exactly one matching keyed choice. Complement to the full manual review, not a solver for every item.",
+  "checkedCount": 140,
+  "items": [
+    {
+      "id": "barrons-2-061",
+      "status": "pass",
+      "computedValue": "-72/25",
+      "matchingChoice": "D"
+    },
+    {
+      "id": "barrons-2-062",
+      "status": "pass",
+      "computedValue": "40",
+      "matchingChoice": "C"
+    },
+    {
+      "id": "barrons-2-063",
+      "status": "pass",
+      "computedValue": "11",
+      "matchingChoice": "B"
+    },
+    {
+      "id": "barrons-2-065",
+      "status": "pass",
+      "computedValue": "64",
+      "matchingChoice": "A"
+    },
+    {
+      "id": "barrons-2-068",
+      "status": "pass",
+      "computedValue": "11",
+      "matchingChoice": "B"
+    },
+    {
+      "id": "barrons-2-070",
+      "status": "pass",
+      "computedValue": "1",
+      "matchingChoice": "A"
+    },
+    {
+      "id": "barrons-2-071",
+      "status": "pass",
+      "computedValue": "1/4",
+      "matchingChoice": "C"
+    },
+    {
+      "id": "barrons-2-073",
+      "status": "pass",
+      "computedValue": "30",
+      "matchingChoice": "B"
+    },
+    {
+      "id": "barrons-2-074",
+      "status": "pass",
+      "computedValue": "74",
+      "matchingChoice": "B"
+    },
+    {
+      "id": "barrons-2-079",
+      "status": "pass",
+      "computedValue": "36",
+      "matchingChoice": "B"
+    },
+    {
+      "id": "barrons-2-081",
+      "status": "pass",
+      "computedValue": "4",
+      "matchingChoice": "A"
+    },
+    {
+      "id": "barrons-2-084",
+      "status": "pass",
+      "computedValue": "65",
+      "matchingChoice": "A"
+    },
+    {
+      "id": "barrons-2-085",
+      "status": "pass",
+      "computedValue": "110",
+      "matchingChoice": "B"
+    },
+    {
+      "id": "barrons-2-086",
+      "status": "pass",
+      "computedValue": "-76",
+      "matchingChoice": "B"
+    },
+    {
+      "id": "barrons-2-088",
+      "status": "pass",
+      "computedValue": "92",
+      "matchingChoice": "D"
+    },
+    {
+      "id": "barrons-2-090",
+      "status": "pass",
+      "computedValue": "80",
+      "matchingChoice": "A"
+    },
+    {
+      "id": "barrons-2-091",
+      "status": "pass",
+      "computedValue": "63",
+      "matchingChoice": "B"
+    },
+    {
+      "id": "barrons-2-092",
+      "status": "pass",
+      "computedValue": "56",
+      "matchingChoice": "D"
+    },
+    {
+      "id": "barrons-2-096",
+      "status": "pass",
+      "computedValue": "12",
+      "matchingChoice": "A"
+    },
+    {
+      "id": "barrons-2-097",
+      "status": "pass",
+      "computedValue": "23",
+      "matchingChoice": "B"
+    },
+    {
+      "id": "barrons-2-099",
+      "status": "pass",
+      "computedValue": "20",
+      "matchingChoice": "C"
+    },
+    {
+      "id": "barrons-2-102",
+      "status": "pass",
+      "computedValue": "4",
+      "matchingChoice": "D"
+    },
+    {
+      "id": "barrons-2-104",
+      "status": "pass",
+      "computedValue": "58",
+      "matchingChoice": "A"
+    },
+    {
+      "id": "barrons-2-107",
+      "status": "pass",
+      "computedValue": "39",
+      "matchingChoice": "B"
+    },
+    {
+      "id": "barrons-2-110",
+      "status": "pass",
+      "computedValue": "176",
+      "matchingChoice": "C"
+    },
+    {
+      "id": "barrons-2-176",
+      "status": "pass",
+      "computedValue": "60",
+      "matchingChoice": "B"
+    },
+    {
+      "id": "barrons-2-177",
+      "status": "pass",
+      "computedValue": "12",
+      "matchingChoice": "A"
+    },
+    {
+      "id": "barrons-2-178",
+      "status": "pass",
+      "computedValue": "7181/1000",
+      "matchingChoice": "C"
+    },
+    {
+      "id": "barrons-2-179",
+      "status": "pass",
+      "computedValue": "45",
+      "matchingChoice": "A"
+    },
+    {
+      "id": "barrons-2-180",
+      "status": "pass",
+      "computedValue": "25",
+      "matchingChoice": "D"
+    },
+    {
+      "id": "barrons-2-181",
+      "status": "pass",
+      "computedValue": "28",
+      "matchingChoice": "C"
+    },
+    {
+      "id": "barrons-2-182",
+      "status": "pass",
+      "computedValue": "4944/125",
+      "matchingChoice": "C"
+    },
+    {
+      "id": "barrons-2-183",
+      "status": "pass",
+      "computedValue": "-3",
+      "matchingChoice": "B"
+    },
+    {
+      "id": "barrons-2-185",
+      "status": "pass",
+      "computedValue": "12",
+      "matchingChoice": "B"
+    },
+    {
+      "id": "barrons-2-186",
+      "status": "pass",
+      "computedValue": "7",
+      "matchingChoice": "A"
+    },
+    {
+      "id": "barrons-2-187",
+      "status": "pass",
+      "computedValue": "200",
+      "matchingChoice": "C"
+    },
+    {
+      "id": "barrons-2-190",
+      "status": "pass",
+      "computedValue": "12/5",
+      "matchingChoice": "A"
+    },
+    {
+      "id": "barrons-2-191",
+      "status": "pass",
+      "computedValue": "70",
+      "matchingChoice": "D"
+    },
+    {
+      "id": "barrons-2-192",
+      "status": "pass",
+      "computedValue": "13/2",
+      "matchingChoice": "A"
+    },
+    {
+      "id": "barrons-2-193",
+      "status": "pass",
+      "computedValue": "15",
+      "matchingChoice": "A"
+    },
+    {
+      "id": "barrons-2-194",
+      "status": "pass",
+      "computedValue": "8",
+      "matchingChoice": "D"
+    },
+    {
+      "id": "barrons-2-195",
+      "status": "pass",
+      "computedValue": "96",
+      "matchingChoice": "A"
+    },
+    {
+      "id": "barrons-2-196",
+      "status": "pass",
+      "computedValue": "1358/25",
+      "matchingChoice": "B"
+    },
+    {
+      "id": "barrons-2-198",
+      "status": "pass",
+      "computedValue": "13",
+      "matchingChoice": "C"
+    },
+    {
+      "id": "barrons-2-200",
+      "status": "pass",
+      "computedValue": "694365",
+      "matchingChoice": "A"
+    },
+    {
+      "id": "barrons-2-202",
+      "status": "pass",
+      "computedValue": "90",
+      "matchingChoice": "A"
+    },
+    {
+      "id": "barrons-2-204",
+      "status": "pass",
+      "computedValue": "731/200",
+      "matchingChoice": "D"
+    },
+    {
+      "id": "barrons-2-205",
+      "status": "pass",
+      "computedValue": "81/8",
+      "matchingChoice": "A"
+    },
+    {
+      "id": "barrons-2-206",
+      "status": "pass",
+      "computedValue": "128",
+      "matchingChoice": "D"
+    },
+    {
+      "id": "barrons-2-209",
+      "status": "pass",
+      "computedValue": "3/25",
+      "matchingChoice": "C"
+    },
+    {
+      "id": "barrons-2-210",
+      "status": "pass",
+      "computedValue": "20",
+      "matchingChoice": "D"
+    },
+    {
+      "id": "barrons-2-211",
+      "status": "pass",
+      "computedValue": "260",
+      "matchingChoice": "C"
+    },
+    {
+      "id": "barrons-2-213",
+      "status": "pass",
+      "computedValue": "64",
+      "matchingChoice": "A"
+    },
+    {
+      "id": "barrons-2-214",
+      "status": "pass",
+      "computedValue": "1/4",
+      "matchingChoice": "D"
+    },
+    {
+      "id": "barrons-2-215",
+      "status": "pass",
+      "computedValue": "6300",
+      "matchingChoice": "A"
+    },
+    {
+      "id": "barrons-2-216",
+      "status": "pass",
+      "computedValue": "51/2",
+      "matchingChoice": "B"
+    },
+    {
+      "id": "barrons-2-217",
+      "status": "pass",
+      "computedValue": "4/17",
+      "matchingChoice": "B"
+    },
+    {
+      "id": "barrons-2-218",
+      "status": "pass",
+      "computedValue": "16",
+      "matchingChoice": "A"
+    },
+    {
+      "id": "barrons-2-219",
+      "status": "pass",
+      "computedValue": "25/6",
+      "matchingChoice": "B"
+    },
+    {
+      "id": "barrons-2-220",
+      "status": "pass",
+      "computedValue": "79/4",
+      "matchingChoice": "A"
+    },
+    {
+      "id": "barrons-2-221",
+      "status": "pass",
+      "computedValue": "100",
+      "matchingChoice": "B"
+    },
+    {
+      "id": "barrons-2-222",
+      "status": "pass",
+      "computedValue": "2844/125",
+      "matchingChoice": "A"
+    },
+    {
+      "id": "barrons-2-224",
+      "status": "pass",
+      "computedValue": "3/4",
+      "matchingChoice": "C"
+    },
+    {
+      "id": "barrons-2-225",
+      "status": "pass",
+      "computedValue": "6",
+      "matchingChoice": "A"
+    },
+    {
+      "id": "barrons-2-226",
+      "status": "pass",
+      "computedValue": "3/4",
+      "matchingChoice": "A"
+    },
+    {
+      "id": "barrons-2-228",
+      "status": "pass",
+      "computedValue": "40",
+      "matchingChoice": "B"
+    },
+    {
+      "id": "barrons-2-229",
+      "status": "pass",
+      "computedValue": "12",
+      "matchingChoice": "D"
+    },
+    {
+      "id": "barrons-2-230",
+      "status": "pass",
+      "computedValue": "80",
+      "matchingChoice": "C"
+    },
+    {
+      "id": "barrons-2-231",
+      "status": "pass",
+      "computedValue": "8",
+      "matchingChoice": "C"
+    },
+    {
+      "id": "barrons-2-232",
+      "status": "pass",
+      "computedValue": "8",
+      "matchingChoice": "D"
+    },
+    {
+      "id": "barrons-2-234",
+      "status": "pass",
+      "computedValue": "48",
+      "matchingChoice": "A"
+    },
+    {
+      "id": "barrons-2-235",
+      "status": "pass",
+      "computedValue": "9",
+      "matchingChoice": "B"
+    },
+    {
+      "id": "barrons-2-236",
+      "status": "pass",
+      "computedValue": "20",
+      "matchingChoice": "C"
+    },
+    {
+      "id": "barrons-2-237",
+      "status": "pass",
+      "computedValue": "23/4",
+      "matchingChoice": "B"
+    },
+    {
+      "id": "barrons-2-238",
+      "status": "pass",
+      "computedValue": "5",
+      "matchingChoice": "D"
+    },
+    {
+      "id": "barrons-3-061",
+      "status": "pass",
+      "computedValue": "66",
+      "matchingChoice": "D"
+    },
+    {
+      "id": "barrons-3-062",
+      "status": "pass",
+      "computedValue": "11",
+      "matchingChoice": "D"
+    },
+    {
+      "id": "barrons-3-066",
+      "status": "pass",
+      "computedValue": "99",
+      "matchingChoice": "A"
+    },
+    {
+      "id": "barrons-3-069",
+      "status": "pass",
+      "computedValue": "15",
+      "matchingChoice": "B"
+    },
+    {
+      "id": "barrons-3-070",
+      "status": "pass",
+      "computedValue": "30",
+      "matchingChoice": "D"
+    },
+    {
+      "id": "barrons-3-072",
+      "status": "pass",
+      "computedValue": "80",
+      "matchingChoice": "B"
+    },
+    {
+      "id": "barrons-3-073",
+      "status": "pass",
+      "computedValue": "75",
+      "matchingChoice": "C"
+    },
+    {
+      "id": "barrons-3-075",
+      "status": "pass",
+      "computedValue": "2592",
+      "matchingChoice": "A"
+    },
+    {
+      "id": "barrons-3-076",
+      "status": "pass",
+      "computedValue": "19/2",
+      "matchingChoice": "B"
+    },
+    {
+      "id": "barrons-3-077",
+      "status": "pass",
+      "computedValue": "7",
+      "matchingChoice": "A"
+    },
+    {
+      "id": "barrons-3-079",
+      "status": "pass",
+      "computedValue": "6",
+      "matchingChoice": "D"
+    },
+    {
+      "id": "barrons-3-080",
+      "status": "pass",
+      "computedValue": "160",
+      "matchingChoice": "D"
+    },
+    {
+      "id": "barrons-3-082",
+      "status": "pass",
+      "computedValue": "200",
+      "matchingChoice": "A"
+    },
+    {
+      "id": "barrons-3-084",
+      "status": "pass",
+      "computedValue": "26",
+      "matchingChoice": "D"
+    },
+    {
+      "id": "barrons-3-085",
+      "status": "pass",
+      "computedValue": "20",
+      "matchingChoice": "D"
+    },
+    {
+      "id": "barrons-3-091",
+      "status": "pass",
+      "computedValue": "40",
+      "matchingChoice": "A"
+    },
+    {
+      "id": "barrons-3-094",
+      "status": "pass",
+      "computedValue": "26",
+      "matchingChoice": "B"
+    },
+    {
+      "id": "barrons-3-097",
+      "status": "pass",
+      "computedValue": "54",
+      "matchingChoice": "A"
+    },
+    {
+      "id": "barrons-3-099",
+      "status": "pass",
+      "computedValue": "27",
+      "matchingChoice": "C"
+    },
+    {
+      "id": "barrons-3-100",
+      "status": "pass",
+      "computedValue": "5",
+      "matchingChoice": "B"
+    },
+    {
+      "id": "barrons-3-104",
+      "status": "pass",
+      "computedValue": "4",
+      "matchingChoice": "D"
+    },
+    {
+      "id": "barrons-3-105",
+      "status": "pass",
+      "computedValue": "7",
+      "matchingChoice": "C"
+    },
+    {
+      "id": "barrons-3-106",
+      "status": "pass",
+      "computedValue": "560",
+      "matchingChoice": "D"
+    },
+    {
+      "id": "barrons-3-111",
+      "status": "pass",
+      "computedValue": "47",
+      "matchingChoice": "B"
+    },
+    {
+      "id": "barrons-3-176",
+      "status": "pass",
+      "computedValue": "135",
+      "matchingChoice": "C"
+    },
+    {
+      "id": "barrons-3-177",
+      "status": "pass",
+      "computedValue": "126",
+      "matchingChoice": "B"
+    },
+    {
+      "id": "barrons-3-178",
+      "status": "pass",
+      "computedValue": "4",
+      "matchingChoice": "C"
+    },
+    {
+      "id": "barrons-3-179",
+      "status": "pass",
+      "computedValue": "99/100",
+      "matchingChoice": "B"
+    },
+    {
+      "id": "barrons-3-181",
+      "status": "pass",
+      "computedValue": "73/200",
+      "matchingChoice": "D"
+    },
+    {
+      "id": "barrons-3-184",
+      "status": "pass",
+      "computedValue": "215",
+      "matchingChoice": "A"
+    },
+    {
+      "id": "barrons-3-185",
+      "status": "pass",
+      "computedValue": "208/25",
+      "matchingChoice": "A"
+    },
+    {
+      "id": "barrons-3-186",
+      "status": "pass",
+      "computedValue": "4",
+      "matchingChoice": "B"
+    },
+    {
+      "id": "barrons-3-187",
+      "status": "pass",
+      "computedValue": "212",
+      "matchingChoice": "A"
+    },
+    {
+      "id": "barrons-3-190",
+      "status": "pass",
+      "computedValue": "86",
+      "matchingChoice": "B"
+    },
+    {
+      "id": "barrons-3-191",
+      "status": "pass",
+      "computedValue": "4/5",
+      "matchingChoice": "D"
+    },
+    {
+      "id": "barrons-3-192",
+      "status": "pass",
+      "computedValue": "6",
+      "matchingChoice": "C"
+    },
+    {
+      "id": "barrons-3-193",
+      "status": "pass",
+      "computedValue": "6",
+      "matchingChoice": "B"
+    },
+    {
+      "id": "barrons-3-194",
+      "status": "pass",
+      "computedValue": "105",
+      "matchingChoice": "A"
+    },
+    {
+      "id": "barrons-3-195",
+      "status": "pass",
+      "computedValue": "5",
+      "matchingChoice": "D"
+    },
+    {
+      "id": "barrons-3-197",
+      "status": "pass",
+      "computedValue": "34",
+      "matchingChoice": "C"
+    },
+    {
+      "id": "barrons-3-199",
+      "status": "pass",
+      "computedValue": "8",
+      "matchingChoice": "C"
+    },
+    {
+      "id": "barrons-3-201",
+      "status": "pass",
+      "computedValue": "80",
+      "matchingChoice": "B"
+    },
+    {
+      "id": "barrons-3-203",
+      "status": "pass",
+      "computedValue": "40",
+      "matchingChoice": "B"
+    },
+    {
+      "id": "barrons-3-204",
+      "status": "pass",
+      "computedValue": "22",
+      "matchingChoice": "B"
+    },
+    {
+      "id": "barrons-3-205",
+      "status": "pass",
+      "computedValue": "25/2",
+      "matchingChoice": "A"
+    },
+    {
+      "id": "barrons-3-207",
+      "status": "pass",
+      "computedValue": "2",
+      "matchingChoice": "B"
+    },
+    {
+      "id": "barrons-3-208",
+      "status": "pass",
+      "computedValue": "2592/5",
+      "matchingChoice": "A"
+    },
+    {
+      "id": "barrons-3-209",
+      "status": "pass",
+      "computedValue": "13/20",
+      "matchingChoice": "B"
+    },
+    {
+      "id": "barrons-3-211",
+      "status": "pass",
+      "computedValue": "15",
+      "matchingChoice": "C"
+    },
+    {
+      "id": "barrons-3-212",
+      "status": "pass",
+      "computedValue": "5/4",
+      "matchingChoice": "D"
+    },
+    {
+      "id": "barrons-3-214",
+      "status": "pass",
+      "computedValue": "71",
+      "matchingChoice": "A"
+    },
+    {
+      "id": "barrons-3-216",
+      "status": "pass",
+      "computedValue": "1090",
+      "matchingChoice": "A"
+    },
+    {
+      "id": "barrons-3-217",
+      "status": "pass",
+      "computedValue": "9",
+      "matchingChoice": "D"
+    },
+    {
+      "id": "barrons-3-218",
+      "status": "pass",
+      "computedValue": "105",
+      "matchingChoice": "D"
+    },
+    {
+      "id": "barrons-3-219",
+      "status": "pass",
+      "computedValue": "23/3",
+      "matchingChoice": "B"
+    },
+    {
+      "id": "barrons-3-221",
+      "status": "pass",
+      "computedValue": "6000",
+      "matchingChoice": "C"
+    },
+    {
+      "id": "barrons-3-222",
+      "status": "pass",
+      "computedValue": "84",
+      "matchingChoice": "D"
+    },
+    {
+      "id": "barrons-3-223",
+      "status": "pass",
+      "computedValue": "32",
+      "matchingChoice": "C"
+    },
+    {
+      "id": "barrons-3-224",
+      "status": "pass",
+      "computedValue": "36",
+      "matchingChoice": "C"
+    },
+    {
+      "id": "barrons-3-228",
+      "status": "pass",
+      "computedValue": "16",
+      "matchingChoice": "A"
+    },
+    {
+      "id": "barrons-3-231",
+      "status": "pass",
+      "computedValue": "37",
+      "matchingChoice": "B"
+    },
+    {
+      "id": "barrons-3-232",
+      "status": "pass",
+      "computedValue": "27",
+      "matchingChoice": "D"
+    },
+    {
+      "id": "barrons-3-234",
+      "status": "pass",
+      "computedValue": "2",
+      "matchingChoice": "B"
+    },
+    {
+      "id": "barrons-3-236",
+      "status": "pass",
+      "computedValue": "8",
+      "matchingChoice": "B"
+    },
+    {
+      "id": "barrons-3-237",
+      "status": "pass",
+      "computedValue": "9",
+      "matchingChoice": "A"
+    }
+  ]
+}

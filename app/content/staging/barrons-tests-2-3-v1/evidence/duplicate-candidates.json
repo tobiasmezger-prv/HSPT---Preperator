@@ -1,0 +1,24 @@
+[
+  {
+    "id": "barrons-2-186",
+    "otherId": "barrons-1-186",
+    "score": 0.577,
+    "exact": false,
+    "stem": "What digit is in the thousands place after simplifying (4 × 10²) + (6 × 10³) + (9.2 × 10²) + (25 × 10¹)?",
+    "choices": [
+      "7",
+      "3",
+      "4",
+      "5"
+    ],
+    "otherStem": "What number is in the tens place after simplifying (4 × 10²) + (3 × 10³) + (21 + 10¹)?",
+    "otherChoices": [
+      "3",
+      "4",
+      "7",
+      "0"
+    ],
+    "visual": false,
+    "passage": false
+  }
+]

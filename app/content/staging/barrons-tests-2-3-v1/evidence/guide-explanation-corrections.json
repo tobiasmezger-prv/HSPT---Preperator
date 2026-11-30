@@ -1,0 +1,12 @@
+{
+  "notes": [
+    "2-181: source guide prints 12+18=28; correct is 12+16=28.",
+    "2-092: source guide says subtract 13 from 72; correct subtraction is 16.",
+    "3-122: source explanation calls we/ours second person; these are first-person plural.",
+    "3-181: source explanation prints 35.6%=0.365; question is 36.5%, and 0.365 is correct.",
+    "3-183: source explanation discusses factor of 75, while the offered correct choice is 60; 15×4=60.",
+    "3-190: source explanation prints 68+18=$84; correct total is $86, choice B.",
+    "3-112: final photo recheck confirmed B contains 6 shaded units, versus 5 in A and C; reconstruction corrected to match source key A.",
+    "3-234: recreated relative bar heights preserve the ordering needed for mode; no invented numerical frequency scale is shown."
+  ]
+}

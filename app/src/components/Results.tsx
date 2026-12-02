@@ -5,7 +5,7 @@ import type {Session,Skill} from '../domain/types';
 import {letters,skills,sections} from '../domain/types';
 import {gradeSession,reviewItems} from '../domain/scoring';
 import {formatTime} from './Test';
-export default function Results({session,onHome,onPractice}:{session:Session;onHome:()=>void;onPractice:(skill:Skill)=>void}){
+export default function Results({session,onHome,onPractice,onDiagnostics}:{session:Session;onHome:()=>void;onPractice:(skill:Skill)=>void;onDiagnostics?:()=>void}){
  const [all,setAll]=useState(false);
  const score=gradeSession(session);
  const items=reviewItems(session,all);
@@ -28,6 +28,9 @@ export default function Results({session,onHome,onPractice}:{session:Session;onH
    {q.guide?<><div className="explanation"><h4>Why this answer works</h4><p>{q.guide.explanation}</p></div>{q.guide.shortcut&&<div className="tip"><h4>Quick-solving tip</h4><p>{q.guide.shortcut}</p></div>}</>:<p className="notice">This saved question has no matching answer key. It has not been graded.</p>}
    <button className="text-button" onClick={()=>onPractice(q.skill)}>Practice this skill →</button>
   </article>)}</div>
-  <button className="primary" onClick={onHome}>Back to home</button>
+  <div className="results-actions">
+   <button className="primary" onClick={onHome}>Back to home</button>
+   {session.testKind==='adaptive'&&onDiagnostics&&<button onClick={onDiagnostics}>View skill diagnostics</button>}
+  </div>
  </section>;
 }

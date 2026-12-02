@@ -1,4 +1,4 @@
-import {testOrder,questionSection,planSession,targetCount,finishPart} from './testPlan';
+import {testOrder,questionSection,planSession,targetCount,finishPart,defaultAdaptiveMinutes} from './testPlan';
 import {openDB} from 'idb';
 import type {Session,Skill} from './types';
 import {validateBank,type Bank,type Manifest} from './contentSchema.mjs';
@@ -50,7 +50,8 @@ export function loadPreferences():Preferences{try{return {timerVisible:JSON.pars
 export function savePreferences(p:Preferences){try{localStorage.setItem('hspt-preferences',JSON.stringify(p));}catch{/* Preferences are optional. */}}
 
 // Reserve every part together; all tabs observe the same unfinished test.
-export async function beginPlannedPractice(section:import('./types').Section,kind:import('./types').TestKind,mode:Session['mode'],count:number,review=false,now=Date.now(),focus:Skill|'mixed'='mixed'):Promise<Session>{
+export async function beginPlannedPractice(section:import('./types').Section,kind:import('./types').TestKind,mode:Session['mode'],count:number,review=false,now=Date.now(),focus:Skill|'mixed'='mixed',minutes:number=defaultAdaptiveMinutes):Promise<Session>{
+ const adaptive=kind==='adaptive'?await import('./adaptivePractice'):undefined;
  return write(['sessions','exposures','banks','meta'],async tx=>{
   const sessions=await tx.objectStore('sessions').getAll() as Session[];
   const active=sessions.find(s=>s.status==='active');if(active)return active;
@@ -60,8 +61,13 @@ export async function beginPlannedPractice(section:import('./types').Section,kin
   if(!installed)throw new Error('Download a question bank first.');
   const pool=installed.bank.questions;
   const exposures=await tx.objectStore('exposures').getAll() as Exposure[];
-  const groups=(kind==='full'?testOrder:[section]).map(part=>{const candidates=pool.filter(q=>questionSection(q)===part);let picked=pickFresh(candidates,kind==='burst'?focus:'mixed',exposures,sessions,kind==='burst'?count:targetCount(part,kind),review,now);if(picked.length<(kind==='burst'?count:targetCount(part,kind))||!picked.length)throw new Error('Available questions changed. Choose review or a shorter practice.');return {section:part,questions:picked};});
-  const s={...planSession(groups,kind,mode,now),skill:kind==='burst'?focus:'mixed',bankRelease:release,practiceKind:review?'review' as const:'ordinary' as const};
+  let groups;
+  if(adaptive){
+   const selection=adaptive.selectAdaptivePractice(installed,section,minutes,sessions,exposures);
+   if(!selection.questions.length)throw new Error('Available questions changed. Check your Adaptive Practice options.');
+   groups=[{section,questions:selection.questions}];
+  }else groups=(kind==='full'?testOrder:[section]).map(part=>{const candidates=pool.filter(q=>questionSection(q)===part);let picked=pickFresh(candidates,kind==='burst'?focus:'mixed',exposures,sessions,kind==='burst'?count:targetCount(part,kind),review,now);if(picked.length<(kind==='burst'?count:targetCount(part,kind))||!picked.length)throw new Error('Available questions changed. Choose review or a shorter practice.');return {section:part,questions:picked};});
+  const s={...planSession(groups,kind,mode,now,minutes),skill:kind==='burst'?focus:'mixed',bankRelease:release,practiceKind:review&&!adaptive?'review' as const:'ordinary' as const};
   await tx.objectStore('sessions').put(s);for(const e of deriveExposures([...sessions,s],exposures))await tx.objectStore('exposures').put(e);return s;
  });
 }

@@ -6,7 +6,7 @@ import {loadSessions} from './storage';
 import type {Question, Section, Session} from './types';
 
 type Classification = {category:string; review?:string};
-type ClassificationIndex = {releaseId:string; items:Record<string,Classification>};
+type ClassificationIndex = {releaseId:string; bankChecksum:string; items:Record<string,Classification>};
 type Category = (typeof taxonomy)[Section][number];
 
 const indexes = Object.values(import.meta.glob<ClassificationIndex>(
@@ -17,7 +17,7 @@ const manifests = Object.values(import.meta.glob<{releaseId:string; publishedAt:
 ));
 const publishedAt = new Map(manifests.map(m=>[m.releaseId, Date.parse(m.publishedAt)]));
 indexes.sort((a,b)=>(publishedAt.get(b.releaseId)??0)-(publishedAt.get(a.releaseId)??0));
-const byRelease = new Map(indexes.map(index=>[index.releaseId,index.items]));
+const byRelease = new Map(indexes.map(index=>[index.releaseId,index]));
 const latestById = new Map<string,Classification>();
 const earliestById = new Map<string,Classification>();
 for (const index of indexes) {
@@ -40,7 +40,7 @@ function categoryFor(question:Question,section:Section,release?:string):Category
   // For revision-one snapshots that predate the index, use the first recorded
   // classification, including any review flag on the original question.
   const entry=ownIndex
-    ? ownIndex[question.id]
+    ? ownIndex.items[question.id]
     : (question.revision===undefined||question.revision===1?earliestById:latestById).get(question.id);
   if (entry) return !entry.review&&taxonomy[section].includes(entry.category)?entry.category:undefined;
 
@@ -67,6 +67,21 @@ export type SkillPerformance = {
   measuredResponses:number;
   averageApproximateActiveMs:number|null;
 };
+
+export const minimumGradedQuestions=10;
+export const reviewAccuracyBelow=0.75;
+
+export function needsSkillReview(skill:SkillPerformance) {
+  return skill.distinctGraded>=minimumGradedQuestions &&
+    skill.firstGradedAccuracy!==null && skill.firstGradedAccuracy<reviewAccuracyBelow;
+}
+
+export function indexedCategory(question:Question,release:string,checksum:string) {
+  const index=byRelease.get(release);
+  if(index?.bankChecksum!==checksum||!question.section)return;
+  const entry=index.items[question.id];
+  return entry&&!entry.review&&taxonomy[question.section].includes(entry.category)?entry.category:undefined;
+}
 
 function newCategory(category:Category) {
   return {

@@ -536,6 +536,12 @@ Report average approximate active attention time from graded responses with a po
 
 Open Skill diagnostics from Progress. Provide a selector for all five sections and show every category within the selected section. Show first graded accuracy, all graded accuracy, unanswered questions, and approximate attention time with their sample sizes. Flag accuracy below 75% only after 10 distinct graded questions. Show flagged skills first and present section exam pace as context for the timing data. Explain empty and limited evidence states.
 
-### 13.4 Later milestones
+### 13.4 Milestone 4 — Adaptive Practice
 
-After Milestone 3, build Adaptive Practice across all five sections, then complete integration and iPad testing. Adaptive Practice is a separate section option with a 10-minute default and 14-minute maximum. Existing Burst and Practice Test continue to use their existing pacing and selection. All three modes will contribute diagnostic data when those milestones are implemented.
+Offer Adaptive Practice as a separate mode for all five sections, alongside Burst and Practice Test. Default to 10 minutes and offer a 14-minute limit. Size the set to fit the section's exam pace and available supply. Select only unseen, classified questions from skills flagged by the same rule as the dashboard. Keep Reading passage groups intact, with every question in the group eligible. Explain when history or eligible questions are insufficient.
+
+Save adaptive attempts with their original deadlines and question snapshots. Use completed adaptive attempts in the same diagnostics and keep their feedback available through the results screen.
+
+### 13.5 Integration and iPad validation
+
+Verify the full flow on the physical iPad before deployment.

@@ -1,4 +1,4 @@
-import {presets,presetVersion,testOrder,fullQuestionCount} from './testPlan';
+import {presets,presetVersion,testOrder,fullQuestionCount,isAdaptiveDuration,targetCount} from './testPlan';
 import type {Session} from './types';
 import type {Exposure} from './freshSelection';
 import {validateQuestion} from './contentSchema.mjs';
@@ -14,12 +14,17 @@ export function parseBackup(text:string):Backup{
    const preset=presets[s.section as keyof typeof presets];
    if(s.testKind==='full'){
     if(s.questions.length!==fullQuestionCount||!Array.isArray(s.parts)||s.parts.length!==5||s.parts.some((p:any,i:number)=>p.section!==testOrder[i]||p.questionIds?.length!==presets[testOrder[i]].questions||p.durationMs!==presets[testOrder[i]].minutes*60000))fail();
+   }else if(s.testKind==='adaptive'){
+    if(!isAdaptiveDuration(s.durationMs)||s.questions.length>targetCount(s.section,'adaptive',s.durationMs/60000)
+      ||s.questions.some((q:Session['questions'][number])=>q.section!==s.section||q.dummy)
+      ||s.completedAt>s.startedAt+s.durationMs)fail();
    }else if(s.testKind==='section'?s.questions.length!==preset.questions:s.testKind!=='burst'||s.questions.length>preset.burst)fail();
-   const duration=(s.testKind==='burst'?5:preset.minutes)*60000;if(s.durationMs!==duration)fail();
+   const duration=s.testKind==='adaptive'?s.durationMs:(s.testKind==='burst'?5:preset.minutes)*60000;if(s.durationMs!==duration)fail();
    const start=s.parts?.[s.partIndex]?.startedAt??s.startedAt;
    if(s.status!=='aborted'&&s.stage!=='break'&&s.deadlineAt!==start+duration)fail();
   }
-  if(s.testKind!==undefined&&!['burst','section','full'].includes(s.testKind))fail();
+  if(s.testKind!==undefined&&!['burst','section','full','adaptive'].includes(s.testKind))fail();
+  if(s.testKind==='adaptive'&&s.presetVersion!==presetVersion)fail();
   if(s.section!==undefined&&!['quantitative','mathematics','verbal','reading','language'].includes(s.section))fail();
   if(s.stage!==undefined&&!['questions','break'].includes(s.stage))fail();
   if(s.testKind==='full'||s.parts){

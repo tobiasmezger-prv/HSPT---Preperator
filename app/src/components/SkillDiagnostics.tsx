@@ -1,19 +1,12 @@
 import {useEffect,useMemo,useRef} from 'react';
-import {computeSkillAnalytics,type SkillPerformance} from '../domain/skillAnalytics';
+import {computeSkillAnalytics,minimumGradedQuestions,needsSkillReview,reviewAccuracyBelow,type SkillPerformance} from '../domain/skillAnalytics';
 import {testOrder,presets} from '../domain/testPlan';
 import {sections,type Section,type Session} from '../domain/types';
 
-const minimumGradedQuestions=10;
-const reviewAccuracyBelow=0.75;
 const percent=new Intl.NumberFormat('en',{style:'percent',maximumFractionDigits:1});
 
-function needsReview(skill:SkillPerformance) {
-  return skill.distinctGraded>=minimumGradedQuestions &&
-    skill.firstGradedAccuracy!==null && skill.firstGradedAccuracy<reviewAccuracyBelow;
-}
-
 function SkillCard({skill}:{skill:SkillPerformance}) {
-  const review=needsReview(skill);
+  const review=needsSkillReview(skill);
   const firstAccuracy=skill.firstGradedAccuracy;
   return <li className="diagnostic-card">
     <h3>{skill.category}</h3>
@@ -57,18 +50,19 @@ function SkillCard({skill}:{skill:SkillPerformance}) {
   </li>;
 }
 
-export default function SkillDiagnostics({sessions,section,onSectionChange,onBack}:{
+export default function SkillDiagnostics({sessions,section,onSectionChange,onBack,onAdaptive}:{
   sessions:readonly Session[];
   section:Section;
   onSectionChange:(section:Section)=>void;
   onBack:()=>void;
+  onAdaptive?:(section:Section)=>void;
 }) {
   const analytics=useMemo(()=>computeSkillAnalytics(sessions.filter(session=>!session.temporary)),[sessions]);
   const heading=useRef<HTMLHeadingElement>(null);
   useEffect(()=>{heading.current?.focus();},[]);
   const skills=analytics.sections[section];
-  const review=skills.filter(needsReview);
-  const otherSkills=skills.filter(skill=>!needsReview(skill));
+  const review=skills.filter(needsSkillReview);
+  const otherSkills=skills.filter(skill=>!needsSkillReview(skill));
   const hasResults=skills.some(skill=>skill.presented>0);
   const hasEnoughEvidence=skills.some(skill=>skill.distinctGraded>=minimumGradedQuestions);
   const pace=Math.round(presets[section].minutes*60/presets[section].questions);
@@ -90,6 +84,7 @@ export default function SkillDiagnostics({sessions,section,onSectionChange,onBac
           ?`${review.length} ${review.length===1?'skill':'skills'} to review`
           :hasEnoughEvidence?'No accuracy flags':'Building evidence'}</p>}
       </div>
+      {review.length>0&&onAdaptive&&<button className="diagnostic-adaptive" onClick={()=>onAdaptive(section)}>Adaptive Practice →</button>}
       {!hasResults&&<p className="notice">
         {analytics.completedSessions===0
           ?'Complete a practice session to see your skill results.'
@@ -101,7 +96,7 @@ export default function SkillDiagnostics({sessions,section,onSectionChange,onBac
     </section>
 
     <div className="diagnostic-notes">
-      <p>Accuracy is flagged below 75% after 10 distinct graded questions. The first graded answer for each question counts toward that flag.</p>
+      <p>Accuracy is flagged below {percent.format(reviewAccuracyBelow)} after {minimumGradedQuestions} distinct graded questions. The first graded answer for each question counts toward that flag.</p>
       <p>Attention time is approximate. A full {sections[section]} section allows about {pace} seconds per question on average.</p>
       {analytics.unclassifiedItems>0&&<p>
         {analytics.unclassifiedItems} historical {analytics.unclassifiedItems===1?'question was':'questions were'} excluded because a verified skill category was unavailable.
